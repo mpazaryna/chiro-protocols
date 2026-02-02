@@ -4,7 +4,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## Project Overview
 
-**JohnDocs** converts John's Google Docs rehabilitation protocols into structured JSON for the PAB (chiropractic practice management) exercise library.
+**chiro-protocols** converts rehabilitation protocols from Google Docs into structured JSON for the PAB (chiropractic practice management) exercise library.
 
 **Current Status**: Production-ready
 - **24 protocols** processed (649 exercises total)
@@ -13,20 +13,10 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 - **Google Docs API integration** for automatic fetching
 - **One JSON file per protocol** architecture
 
----
-
-## Quick Links
-
-- **📖 Monorepo Root**: [`../CLAUDE.md`](../CLAUDE.md) - Project overview and integration patterns
-- **📖 Native App**: [`../native/CLAUDE.md`](../native/CLAUDE.md) - How exercise protocols are integrated in the app
-- **📖 MLX Training**: [`../mlx/.claude/README.md`](../mlx/.claude/README.md) - MLX model training workflow
-
----
-
 ## Repository Structure
 
 ```
-johndocs/
+chiro-protocols/
 ├── source/                  # Source .txt files from Google Docs
 │   └── SOAPB_Ref*.txt       # 24 protocol files
 ├── scripts/                 # Python processing tools
@@ -48,7 +38,6 @@ johndocs/
 
 **Process all protocols** (recommended workflow):
 ```bash
-cd johndocs
 uv run python scripts/convert.py --all
 ```
 
@@ -82,7 +71,6 @@ uv run python scripts/fetch_from_google.py --all
 
 **Complete workflow** (fetch latest + convert):
 ```bash
-cd johndocs
 uv run python scripts/fetch_from_google.py --all
 uv run python scripts/convert.py --all
 ```
@@ -165,7 +153,7 @@ Every exercise links back to John's original Google Doc:
 "sourceProtocol": "Ankle Sprain / Instability Rehabilitation"
 ```
 
-**Philosophy**: John's Google Docs are the single source of truth. Never edit exercises directly in JSON—always update source Google Docs first.
+**Philosophy**: Google Docs are the single source of truth. Never edit exercises directly in JSON—always update source Google Docs first.
 
 ## JSON Schema Structure
 
@@ -227,23 +215,21 @@ Every exercise links back to John's original Google Doc:
 ## Workflow: Adding/Updating Protocols
 
 ### Option A: Automatic (Recommended)
-**When John updates protocols in Google Docs:**
+**When protocols are updated in Google Docs:**
 ```bash
-cd johndocs
 uv run python scripts/fetch_from_google.py --all  # Fetch latest
 uv run python scripts/convert.py --all            # Convert to JSON
 git add source/ output/
-git commit -m "Update protocols from John's Google Docs"
+git commit -m "Update protocols from Google Docs"
 ```
 
 ### Option B: Manual
-**When John exports a protocol as .txt:**
+**When a protocol is exported as .txt:**
 ```bash
 # 1. Copy to source directory (keep exact name from Google Drive)
 cp ~/Downloads/NewProtocol.txt source/SOAPB_RefXX_Rehab_Description.txt
 
 # 2. Convert to JSON
-cd johndocs
 uv run python scripts/convert.py --all
 
 # 3. Commit
@@ -265,24 +251,10 @@ Managed via `uv` package manager (see `pyproject.toml`):
 uv run python scripts/convert.py --all
 ```
 
-## Integration with PAB App
-
-**Current Status**: NOT YET INTEGRATED - Exercise library exists as standalone data
-
-**Planned Integration**: Reference Library UI card (similar to existing Dermatomes, Myotomes, ROM reference cards)
-
-**Future Workflow**:
-1. Load JSON files from app bundle
-2. Parse into SwiftData models on first launch
-3. Enable search, filtering, favorites
-4. Add patient assignment tracking later
-
-See: `docs/EXERCISE_LIBRARY_ARCHITECTURE.md` for complete integration planning
-
 ## Git Workflow
 
 ### Tracked Files
-- `source/` - John's source protocols (tracked)
+- `source/` - Source protocols (tracked)
 - `scripts/` - Conversion scripts (tracked)
 - `output/` - Generated JSON files (tracked)
 - `docs/` - Documentation (tracked)
@@ -292,24 +264,6 @@ See: `docs/EXERCISE_LIBRARY_ARCHITECTURE.md` for complete integration planning
 - `protocols.json` - Google Doc ID mapping (NEVER COMMIT)
 - `.venv/` - Python virtual environment
 - `__pycache__/` - Python cache
-
-## Documentation
-
-**Essential Reading**:
-- `README.md` - Quick start guide
-- `EXERCISE_LIBRARY_ARCHITECTURE.md` - Complete implementation details
-- `architecture-decisions.md` - Why one JSON per protocol
-- `google-docs-setup.md` - Google API configuration
-
-**Current Status**:
-- `STATUS.md` - Protocol processing status and statistics
-
-## Related Projects
-
-This is part of the **Chiro** project:
-- `johndocs/` - Clinical content processing (this repository)
-- `native/pab/` - SwiftUI app for chiropractic practice management
-- `mlx/` - Machine learning model training for ICD-10, CPT, and vertebral coding
 
 ## Troubleshooting
 

@@ -1,28 +1,27 @@
-# John's Clinical Protocol Processing
+# Chiro Protocols
 
-**Purpose:** Convert John's Google Docs rehabilitation protocols into structured JSON for the PAB exercise library.
+**Purpose:** Convert rehabilitation protocols from Google Docs into structured JSON for the PAB exercise library.
 
-**Current Status**: ✅ Production-ready
+**Current Status**: Production-ready
 - **24 protocols** processed
 - **649 exercises** with UUID identifiers
 - **Structured step-by-step instructions** for AI voice coaching
 - **Google Docs API integration** for automatic fetching
 - **One JSON file per protocol** architecture
 
-📖 **See `docs/EXERCISE_LIBRARY_ARCHITECTURE.md` for complete implementation details**
+See `docs/EXERCISE_LIBRARY_ARCHITECTURE.md` for complete implementation details.
 
 ## Directory Structure
 
 ```
-johndocs/
+chiro-protocols/
 ├── source/                  # Source .txt files from Google Docs
 │   ├── SOAPB_Ref8_Rehab_NeckPain.txt
 │   ├── SOAPB_Ref13_Rehab_AnkleSprain.txt
 │   └── ... (24 protocols total)
 ├── scripts/                 # Python processing tools
 │   ├── convert.py           # Main conversion script
-│   ├── fetch_from_google.py # Google Docs API client
-│   └── validate.py          # JSON schema validation
+│   └── fetch_from_google.py # Google Docs API client
 ├── output/                  # Generated JSON files
 │   ├── protocols/           # Individual protocol JSON files (one per protocol)
 │   │   ├── SOAPB_Ref8_Rehab_NeckPain.json
@@ -60,10 +59,9 @@ uv run python scripts/convert.py --all
 ```
 
 **Benefits:**
-- ✅ Always get latest version
-- ✅ No manual downloads
-- ✅ Consistent naming
-- ✅ Updates 14 protocols in seconds
+- Always get latest version
+- No manual downloads
+- Consistent naming
 
 ### Option B: Manual - Download from Google Docs
 
@@ -89,7 +87,6 @@ cp ~/Downloads/NewProtocol.txt source/refXX-rehab-description.txt
 **Process all protocols** (recommended):
 
 ```bash
-cd johndocs
 uv run python scripts/convert.py --all
 ```
 
@@ -100,14 +97,12 @@ This generates:
 **Process single protocol:**
 
 ```bash
-cd johndocs
 uv run python scripts/convert.py source/ref8-rehab-neck-pain.txt
 ```
 
 **Also create merged file** (all protocols combined):
 
 ```bash
-cd johndocs
 uv run python scripts/convert.py --all --merge
 ```
 
@@ -121,23 +116,7 @@ Check that JSON is valid and complete:
 uv run python scripts/validate.py output/exercise_library_v1.json
 ```
 
-### 4. Copy to App
-
-**Copy individual protocol files** (recommended - allows lazy loading):
-
-```bash
-mkdir -p ../native/pab/pab/Resources/ExerciseLibrary/protocols
-cp output/protocols/*.json ../native/pab/pab/Resources/ExerciseLibrary/protocols/
-cp output/library_index.json ../native/pab/pab/Resources/ExerciseLibrary/
-```
-
-**Or copy merged file** (simpler, but all-or-nothing loading):
-
-```bash
-cp output/exercise_library_merged.json ../native/pab/pab/Resources/ExerciseLibrary/
-```
-
-### 5. Commit
+### 4. Commit
 
 ```bash
 git add source/ output/
@@ -171,16 +150,12 @@ Instructions stored as step objects with explicit step numbers:
 ]
 ```
 
-**Enables**:
-- AI voice coaching ("Step 2 of 5...")
-- Siri Shortcuts integration
-- Progress tracking
-- Video timestamp sync
+Enables AI voice coaching, Siri Shortcuts integration, progress tracking, and video timestamp sync.
 
-See: `docs/structured-instructions-ai.md` for AI integration guide
+See: `docs/structured-instructions-ai.md` for AI integration guide.
 
 ### Source Traceability
-Every exercise links back to John's original Google Doc:
+Every exercise links back to the original Google Doc:
 
 ```json
 "sourceFile": "SOAPB_Ref13_Rehab_AnkleSprain.txt",
@@ -188,62 +163,29 @@ Every exercise links back to John's original Google Doc:
 ```
 
 ### One JSON Per Protocol Architecture
-Benefits:
-- ✅ **Testing Isolation** - Test individual protocols
-- ✅ **Git-Friendly** - Clean diffs when protocols update
-- ✅ **Lazy Loading** - App loads protocols on-demand
-- ✅ **Incremental Updates** - Update one protocol at a time
+- **Testing Isolation** - Test individual protocols
+- **Git-Friendly** - Clean diffs when protocols update
+- **Lazy Loading** - App loads protocols on-demand
+- **Incremental Updates** - Update one protocol at a time
 
-See: `docs/architecture-decisions.md` for complete rationale
+See: `docs/architecture-decisions.md` for complete rationale.
 
 ## Philosophy
 
-**Single Source of Truth:** John's Google Docs
+**Single Source of Truth:** Google Docs
 
-- John maintains clinical content (exercises, protocols, dosages)
+- Clinical content (exercises, protocols, dosages) is maintained in Google Docs
 - Google Docs version history tracks all changes
-- This directory processes/formats his content
+- This repository processes and formats that content into structured JSON
 - **Never edit exercises directly in JSON** - always update source Google Docs
-- Every exercise includes `sourceFile` field for traceability back to original protocol
-
-**Separation of Concerns:**
-
-- `mlx/` = Machine learning model training
-- `johndocs/` = Clinical content processing
-- `native/pab/` = Swift application code
-
-## Integration Status
-
-### Current: Standalone Data
-- ✅ 24 protocols converted to JSON
-- ✅ 649 exercises with complete metadata
-- ✅ Ready for SwiftData integration
-- ⏳ **NOT YET INTEGRATED** into PAB app
-
-### Next: Reference Library UI
-The exercise library will be integrated as a **Reference Library card** (similar to existing cards like Dermatomes, Myotomes, ROM).
-
-**Design Goals**:
-1. First-class UI for accessing exercise data
-2. Browse by condition, phase, or category
-3. Exercise detail view with voice coaching
-4. Patient handout generation
-5. Standalone reference tool initially
-6. Clinical workflow integration later
-
-See: `docs/EXERCISE_LIBRARY_ARCHITECTURE.md` for integration planning
+- Every exercise includes `sourceFile` field for traceability back to the original protocol
 
 ## Documentation
 
-### Getting Started
 - **README.md** (this file) - Quick start guide
 - **docs/EXERCISE_LIBRARY_ARCHITECTURE.md** - Complete implementation details
-
-### Setup Guides
 - **docs/google-docs-setup.md** - Google Docs API configuration
 - **docs/architecture-decisions.md** - Design rationale (why one JSON per protocol)
-
-### AI Integration
 - **docs/structured-instructions-ai.md** - AI voice coaching guide
 
 ## Troubleshooting
@@ -256,9 +198,8 @@ If you see `credentials not found`:
 
 ### Validate JSON Output
 ```bash
-# Check all protocols are valid JSON
 for file in output/protocols/*.json; do
-    python -m json.tool "$file" > /dev/null && echo "✅ $file" || echo "❌ $file"
+    python -m json.tool "$file" > /dev/null && echo "OK $file" || echo "FAIL $file"
 done
 ```
 
@@ -267,28 +208,3 @@ done
 # Should return empty (no duplicates)
 jq -r '.exercises[].exerciseID' output/protocols/*.json | sort | uniq -d
 ```
-
-## Future Enhancements
-
-### High Priority
-- [ ] SwiftData integration in PAB app
-- [ ] Reference Library UI card
-- [ ] Exercise search and filtering
-- [ ] Patient handout generation
-
-### Medium Priority
-- [ ] Exercise video links
-- [ ] Progression/regression relationships
-- [ ] Custom protocol builder
-- [ ] Compliance tracking
-
-### Low Priority
-- [ ] Multi-language support
-- [ ] Exercise versioning
-- [ ] Exercise deduplication across protocols
-- [ ] ML-powered exercise recommendations
-
-## Related Files
-- **Project Docs**: `/Users/mpaz/workspace/chiro/docs/`
-- **PAB App**: `/Users/mpaz/workspace/chiro/native/pab/`
-- **MLX Training**: `/Users/mpaz/workspace/chiro/mlx/`

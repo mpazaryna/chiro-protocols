@@ -1,0 +1,1336 @@
+{
+  "protocol_ref": "refunknown",
+  "protocol_name": "Lateral & Medial Epicondylitis (Tennis Elbow / Golfer’s Elbow) Rehabilitation",
+  "source_file": "SOAPB_Ref28_Rehab_TennisGolferElbow.txt",
+  "version": "1.0.0",
+  "last_updated": "2025-10-21T16:08:07.577906",
+  "schema_version": "1.0",
+  "phases": 4,
+  "total_exercises": 28,
+  "exercises": [
+    {
+      "exerciseID": "eaa0bbe0-9153-4798-a78a-38c6e1bf44ca",
+      "name": "Relative Rest / Activity Modification",
+      "category": "Functional",
+      "purpose": "",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Avoid gripping, twisting, or lifting with palm down (tennis elbow) or palm up (golfer’s elbow)."
+        },
+        {
+          "step": 2,
+          "instruction": "Use forearm strap if prescribed to offload tendon."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref28_Rehab_TennisGolferElbow.txt",
+      "sourceProtocol": "Lateral & Medial Epicondylitis (Tennis Elbow / Golfer’s Elbow) Rehabilitation",
+      "indicationsKeywords": [
+        "acute"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "",
+      "defaultSets": "",
+      "defaultReps": "",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 1,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Acute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "da0e3cdd-55d4-4e0b-8398-1fd6debf6f4e",
+      "name": "Gentle Wrist AROM",
+      "category": "ROM",
+      "purpose": "",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Flexion, extension, pronation, and supination within pain-free range."
+        },
+        {
+          "step": 2,
+          "instruction": "10 slow reps each, 2–3x/day."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref28_Rehab_TennisGolferElbow.txt",
+      "sourceProtocol": "Lateral & Medial Epicondylitis (Tennis Elbow / Golfer’s Elbow) Rehabilitation",
+      "indicationsKeywords": [
+        "acute"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "",
+      "defaultSets": "",
+      "defaultReps": "",
+      "defaultHold": "",
+      "defaultFrequency": "2–3x/day",
+      "defaultDuration": "",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 1,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Acute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "4f8e55e0-94b5-45a2-8158-7ae435354d84",
+      "name": "Isometric Wrist Extension (Lateral)",
+      "category": "Functional",
+      "purpose": "",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Elbow bent 90°, wrist neutral; resist downward pressure with other hand."
+        },
+        {
+          "step": 2,
+          "instruction": "Hold 5 sec, 10 reps."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref28_Rehab_TennisGolferElbow.txt",
+      "sourceProtocol": "Lateral & Medial Epicondylitis (Tennis Elbow / Golfer’s Elbow) Rehabilitation",
+      "indicationsKeywords": [
+        "acute"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "",
+      "defaultSets": "10",
+      "defaultReps": "10",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "5 sec",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 1,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Acute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "58d2ee88-1f6f-463a-adbe-f1bddb049fed",
+      "name": "Isometric Wrist Flexion (Medial)",
+      "category": "ROM",
+      "purpose": "",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Palm up, press lightly into other hand."
+        },
+        {
+          "step": 2,
+          "instruction": "Hold 5 sec, 10 reps."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref28_Rehab_TennisGolferElbow.txt",
+      "sourceProtocol": "Lateral & Medial Epicondylitis (Tennis Elbow / Golfer’s Elbow) Rehabilitation",
+      "indicationsKeywords": [
+        "acute"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "",
+      "defaultSets": "10",
+      "defaultReps": "10",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "5 sec",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 1,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Acute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "ea232a4c-f30a-44ce-b038-fca5e6e2b12a",
+      "name": "Ice Massage (2–3 min)",
+      "category": "Functional",
+      "purpose": "Reduce local inflammation at tendon origin.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Reduce local inflammation at tendon origin."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref28_Rehab_TennisGolferElbow.txt",
+      "sourceProtocol": "Lateral & Medial Epicondylitis (Tennis Elbow / Golfer’s Elbow) Rehabilitation",
+      "indicationsKeywords": [
+        "acute"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Reduce local inflammation at tendon origin.",
+      "defaultSets": "",
+      "defaultReps": "",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 1,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Acute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "bcf63e2f-51b2-4aa7-b6bf-25eb85f98bff",
+      "name": "Gentle Forearm Stretching",
+      "category": "ROM",
+      "purpose": "",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Lateral (Extensors): Arm straight, palm down, pull fingers down/back."
+        },
+        {
+          "step": 2,
+          "instruction": "Medial (Flexors): Arm straight, palm up, pull fingers back."
+        },
+        {
+          "step": 3,
+          "instruction": "Hold 20 sec, 2–3 reps."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref28_Rehab_TennisGolferElbow.txt",
+      "sourceProtocol": "Lateral & Medial Epicondylitis (Tennis Elbow / Golfer’s Elbow) Rehabilitation",
+      "indicationsKeywords": [
+        "acute"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "",
+      "defaultSets": "2–3",
+      "defaultReps": "2–3",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "20 sec",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 1,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Acute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "8ac35f69-598e-4e51-9814-2b6c01945a95",
+      "name": "Eccentric Wrist Extension (Tennis Elbow)",
+      "category": "Functional",
+      "purpose": "",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Hold light weight (1–2 lb), assist lift with other hand, lower slowly (3–4 sec)."
+        },
+        {
+          "step": 2,
+          "instruction": "2 x 10 reps."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref28_Rehab_TennisGolferElbow.txt",
+      "sourceProtocol": "Lateral & Medial Epicondylitis (Tennis Elbow / Golfer’s Elbow) Rehabilitation",
+      "indicationsKeywords": [
+        "subacute"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "",
+      "defaultSets": "10",
+      "defaultReps": "10",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "3–4 sec",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 1,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Acute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "33810eec-aac8-4d4b-9feb-de4dfca86f09",
+      "name": "Eccentric Wrist Flexion (Golfer’s Elbow)",
+      "category": "ROM",
+      "purpose": "",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Same setup, palm up."
+        },
+        {
+          "step": 2,
+          "instruction": "2 x 10 reps."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref28_Rehab_TennisGolferElbow.txt",
+      "sourceProtocol": "Lateral & Medial Epicondylitis (Tennis Elbow / Golfer’s Elbow) Rehabilitation",
+      "indicationsKeywords": [
+        "subacute"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "",
+      "defaultSets": "10",
+      "defaultReps": "10",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 1,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Acute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "9ada8ef8-f43a-4e10-a091-3562cfefdc10",
+      "name": "Forearm Pronation/Supination (Hammer Handle)",
+      "category": "Functional",
+      "purpose": "Strengthen pronator/supinator muscles.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Strengthen pronator/supinator muscles."
+        },
+        {
+          "step": 2,
+          "instruction": "2 x 10 reps each direction."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref28_Rehab_TennisGolferElbow.txt",
+      "sourceProtocol": "Lateral & Medial Epicondylitis (Tennis Elbow / Golfer’s Elbow) Rehabilitation",
+      "indicationsKeywords": [
+        "subacute"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Strengthen pronator/supinator muscles.",
+      "defaultSets": "10",
+      "defaultReps": "10",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 1,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Acute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "46a088d5-6dda-49c8-a417-47296f5d2b4a",
+      "name": "Theraband Twist (FlexBar Exercise)",
+      "category": "ROM",
+      "purpose": "Controlled eccentric tendon loading (Tyler Twist protocol).",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Controlled eccentric tendon loading (Tyler Twist protocol)."
+        },
+        {
+          "step": 2,
+          "instruction": "10–15 slow reps, 1–2 sets."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref28_Rehab_TennisGolferElbow.txt",
+      "sourceProtocol": "Lateral & Medial Epicondylitis (Tennis Elbow / Golfer’s Elbow) Rehabilitation",
+      "indicationsKeywords": [
+        "subacute"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Controlled eccentric tendon loading (Tyler Twist protocol).",
+      "defaultSets": "1–2",
+      "defaultReps": "",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [],
+      "equipmentNeeded": [
+        "Resistance band"
+      ],
+      "movementPlanes": [],
+      "difficulty": 1,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Acute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "1a3c99f1-3725-4abe-a5a5-69c082e79238",
+      "name": "Radial/Ulnar Deviation with Light Weight",
+      "category": "Strengthening",
+      "purpose": "Strengthen wrist stabilizers.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Strengthen wrist stabilizers."
+        },
+        {
+          "step": 2,
+          "instruction": "2 x 10 reps."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref28_Rehab_TennisGolferElbow.txt",
+      "sourceProtocol": "Lateral & Medial Epicondylitis (Tennis Elbow / Golfer’s Elbow) Rehabilitation",
+      "indicationsKeywords": [
+        "subacute"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Strengthen wrist stabilizers.",
+      "defaultSets": "10",
+      "defaultReps": "10",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 1,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Acute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "7837f1fc-0e70-4b9d-8638-c6a7a187cf1e",
+      "name": "Grip Strengthening (Soft Ball / Putty)",
+      "category": "Strengthening",
+      "purpose": "",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Gentle, slow squeeze; 2 x 10 reps."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref28_Rehab_TennisGolferElbow.txt",
+      "sourceProtocol": "Lateral & Medial Epicondylitis (Tennis Elbow / Golfer’s Elbow) Rehabilitation",
+      "indicationsKeywords": [
+        "subacute"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "",
+      "defaultSets": "10",
+      "defaultReps": "10",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 1,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Acute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "87a41f14-d5bc-4bb0-8796-64ff40bf7b1b",
+      "name": "Finger Extension (Rubber Band)",
+      "category": "Functional",
+      "purpose": "Balance forearm flexor dominance.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Balance forearm flexor dominance."
+        },
+        {
+          "step": 2,
+          "instruction": "2 x 15 reps."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref28_Rehab_TennisGolferElbow.txt",
+      "sourceProtocol": "Lateral & Medial Epicondylitis (Tennis Elbow / Golfer’s Elbow) Rehabilitation",
+      "indicationsKeywords": [
+        "subacute"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Balance forearm flexor dominance.",
+      "defaultSets": "15",
+      "defaultReps": "15",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 1,
+      "loadLevel": "Full Weight Bearing",
+      "conditionClassifications": [
+        "Acute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "b1a0dcb8-fcea-4906-8219-37a63bd71290",
+      "name": "Forearm Massage / Cross-Friction",
+      "category": "Functional",
+      "purpose": "",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Light circular massage or short strokes across tendon for 1–2 minutes."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref28_Rehab_TennisGolferElbow.txt",
+      "sourceProtocol": "Lateral & Medial Epicondylitis (Tennis Elbow / Golfer’s Elbow) Rehabilitation",
+      "indicationsKeywords": [
+        "subacute"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "",
+      "defaultSets": "",
+      "defaultReps": "",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "1–2 min",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 1,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Acute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "3074dacc-a5ec-419a-8796-fd76f92731bd",
+      "name": "Theraband Wrist Curls (Flexion/Extension)",
+      "category": "ROM",
+      "purpose": "",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Moderate resistance, 2 x 10–12 reps."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref28_Rehab_TennisGolferElbow.txt",
+      "sourceProtocol": "Lateral & Medial Epicondylitis (Tennis Elbow / Golfer’s Elbow) Rehabilitation",
+      "indicationsKeywords": [
+        "strength & endurance"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "",
+      "defaultSets": "10–12",
+      "defaultReps": "10–12",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [],
+      "equipmentNeeded": [
+        "Resistance band"
+      ],
+      "movementPlanes": [],
+      "difficulty": 2,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Subacute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "f5277201-23bf-4e70-a4c5-921580dafb4a",
+      "name": "Isometric Grip Endurance",
+      "category": "Functional",
+      "purpose": "",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Hold light squeeze for 5 sec; 10 reps."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref28_Rehab_TennisGolferElbow.txt",
+      "sourceProtocol": "Lateral & Medial Epicondylitis (Tennis Elbow / Golfer’s Elbow) Rehabilitation",
+      "indicationsKeywords": [
+        "strength & endurance"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "",
+      "defaultSets": "10",
+      "defaultReps": "10",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "5 sec",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 2,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Subacute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "2cab264e-8dae-4211-acc0-1095dd9ea98d",
+      "name": "Hammer Rotations with Pause",
+      "category": "Functional",
+      "purpose": "",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Rotate from palm up → down slowly; pause 1 sec at each end."
+        },
+        {
+          "step": 2,
+          "instruction": "2 x 10 reps."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref28_Rehab_TennisGolferElbow.txt",
+      "sourceProtocol": "Lateral & Medial Epicondylitis (Tennis Elbow / Golfer’s Elbow) Rehabilitation",
+      "indicationsKeywords": [
+        "strength & endurance"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "",
+      "defaultSets": "10",
+      "defaultReps": "10",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "1 sec",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 2,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Subacute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "fb67ab69-edcb-404c-a15a-e899c9702ecf",
+      "name": "Wall Push-Ups (Neutral Grip)",
+      "category": "Functional",
+      "purpose": "Integrate forearm and shoulder chain safely.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Integrate forearm and shoulder chain safely."
+        },
+        {
+          "step": 2,
+          "instruction": "2 x 10 reps."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref28_Rehab_TennisGolferElbow.txt",
+      "sourceProtocol": "Lateral & Medial Epicondylitis (Tennis Elbow / Golfer’s Elbow) Rehabilitation",
+      "indicationsKeywords": [
+        "strength & endurance"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Integrate forearm and shoulder chain safely.",
+      "defaultSets": "10",
+      "defaultReps": "10",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [],
+      "equipmentNeeded": [
+        "Wall"
+      ],
+      "movementPlanes": [],
+      "difficulty": 2,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Subacute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "21850f8d-2e7a-42c3-8999-b0b1e8c63da0",
+      "name": "Band Rows with Neutral Grip",
+      "category": "Functional",
+      "purpose": "Strengthen scapular stabilizers and improve forearm load distribution.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Strengthen scapular stabilizers and improve forearm load distribution."
+        },
+        {
+          "step": 2,
+          "instruction": "2 x 12 reps."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref28_Rehab_TennisGolferElbow.txt",
+      "sourceProtocol": "Lateral & Medial Epicondylitis (Tennis Elbow / Golfer’s Elbow) Rehabilitation",
+      "indicationsKeywords": [
+        "strength & endurance"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Strengthen scapular stabilizers and improve forearm load distribution.",
+      "defaultSets": "12",
+      "defaultReps": "12",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 2,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Subacute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "df48b51e-1cfe-4732-8462-44e2a388a585",
+      "name": "Farmer’s Carry (Light Weight)",
+      "category": "Strengthening",
+      "purpose": "",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Maintain neutral wrist; carry 20–30 ft, 2–3 rounds."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref28_Rehab_TennisGolferElbow.txt",
+      "sourceProtocol": "Lateral & Medial Epicondylitis (Tennis Elbow / Golfer’s Elbow) Rehabilitation",
+      "indicationsKeywords": [
+        "strength & endurance"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "",
+      "defaultSets": "",
+      "defaultReps": "",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 2,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Subacute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "ec6bd098-7328-4ac6-9047-2a2052deb7dc",
+      "name": "Eccentric–Isometric Combo (Advanced)",
+      "category": "Functional",
+      "purpose": "",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Lower slowly (3 sec), hold 2 sec, assist return."
+        },
+        {
+          "step": 2,
+          "instruction": "2 x 10 reps."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref28_Rehab_TennisGolferElbow.txt",
+      "sourceProtocol": "Lateral & Medial Epicondylitis (Tennis Elbow / Golfer’s Elbow) Rehabilitation",
+      "indicationsKeywords": [
+        "strength & endurance"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "",
+      "defaultSets": "10",
+      "defaultReps": "10",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "3 sec",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 4,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Subacute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "f2acb6fe-4e3c-4b45-98f3-a4de7d1498a2",
+      "name": "Wrist Circles (Full Range)",
+      "category": "ROM",
+      "purpose": "",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "10 circles each direction."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref28_Rehab_TennisGolferElbow.txt",
+      "sourceProtocol": "Lateral & Medial Epicondylitis (Tennis Elbow / Golfer’s Elbow) Rehabilitation",
+      "indicationsKeywords": [
+        "functional & maintenance"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "",
+      "defaultSets": "",
+      "defaultReps": "",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 3,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Chronic"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "0d607454-1ac1-4269-959c-9069b575bc4d",
+      "name": "Theraband Diagonal Patterns (D1/D2)",
+      "category": "Strengthening",
+      "purpose": "Integrate shoulder–forearm coordination.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Integrate shoulder–forearm coordination."
+        },
+        {
+          "step": 2,
+          "instruction": "2 x 10 reps each pattern."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref28_Rehab_TennisGolferElbow.txt",
+      "sourceProtocol": "Lateral & Medial Epicondylitis (Tennis Elbow / Golfer’s Elbow) Rehabilitation",
+      "indicationsKeywords": [
+        "functional & maintenance"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Integrate shoulder–forearm coordination.",
+      "defaultSets": "10",
+      "defaultReps": "10",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [],
+      "equipmentNeeded": [
+        "Resistance band"
+      ],
+      "movementPlanes": [],
+      "difficulty": 3,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Chronic"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "5582ec0a-975b-4878-a0e5-87ef6641d270",
+      "name": "Push-Up Plus (Wall or Counter)",
+      "category": "Functional",
+      "purpose": "Activate serratus and support kinetic chain.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Activate serratus and support kinetic chain."
+        },
+        {
+          "step": 2,
+          "instruction": "2 x 10 reps."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref28_Rehab_TennisGolferElbow.txt",
+      "sourceProtocol": "Lateral & Medial Epicondylitis (Tennis Elbow / Golfer’s Elbow) Rehabilitation",
+      "indicationsKeywords": [
+        "functional & maintenance"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Activate serratus and support kinetic chain.",
+      "defaultSets": "10",
+      "defaultReps": "10",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [],
+      "equipmentNeeded": [
+        "Wall"
+      ],
+      "movementPlanes": [],
+      "difficulty": 3,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Chronic"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "65d4e929-c046-48a8-967c-b4f730819681",
+      "name": "Stretch Routine",
+      "category": "ROM",
+      "purpose": "",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Include flexor/extensor stretches, 20 sec each, 2x/day."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref28_Rehab_TennisGolferElbow.txt",
+      "sourceProtocol": "Lateral & Medial Epicondylitis (Tennis Elbow / Golfer’s Elbow) Rehabilitation",
+      "indicationsKeywords": [
+        "functional & maintenance"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "",
+      "defaultSets": "",
+      "defaultReps": "",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "20 sec",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 3,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Chronic"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "6590f078-590a-4a14-9dc0-c6d37ff8c3c5",
+      "name": "Ergonomic & Work Modifications",
+      "category": "Functional",
+      "purpose": "",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Neutral wrist at desk; alternate tasks to avoid repetition."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref28_Rehab_TennisGolferElbow.txt",
+      "sourceProtocol": "Lateral & Medial Epicondylitis (Tennis Elbow / Golfer’s Elbow) Rehabilitation",
+      "indicationsKeywords": [
+        "functional & maintenance"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "",
+      "defaultSets": "",
+      "defaultReps": "",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 3,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Chronic"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "0657e088-6c63-44c1-a35b-60f0db220128",
+      "name": "Forearm Foam Rolling",
+      "category": "Functional",
+      "purpose": "Maintain soft-tissue mobility.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Maintain soft-tissue mobility."
+        },
+        {
+          "step": 2,
+          "instruction": "30–45 seconds each forearm."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref28_Rehab_TennisGolferElbow.txt",
+      "sourceProtocol": "Lateral & Medial Epicondylitis (Tennis Elbow / Golfer’s Elbow) Rehabilitation",
+      "indicationsKeywords": [
+        "functional & maintenance"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Maintain soft-tissue mobility.",
+      "defaultSets": "",
+      "defaultReps": "",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "30–45 sec",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [],
+      "equipmentNeeded": [
+        "Foam pad"
+      ],
+      "movementPlanes": [],
+      "difficulty": 4,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Chronic"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "c041233d-9399-478a-8887-70bc2b8fe2e3",
+      "name": "Postural Reset Routine",
+      "category": "Functional",
+      "purpose": "",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Chin tuck → scapular set → shoulder roll → deep breath."
+        },
+        {
+          "step": 2,
+          "instruction": "Repeat 3–5x/day."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref28_Rehab_TennisGolferElbow.txt",
+      "sourceProtocol": "Lateral & Medial Epicondylitis (Tennis Elbow / Golfer’s Elbow) Rehabilitation",
+      "indicationsKeywords": [
+        "functional & maintenance"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "",
+      "defaultSets": "",
+      "defaultReps": "",
+      "defaultHold": "",
+      "defaultFrequency": "3–5x/day",
+      "defaultDuration": "",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 3,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Chronic"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    }
+  ]
+}

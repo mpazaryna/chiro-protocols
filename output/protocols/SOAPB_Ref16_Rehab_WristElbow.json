@@ -1,0 +1,1612 @@
+{
+  "protocol_ref": "refunknown",
+  "protocol_name": "Wrist & Elbow Pain / Lateral & Medial Epicondylitis / FOOSH / TFCC Rehabilitation",
+  "source_file": "SOAPB_Ref16_Rehab_WristElbow.txt",
+  "version": "1.0.0",
+  "last_updated": "2025-10-21T16:08:07.569031",
+  "schema_version": "1.0",
+  "phases": 5,
+  "total_exercises": 33,
+  "exercises": [
+    {
+      "exerciseID": "e172ddca-56e4-4c33-bde1-027f44a71f0f",
+      "name": "Rest & Positioning",
+      "category": "Functional",
+      "purpose": "Avoid repetitive gripping, lifting, or twisting.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Avoid repetitive gripping, lifting, or twisting."
+        },
+        {
+          "step": 2,
+          "instruction": "Keep wrist in neutral with optional brace support during aggravating tasks."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref16_Rehab_WristElbow.txt",
+      "sourceProtocol": "Wrist & Elbow Pain / Lateral & Medial Epicondylitis / FOOSH / TFCC Rehabilitation",
+      "indicationsKeywords": [
+        "acute"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Avoid repetitive gripping, lifting, or twisting.",
+      "defaultSets": "",
+      "defaultReps": "",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [
+        "Seated"
+      ],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 1,
+      "loadLevel": "Non-Weight Bearing",
+      "conditionClassifications": [
+        "Acute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "d2178cc4-f216-4d29-bc29-54c3230935b4",
+      "name": "Gentle Wrist AROM (Pain-Free)",
+      "category": "ROM",
+      "purpose": "",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Flexion, extension, radial & ulnar deviation."
+        },
+        {
+          "step": 2,
+          "instruction": "10 slow reps each direction, several times daily."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref16_Rehab_WristElbow.txt",
+      "sourceProtocol": "Wrist & Elbow Pain / Lateral & Medial Epicondylitis / FOOSH / TFCC Rehabilitation",
+      "indicationsKeywords": [
+        "acute"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "",
+      "defaultSets": "",
+      "defaultReps": "",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 1,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Acute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "62bb5057-9279-4577-b73d-121cad5a70da",
+      "name": "Wrist Circles",
+      "category": "ROM",
+      "purpose": "Maintain mobility without stressing tendons.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Maintain mobility without stressing tendons."
+        },
+        {
+          "step": 2,
+          "instruction": "10 small circles each way, 2 sets."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref16_Rehab_WristElbow.txt",
+      "sourceProtocol": "Wrist & Elbow Pain / Lateral & Medial Epicondylitis / FOOSH / TFCC Rehabilitation",
+      "indicationsKeywords": [
+        "acute"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Maintain mobility without stressing tendons.",
+      "defaultSets": "2",
+      "defaultReps": "",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 1,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Acute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "48e8ba50-8ffd-4cac-bd70-5efb44937f21",
+      "name": "Isometric Wrist Extension (for Lateral Epicondylitis)",
+      "category": "Functional",
+      "purpose": "",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Press back of hand into resistance (table or other hand), hold 5 seconds."
+        },
+        {
+          "step": 2,
+          "instruction": "10 reps, 2 sets."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref16_Rehab_WristElbow.txt",
+      "sourceProtocol": "Wrist & Elbow Pain / Lateral & Medial Epicondylitis / FOOSH / TFCC Rehabilitation",
+      "indicationsKeywords": [
+        "acute"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "",
+      "defaultSets": "10",
+      "defaultReps": "10",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "5 sec",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 1,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Acute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "e1c3b9d4-15d9-464f-87d3-401f698078ef",
+      "name": "Isometric Wrist Flexion (for Medial Epicondylitis)",
+      "category": "ROM",
+      "purpose": "",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Palm facing up, press into other hand; hold 5 seconds."
+        },
+        {
+          "step": 2,
+          "instruction": "10 reps, 2 sets."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref16_Rehab_WristElbow.txt",
+      "sourceProtocol": "Wrist & Elbow Pain / Lateral & Medial Epicondylitis / FOOSH / TFCC Rehabilitation",
+      "indicationsKeywords": [
+        "acute"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "",
+      "defaultSets": "10",
+      "defaultReps": "10",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "5 sec",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 1,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Acute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "a90804e5-fd5f-4948-87d6-dbab688e1436",
+      "name": "Forearm Supination / Pronation (Pain-Free)",
+      "category": "Functional",
+      "purpose": "",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Elbow bent 90°, rotate palm up/down slowly."
+        },
+        {
+          "step": 2,
+          "instruction": "10 reps, 2 sets."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref16_Rehab_WristElbow.txt",
+      "sourceProtocol": "Wrist & Elbow Pain / Lateral & Medial Epicondylitis / FOOSH / TFCC Rehabilitation",
+      "indicationsKeywords": [
+        "acute"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "",
+      "defaultSets": "10",
+      "defaultReps": "10",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 1,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Acute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "7f945583-1aad-4204-9184-1a05d0c44250",
+      "name": "Gentle Wrist Stretch (Opposite Motion of Pain)",
+      "category": "ROM",
+      "purpose": "",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "For tennis elbow: wrist flexion with elbow straight."
+        },
+        {
+          "step": 2,
+          "instruction": "For golfer’s elbow: wrist extension with elbow straight."
+        },
+        {
+          "step": 3,
+          "instruction": "Hold 15–20 seconds, 2–3 reps."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref16_Rehab_WristElbow.txt",
+      "sourceProtocol": "Wrist & Elbow Pain / Lateral & Medial Epicondylitis / FOOSH / TFCC Rehabilitation",
+      "indicationsKeywords": [
+        "acute"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "",
+      "defaultSets": "2–3",
+      "defaultReps": "2–3",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "15–20 sec",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [
+        "Seated"
+      ],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 1,
+      "loadLevel": "Non-Weight Bearing",
+      "conditionClassifications": [
+        "Acute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "a7170bb8-3264-4f86-8d62-9f7920f3fae6",
+      "name": "Soft Tissue Massage (Forearm)",
+      "category": "Functional",
+      "purpose": "",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Gentle self-massage along forearm muscles 1–2 minutes daily."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref16_Rehab_WristElbow.txt",
+      "sourceProtocol": "Wrist & Elbow Pain / Lateral & Medial Epicondylitis / FOOSH / TFCC Rehabilitation",
+      "indicationsKeywords": [
+        "acute"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "",
+      "defaultSets": "",
+      "defaultReps": "",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "1–2 min",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 1,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Acute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "cf86b243-cdc6-4f6a-abab-9417b8f467c0",
+      "name": "Eccentric Wrist Extension (for Tennis Elbow)",
+      "category": "Functional",
+      "purpose": "",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Hold light weight (1–2 lb), assist lift with other hand, lower slowly over 3–4 seconds."
+        },
+        {
+          "step": 2,
+          "instruction": "2 x 10 reps."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref16_Rehab_WristElbow.txt",
+      "sourceProtocol": "Wrist & Elbow Pain / Lateral & Medial Epicondylitis / FOOSH / TFCC Rehabilitation",
+      "indicationsKeywords": [
+        "subacute"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "",
+      "defaultSets": "10",
+      "defaultReps": "10",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "3–4 sec",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 1,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Acute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "a840cc78-28bd-484b-b3cd-08d0fb856dcd",
+      "name": "Eccentric Wrist Flexion (for Golfer’s Elbow)",
+      "category": "ROM",
+      "purpose": "",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Same pattern: assist up, lower down slowly."
+        },
+        {
+          "step": 2,
+          "instruction": "2 x 10 reps."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref16_Rehab_WristElbow.txt",
+      "sourceProtocol": "Wrist & Elbow Pain / Lateral & Medial Epicondylitis / FOOSH / TFCC Rehabilitation",
+      "indicationsKeywords": [
+        "subacute"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "",
+      "defaultSets": "10",
+      "defaultReps": "10",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 1,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Acute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "03fedcf4-96ee-4e1e-a890-626f99b1e73f",
+      "name": "Theraband Twist (FlexBar)",
+      "category": "ROM",
+      "purpose": "Controlled eccentric tendon loading (Tyler Twist).",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Controlled eccentric tendon loading (Tyler Twist)."
+        },
+        {
+          "step": 2,
+          "instruction": "10–15 slow reps, 1–2 sets."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref16_Rehab_WristElbow.txt",
+      "sourceProtocol": "Wrist & Elbow Pain / Lateral & Medial Epicondylitis / FOOSH / TFCC Rehabilitation",
+      "indicationsKeywords": [
+        "subacute"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Controlled eccentric tendon loading (Tyler Twist).",
+      "defaultSets": "1–2",
+      "defaultReps": "",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [],
+      "equipmentNeeded": [
+        "Resistance band"
+      ],
+      "movementPlanes": [],
+      "difficulty": 1,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Acute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "bcf77e7e-9f95-4469-b4c0-1103ce9f31b1",
+      "name": "Forearm Supination/Pronation with Light Resistance",
+      "category": "Balance",
+      "purpose": "",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Use hammer handle or light dumbbell, rotate slowly."
+        },
+        {
+          "step": 2,
+          "instruction": "2 x 10 reps each direction."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref16_Rehab_WristElbow.txt",
+      "sourceProtocol": "Wrist & Elbow Pain / Lateral & Medial Epicondylitis / FOOSH / TFCC Rehabilitation",
+      "indicationsKeywords": [
+        "balance training",
+        "subacute",
+        "fall prevention"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "",
+      "defaultSets": "10",
+      "defaultReps": "10",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 1,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Acute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "91127f4e-bcfb-4804-b577-4b2f55d3e961",
+      "name": "Grip Strength (Soft Ball or Putty)",
+      "category": "Functional",
+      "purpose": "",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Gentle squeeze, hold 3 seconds."
+        },
+        {
+          "step": 2,
+          "instruction": "2 x 10 reps."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref16_Rehab_WristElbow.txt",
+      "sourceProtocol": "Wrist & Elbow Pain / Lateral & Medial Epicondylitis / FOOSH / TFCC Rehabilitation",
+      "indicationsKeywords": [
+        "subacute"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "",
+      "defaultSets": "10",
+      "defaultReps": "10",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "3 sec",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 1,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Acute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "5162aae6-83f0-4bf6-8a9e-ff28aeb7142c",
+      "name": "Radial / Ulnar Deviation with Light Weight",
+      "category": "Strengthening",
+      "purpose": "",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Rest forearm on table, move wrist side-to-side slowly."
+        },
+        {
+          "step": 2,
+          "instruction": "2 x 10 reps each way."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref16_Rehab_WristElbow.txt",
+      "sourceProtocol": "Wrist & Elbow Pain / Lateral & Medial Epicondylitis / FOOSH / TFCC Rehabilitation",
+      "indicationsKeywords": [
+        "subacute"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "",
+      "defaultSets": "10",
+      "defaultReps": "10",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 1,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Acute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "ca887843-7ea3-462d-81a2-79a37a80837a",
+      "name": "Wrist Flexor / Extensor Stretch",
+      "category": "ROM",
+      "purpose": "",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Hold 20 seconds, 2–3 reps each."
+        },
+        {
+          "step": 2,
+          "instruction": "Repeat multiple times daily for flexibility."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref16_Rehab_WristElbow.txt",
+      "sourceProtocol": "Wrist & Elbow Pain / Lateral & Medial Epicondylitis / FOOSH / TFCC Rehabilitation",
+      "indicationsKeywords": [
+        "subacute"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "",
+      "defaultSets": "2–3",
+      "defaultReps": "2–3",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "20 sec",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 1,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Acute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "f02f0792-b0e0-40a6-9fd3-4c1534ed9735",
+      "name": "Prayer Stretch (Palms Together)",
+      "category": "ROM",
+      "purpose": "Open wrist flexors and pronators.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Open wrist flexors and pronators."
+        },
+        {
+          "step": 2,
+          "instruction": "Hold 15–20 seconds, 2 reps."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref16_Rehab_WristElbow.txt",
+      "sourceProtocol": "Wrist & Elbow Pain / Lateral & Medial Epicondylitis / FOOSH / TFCC Rehabilitation",
+      "indicationsKeywords": [
+        "subacute"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Open wrist flexors and pronators.",
+      "defaultSets": "2",
+      "defaultReps": "2",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "15–20 sec",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 1,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Acute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "20ca49fb-d034-4db7-b8b2-165e7bfb6e83",
+      "name": "Theraband Resistance – All Directions",
+      "category": "Balance",
+      "purpose": "",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Wrist flexion, extension, radial/ulnar deviation."
+        },
+        {
+          "step": 2,
+          "instruction": "2 x 10 reps per direction, light to moderate resistance."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref16_Rehab_WristElbow.txt",
+      "sourceProtocol": "Wrist & Elbow Pain / Lateral & Medial Epicondylitis / FOOSH / TFCC Rehabilitation",
+      "indicationsKeywords": [
+        "balance training",
+        "fall prevention",
+        "functional strength & proprioception"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "",
+      "defaultSets": "10",
+      "defaultReps": "10",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [],
+      "equipmentNeeded": [
+        "Resistance band"
+      ],
+      "movementPlanes": [],
+      "difficulty": 2,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Subacute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "1de1c181-5751-473d-8ed4-4565b7248c9d",
+      "name": "Forearm Plank on Fists or Hands (As Tolerated)",
+      "category": "Functional",
+      "purpose": "Engage entire kinetic chain and wrist stabilizers.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Engage entire kinetic chain and wrist stabilizers."
+        },
+        {
+          "step": 2,
+          "instruction": "Hold 10–20 seconds, 2 reps."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref16_Rehab_WristElbow.txt",
+      "sourceProtocol": "Wrist & Elbow Pain / Lateral & Medial Epicondylitis / FOOSH / TFCC Rehabilitation",
+      "indicationsKeywords": [
+        "functional strength & proprioception"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Engage entire kinetic chain and wrist stabilizers.",
+      "defaultSets": "2",
+      "defaultReps": "2",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "10–20 sec",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 2,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Subacute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "911f4a16-6eb8-4c91-ad72-c4df0916c876",
+      "name": "Modified Push-Up Plus (Wall or Counter)",
+      "category": "Functional",
+      "purpose": "",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Focus on scapular protraction to reduce distal overload."
+        },
+        {
+          "step": 2,
+          "instruction": "2 x 10 reps."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref16_Rehab_WristElbow.txt",
+      "sourceProtocol": "Wrist & Elbow Pain / Lateral & Medial Epicondylitis / FOOSH / TFCC Rehabilitation",
+      "indicationsKeywords": [
+        "functional strength & proprioception"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "",
+      "defaultSets": "10",
+      "defaultReps": "10",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [],
+      "equipmentNeeded": [
+        "Wall"
+      ],
+      "movementPlanes": [],
+      "difficulty": 2,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Subacute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "7c357c37-1f93-4eba-9fb3-8f503b34f118",
+      "name": "Wrist Circles with Small Ball (Stability Training)",
+      "category": "ROM",
+      "purpose": "",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Palm on small ball; draw small circles keeping shoulder and elbow relaxed."
+        },
+        {
+          "step": 2,
+          "instruction": "2 x 30 seconds."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref16_Rehab_WristElbow.txt",
+      "sourceProtocol": "Wrist & Elbow Pain / Lateral & Medial Epicondylitis / FOOSH / TFCC Rehabilitation",
+      "indicationsKeywords": [
+        "functional strength & proprioception"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "",
+      "defaultSets": "",
+      "defaultReps": "",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "30 sec",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 2,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Subacute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "fba6dfe3-f33d-45f7-9887-b48148cff172",
+      "name": "Elastic Band Finger Extensions",
+      "category": "Functional",
+      "purpose": "",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Place band around fingers, open hand slowly against resistance."
+        },
+        {
+          "step": 2,
+          "instruction": "2 x 15 reps."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref16_Rehab_WristElbow.txt",
+      "sourceProtocol": "Wrist & Elbow Pain / Lateral & Medial Epicondylitis / FOOSH / TFCC Rehabilitation",
+      "indicationsKeywords": [
+        "functional strength & proprioception"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "",
+      "defaultSets": "15",
+      "defaultReps": "15",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 2,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Subacute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "8724245b-cc57-47b2-8a4e-b017454e3ffd",
+      "name": "Finger-to-Thumb Opposition Drill",
+      "category": "Functional",
+      "purpose": "Improve coordination and dexterity.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Improve coordination and dexterity."
+        },
+        {
+          "step": 2,
+          "instruction": "Touch each fingertip to thumb, 2 rounds."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref16_Rehab_WristElbow.txt",
+      "sourceProtocol": "Wrist & Elbow Pain / Lateral & Medial Epicondylitis / FOOSH / TFCC Rehabilitation",
+      "indicationsKeywords": [
+        "functional strength & proprioception"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Improve coordination and dexterity.",
+      "defaultSets": "",
+      "defaultReps": "",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [
+        "Seated"
+      ],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 2,
+      "loadLevel": "Non-Weight Bearing",
+      "conditionClassifications": [
+        "Subacute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "08fddc92-24a5-4a7d-9ff8-5a331b19f6e7",
+      "name": "Wrist Neutral Loading (Palm Down on Table)",
+      "category": "Functional",
+      "purpose": "",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Apply gentle downward pressure through hand, hold 5 seconds."
+        },
+        {
+          "step": 2,
+          "instruction": "10 reps, 2 sets."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref16_Rehab_WristElbow.txt",
+      "sourceProtocol": "Wrist & Elbow Pain / Lateral & Medial Epicondylitis / FOOSH / TFCC Rehabilitation",
+      "indicationsKeywords": [
+        "tfcc & foosh-specific stabilization"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "",
+      "defaultSets": "10",
+      "defaultReps": "10",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "5 sec",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 2,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Subacute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "a3a4b465-70db-4f7a-930d-c737bc79cadd",
+      "name": "Weight Bearing Rock Backs (Quadruped)",
+      "category": "Strengthening",
+      "purpose": "",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Hands under shoulders, gently shift weight forward/back."
+        },
+        {
+          "step": 2,
+          "instruction": "10 reps, 2 sets; stay in pain-free range."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref16_Rehab_WristElbow.txt",
+      "sourceProtocol": "Wrist & Elbow Pain / Lateral & Medial Epicondylitis / FOOSH / TFCC Rehabilitation",
+      "indicationsKeywords": [
+        "tfcc & foosh-specific stabilization"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "",
+      "defaultSets": "10",
+      "defaultReps": "10",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 2,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Subacute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "05ce321f-dd44-4c1a-827c-f307cb3be96a",
+      "name": "Ball-on-Wall Circles (Closed-Chain)",
+      "category": "ROM",
+      "purpose": "",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Place hand on small ball at wall height; draw circles clockwise/counterclockwise."
+        },
+        {
+          "step": 2,
+          "instruction": "2 x 30 seconds."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref16_Rehab_WristElbow.txt",
+      "sourceProtocol": "Wrist & Elbow Pain / Lateral & Medial Epicondylitis / FOOSH / TFCC Rehabilitation",
+      "indicationsKeywords": [
+        "tfcc & foosh-specific stabilization"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "",
+      "defaultSets": "",
+      "defaultReps": "",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "30 sec",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [],
+      "equipmentNeeded": [
+        "Wall"
+      ],
+      "movementPlanes": [],
+      "difficulty": 2,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Subacute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "c47718c6-4ecf-4d67-b29b-4b380c49111b",
+      "name": "Pronation–Supination with Hammer (End-Range Control)",
+      "category": "ROM",
+      "purpose": "",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Light hammer; rotate slowly under control."
+        },
+        {
+          "step": 2,
+          "instruction": "2 x 10 reps."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref16_Rehab_WristElbow.txt",
+      "sourceProtocol": "Wrist & Elbow Pain / Lateral & Medial Epicondylitis / FOOSH / TFCC Rehabilitation",
+      "indicationsKeywords": [
+        "tfcc & foosh-specific stabilization"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "",
+      "defaultSets": "10",
+      "defaultReps": "10",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 2,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Subacute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "c52f38e1-3871-4ce4-8f8c-c6c50478251e",
+      "name": "Resisted Wrist Stability Holds (Isometric, Band Around Hand)",
+      "category": "Functional",
+      "purpose": "",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Hold band in neutral wrist position; resist slight pulls."
+        },
+        {
+          "step": 2,
+          "instruction": "3 x 10-second holds."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref16_Rehab_WristElbow.txt",
+      "sourceProtocol": "Wrist & Elbow Pain / Lateral & Medial Epicondylitis / FOOSH / TFCC Rehabilitation",
+      "indicationsKeywords": [
+        "tfcc & foosh-specific stabilization"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "",
+      "defaultSets": "",
+      "defaultReps": "",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [
+        "Seated"
+      ],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 2,
+      "loadLevel": "Non-Weight Bearing",
+      "conditionClassifications": [
+        "Subacute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "2072e5e3-2ee8-4adb-a53e-0f25b068dffa",
+      "name": "Grip–Release Drill",
+      "category": "Functional",
+      "purpose": "",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Lightly grip towel or ball, hold 3 seconds, release slowly."
+        },
+        {
+          "step": 2,
+          "instruction": "2 x 10 reps."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref16_Rehab_WristElbow.txt",
+      "sourceProtocol": "Wrist & Elbow Pain / Lateral & Medial Epicondylitis / FOOSH / TFCC Rehabilitation",
+      "indicationsKeywords": [
+        "tfcc & foosh-specific stabilization"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "",
+      "defaultSets": "10",
+      "defaultReps": "10",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "3 sec",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 2,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Subacute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "a9d0aa3d-fffd-4c80-aa9a-934c3d2d080b",
+      "name": "Farmers Carry (Light Weight)",
+      "category": "Strengthening",
+      "purpose": "",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Carry dumbbells or small kettlebells 20 feet."
+        },
+        {
+          "step": 2,
+          "instruction": "2–3 rounds, maintain wrist neutral."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref16_Rehab_WristElbow.txt",
+      "sourceProtocol": "Wrist & Elbow Pain / Lateral & Medial Epicondylitis / FOOSH / TFCC Rehabilitation",
+      "indicationsKeywords": [
+        "return to function"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "",
+      "defaultSets": "",
+      "defaultReps": "",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 2,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Subacute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "832a735f-f3b9-4870-838f-abd480bf8045",
+      "name": "Wrist “Clock” Pattern",
+      "category": "Functional",
+      "purpose": "",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Trace circular and diagonal patterns with hand in air."
+        },
+        {
+          "step": 2,
+          "instruction": "2 rounds, 30 seconds each."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref16_Rehab_WristElbow.txt",
+      "sourceProtocol": "Wrist & Elbow Pain / Lateral & Medial Epicondylitis / FOOSH / TFCC Rehabilitation",
+      "indicationsKeywords": [
+        "return to function"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "",
+      "defaultSets": "",
+      "defaultReps": "",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "30 sec",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 2,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Subacute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "fbdad59a-53cc-4562-b4fe-85cfccf00c45",
+      "name": "Functional Push / Pull (Light Band or Cable)",
+      "category": "Functional",
+      "purpose": "",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Simulate work or sport motions under control."
+        },
+        {
+          "step": 2,
+          "instruction": "2 x 10 reps each direction."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref16_Rehab_WristElbow.txt",
+      "sourceProtocol": "Wrist & Elbow Pain / Lateral & Medial Epicondylitis / FOOSH / TFCC Rehabilitation",
+      "indicationsKeywords": [
+        "return to function"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "",
+      "defaultSets": "10",
+      "defaultReps": "10",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 2,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Subacute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "48c27371-1afa-4739-a8d0-547ede125a72",
+      "name": "Weighted Ball or Hammer Rotations",
+      "category": "Strengthening",
+      "purpose": "",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Grip near end of handle, rotate in small arcs to strengthen wrist control."
+        },
+        {
+          "step": 2,
+          "instruction": "2 x 10 reps."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref16_Rehab_WristElbow.txt",
+      "sourceProtocol": "Wrist & Elbow Pain / Lateral & Medial Epicondylitis / FOOSH / TFCC Rehabilitation",
+      "indicationsKeywords": [
+        "return to function"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "",
+      "defaultSets": "10",
+      "defaultReps": "10",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 2,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Subacute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "045c8c9b-064d-43cd-9ca2-de067ab4a0b0",
+      "name": "Advanced Grip Endurance (Towel Twist or Carry)",
+      "category": "Functional",
+      "purpose": "",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Wring towel slowly or carry towel roll for time (20–30 sec holds)."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref16_Rehab_WristElbow.txt",
+      "sourceProtocol": "Wrist & Elbow Pain / Lateral & Medial Epicondylitis / FOOSH / TFCC Rehabilitation",
+      "indicationsKeywords": [
+        "return to function"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "",
+      "defaultSets": "",
+      "defaultReps": "",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "20–30 sec hold",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 4,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Subacute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    }
+  ]
+}

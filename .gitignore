@@ -1,0 +1,19 @@
+# Google API Credentials (NEVER commit these)
+credentials/
+protocols.json
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+
+# macOS
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo

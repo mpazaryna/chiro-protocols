@@ -1,0 +1,63 @@
+﻿# SOAPB Reference: Normal Spinal Range of Motion (in Degrees)
+# Purpose: Use when quantifying ROM in exam or re-exam notes.
+# Note: When describing motion qualitatively (mild/moderate/severe loss), numeric values are not required.
+
+
+──────────────────────────────
+## Cervical Spine (Normal ROM)
+──────────────────────────────
+Flexion: 50°
+Extension: 50°
+Lateral Flexion (Left/Right): 45°
+Rotation (Left/Right): 80°
+
+
+──────────────────────────────
+## Thoracic Spine (Approximate)
+──────────────────────────────
+Flexion: 50°
+Extension: 25°
+Lateral Flexion: 20°
+Rotation: 35°
+
+
+──────────────────────────────
+## Lumbar Spine (Normal ROM)
+──────────────────────────────
+Flexion: 60°
+Extension: 25°
+Lateral Flexion (Left/Right): 25°
+Rotation (Left/Right): 10°
+
+
+──────────────────────────────
+## Shoulder (Normal ROM)
+──────────────────────────────
+Flexion: 180°
+Extension: 50°
+Abduction: 180°
+Adduction: 35°
+Internal Rotation: 90°
+External Rotation: 80°
+
+
+──────────────────────────────
+## Hamstrings (Normal ROM)
+──────────────────────────────
+Extension: 90°
+
+
+──────────────────────────────
+## Quadriceps (Normal ROM)
+──────────────────────────────
+Extension: 135°
+
+
+──────────────────────────────
+## Notes
+──────────────────────────────
+- Use numeric degrees when documenting objective exam findings.
+- Record patient values as “X° (Normal = Y°)” for clarity.
+  Example: “Flexion: 40° (Normal = 50°) – mild restriction.”
+- Use qualitative terms (mild/moderate/severe loss) if degrees not measured.
+- Reference CPT: 99202–99215 or 97110 when ROM testing performed as part of exam.

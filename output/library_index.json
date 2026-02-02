@@ -1,0 +1,200 @@
+{
+  "version": "1.0.0",
+  "last_updated": "2025-10-21T16:08:07.583043",
+  "total_protocols": 24,
+  "total_exercises": 649,
+  "protocols": [
+    {
+      "protocol_ref": "refunknown",
+      "protocol_name": "Low Back Pain / Lumbar Strain–Sprain Rehabilitation",
+      "source_file": "SOAPB_Ref10_Rehab_LowBackPain.txt",
+      "output_file": "SOAPB_Ref10_Rehab_LowBackPain.json",
+      "exercise_count": 25,
+      "phases": 4
+    },
+    {
+      "protocol_ref": "refunknown",
+      "protocol_name": "Sacroiliac Joint Dysfunction / Pelvic Stabilization Rehabilitation",
+      "source_file": "SOAPB_Ref11_Rehab_SI_Pain.txt",
+      "output_file": "SOAPB_Ref11_Rehab_SI_Pain.json",
+      "exercise_count": 25,
+      "phases": 4
+    },
+    {
+      "protocol_ref": "refunknown",
+      "protocol_name": "Shoulder Pain / Rotator Cuff / Scapular Dysfunction Rehabilitation",
+      "source_file": "SOAPB_Ref12_Rehab_ShoulderPain.txt",
+      "output_file": "SOAPB_Ref12_Rehab_ShoulderPain.json",
+      "exercise_count": 35,
+      "phases": 4
+    },
+    {
+      "protocol_ref": "refunknown",
+      "protocol_name": "Ankle Sprain / Instability Rehabilitation",
+      "source_file": "SOAPB_Ref13_Rehab_AnkleSprain.txt",
+      "output_file": "SOAPB_Ref13_Rehab_AnkleSprain.json",
+      "exercise_count": 32,
+      "phases": 4
+    },
+    {
+      "protocol_ref": "refunknown",
+      "protocol_name": "Hip Pain / Gluteal Weakness / Trochanteric Bursitis Rehabilitation",
+      "source_file": "SOAPB_Ref14_Rehab_HipPain.txt",
+      "output_file": "SOAPB_Ref14_Rehab_HipPain.json",
+      "exercise_count": 26,
+      "phases": 4
+    },
+    {
+      "protocol_ref": "refunknown",
+      "protocol_name": "Knee Pain / Patellofemoral / Meniscal / Postural Rehabilitation",
+      "source_file": "SOAPB_Ref15_Rehab_KneePain.txt",
+      "output_file": "SOAPB_Ref15_Rehab_KneePain.json",
+      "exercise_count": 33,
+      "phases": 4
+    },
+    {
+      "protocol_ref": "refunknown",
+      "protocol_name": "Wrist & Elbow Pain / Lateral & Medial Epicondylitis / FOOSH / TFCC Rehabilitation",
+      "source_file": "SOAPB_Ref16_Rehab_WristElbow.txt",
+      "output_file": "SOAPB_Ref16_Rehab_WristElbow.json",
+      "exercise_count": 33,
+      "phases": 5
+    },
+    {
+      "protocol_ref": "refunknown",
+      "protocol_name": "Thoracic Spine / Upper Back Pain / Postural Dysfunction Rehabilitation",
+      "source_file": "SOAPB_Ref17_Rehab_ThoracicPain.txt",
+      "output_file": "SOAPB_Ref17_Rehab_ThoracicPain.json",
+      "exercise_count": 25,
+      "phases": 4
+    },
+    {
+      "protocol_ref": "refunknown",
+      "protocol_name": "Post-Surgical Shoulder Rehabilitation",
+      "source_file": "SOAPB_Ref19_Rehab_ShoulderPostSurgical.txt",
+      "output_file": "SOAPB_Ref19_Rehab_ShoulderPostSurgical.json",
+      "exercise_count": 32,
+      "phases": 5
+    },
+    {
+      "protocol_ref": "refunknown",
+      "protocol_name": "Lumbar Disc / Core Stabilization Rehabilitation",
+      "source_file": "SOAPB_Ref20_Rehab_LumbarDisc_Core.txt",
+      "output_file": "SOAPB_Ref20_Rehab_LumbarDisc_Core.json",
+      "exercise_count": 28,
+      "phases": 4
+    },
+    {
+      "protocol_ref": "refunknown",
+      "protocol_name": "Cervicogenic Headache / Upper Cervical Dysfunction Rehabilitation",
+      "source_file": "SOAPB_Ref21_Rehab_CervicogenicHeadache.txt",
+      "output_file": "SOAPB_Ref21_Rehab_CervicogenicHeadache.json",
+      "exercise_count": 23,
+      "phases": 4
+    },
+    {
+      "protocol_ref": "refunknown",
+      "protocol_name": "TMJ Dysfunction / Cervicogenic Integration Rehabilitation",
+      "source_file": "SOAPB_Ref22_Rehab_TMJ_CervicalIntegration.txt",
+      "output_file": "SOAPB_Ref22_Rehab_TMJ_CervicalIntegration.json",
+      "exercise_count": 23,
+      "phases": 4
+    },
+    {
+      "protocol_ref": "refunknown",
+      "protocol_name": "Thoracic Outlet Syndrome (TOS) / Neurovascular Entrapment Rehabilitation",
+      "source_file": "SOAPB_Ref23_Rehab_ThoracicOutlet.txt",
+      "output_file": "SOAPB_Ref23_Rehab_ThoracicOutlet.json",
+      "exercise_count": 26,
+      "phases": 4
+    },
+    {
+      "protocol_ref": "refunknown",
+      "protocol_name": "Hip Flexor / Rectus Femoris / Iliopsoas Strain Rehabilitation",
+      "source_file": "SOAPB_Ref24_Rehab_HipFlexor_Strains.txt",
+      "output_file": "SOAPB_Ref24_Rehab_HipFlexor_Strains.json",
+      "exercise_count": 28,
+      "phases": 4
+    },
+    {
+      "protocol_ref": "refunknown",
+      "protocol_name": "Rib Pain / Intercostal Strain / Costovertebral Restriction Rehabilitation",
+      "source_file": "SOAPB_Ref25_Rehab_RibPain_CostalRestriction.txt",
+      "output_file": "SOAPB_Ref25_Rehab_RibPain_CostalRestriction.json",
+      "exercise_count": 25,
+      "phases": 4
+    },
+    {
+      "protocol_ref": "refunknown",
+      "protocol_name": "Carpal Tunnel Syndrome (CTS) / Median Nerve Entrapment Rehabilitation",
+      "source_file": "SOAPB_Ref26_Rehab_CarpalTunnel.txt",
+      "output_file": "SOAPB_Ref26_Rehab_CarpalTunnel.json",
+      "exercise_count": 27,
+      "phases": 4
+    },
+    {
+      "protocol_ref": "refunknown",
+      "protocol_name": "Scoliosis / Postural Control Rehabilitation",
+      "source_file": "SOAPB_Ref27_Rehab_Scoliosis_PosturalControl.txt",
+      "output_file": "SOAPB_Ref27_Rehab_Scoliosis_PosturalControl.json",
+      "exercise_count": 27,
+      "phases": 4
+    },
+    {
+      "protocol_ref": "refunknown",
+      "protocol_name": "Lateral & Medial Epicondylitis (Tennis Elbow / Golfer’s Elbow) Rehabilitation",
+      "source_file": "SOAPB_Ref28_Rehab_TennisGolferElbow.txt",
+      "output_file": "SOAPB_Ref28_Rehab_TennisGolferElbow.json",
+      "exercise_count": 28,
+      "phases": 4
+    },
+    {
+      "protocol_ref": "refunknown",
+      "protocol_name": "Thoracic Hyperkyphosis / Postural Correction Rehabilitation",
+      "source_file": "SOAPB_Ref29_Rehab_Kyphosis_PosturalCorrection.txt",
+      "output_file": "SOAPB_Ref29_Rehab_Kyphosis_PosturalCorrection.json",
+      "exercise_count": 26,
+      "phases": 4
+    },
+    {
+      "protocol_ref": "refunknown",
+      "protocol_name": "Piriformis Syndrome / Deep Gluteal Entrapment Rehabilitation",
+      "source_file": "SOAPB_Ref30_Rehab_PiriformisSyndrome.txt",
+      "output_file": "SOAPB_Ref30_Rehab_PiriformisSyndrome.json",
+      "exercise_count": 27,
+      "phases": 4
+    },
+    {
+      "protocol_ref": "refunknown",
+      "protocol_name": "Vestibular / Balance / Positional Vertigo Rehabilitation",
+      "source_file": "SOAPB_Ref31_Rehab_VestibularBalance.txt",
+      "output_file": "SOAPB_Ref31_Rehab_VestibularBalance.json",
+      "exercise_count": 20,
+      "phases": 4
+    },
+    {
+      "protocol_ref": "refunknown",
+      "protocol_name": "Core Endurance / Functional Return Rehabilitation",
+      "source_file": "SOAPB_Ref32_Rehab_CoreEndurance_FunctionalReturn.txt",
+      "output_file": "SOAPB_Ref32_Rehab_CoreEndurance_FunctionalReturn.json",
+      "exercise_count": 24,
+      "phases": 4
+    },
+    {
+      "protocol_ref": "refunknown",
+      "protocol_name": "Cervical / Neck Pain Rehabilitation",
+      "source_file": "SOAPB_Ref8_Rehab_NeckPain.txt",
+      "output_file": "SOAPB_Ref8_Rehab_NeckPain.json",
+      "exercise_count": 33,
+      "phases": 6
+    },
+    {
+      "protocol_ref": "refunknown",
+      "protocol_name": "Whiplash / Cervical Acceleration–Deceleration Rehabilitation",
+      "source_file": "SOAPB_Ref9_Rehab_Whiplash.txt",
+      "output_file": "SOAPB_Ref9_Rehab_Whiplash.json",
+      "exercise_count": 18,
+      "phases": 3
+    }
+  ]
+}

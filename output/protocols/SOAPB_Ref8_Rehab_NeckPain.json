@@ -1,0 +1,1671 @@
+{
+  "protocol_ref": "refunknown",
+  "protocol_name": "Cervical / Neck Pain Rehabilitation",
+  "source_file": "SOAPB_Ref8_Rehab_NeckPain.txt",
+  "version": "1.0.0",
+  "last_updated": "2025-10-21T16:08:07.581747",
+  "schema_version": "1.0",
+  "phases": 6,
+  "total_exercises": 33,
+  "exercises": [
+    {
+      "exerciseID": "60ab45ee-1da0-4306-9128-a0e1a0e1740e",
+      "name": "Chin Tucks (Supine or Seated)",
+      "category": "Functional",
+      "purpose": "Activate deep cervical flexors and correct forward head posture.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Activate deep cervical flexors and correct forward head posture."
+        },
+        {
+          "step": 2,
+          "instruction": "10 reps x 2 sets; hold 3–5 seconds each."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref8_Rehab_NeckPain.txt",
+      "sourceProtocol": "Cervical / Neck Pain Rehabilitation",
+      "indicationsKeywords": [
+        "acute"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Activate deep cervical flexors and correct forward head posture.",
+      "defaultSets": "10",
+      "defaultReps": "10",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "3–5 sec",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [
+        "Seated",
+        "Supine"
+      ],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 1,
+      "loadLevel": "Non-Weight Bearing",
+      "conditionClassifications": [
+        "Acute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "47ebbea0-614f-438d-8006-7d9706cfee59",
+      "name": "Isometric Neck Holds (All Directions)",
+      "category": "Functional",
+      "purpose": "Build early stability without movement.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Build early stability without movement."
+        },
+        {
+          "step": 2,
+          "instruction": "Apply gentle pressure into hand (flexion, extension, lateral flexion)."
+        },
+        {
+          "step": 3,
+          "instruction": "5-second holds, 5 reps each direction."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref8_Rehab_NeckPain.txt",
+      "sourceProtocol": "Cervical / Neck Pain Rehabilitation",
+      "indicationsKeywords": [
+        "acute"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Build early stability without movement.",
+      "defaultSets": "5",
+      "defaultReps": "5",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 1,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Acute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "a935d4d4-a0fe-49ab-aabd-db24f3d833ee",
+      "name": "Scapular Retraction (Seated or Standing)",
+      "category": "Functional",
+      "purpose": "Reinforce postural control and unload cervical extensors.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Reinforce postural control and unload cervical extensors."
+        },
+        {
+          "step": 2,
+          "instruction": "2 x 10 reps, focusing on controlled squeeze."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref8_Rehab_NeckPain.txt",
+      "sourceProtocol": "Cervical / Neck Pain Rehabilitation",
+      "indicationsKeywords": [
+        "acute"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Reinforce postural control and unload cervical extensors.",
+      "defaultSets": "10",
+      "defaultReps": "10",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [
+        "Seated",
+        "Standing"
+      ],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 1,
+      "loadLevel": "Non-Weight Bearing",
+      "conditionClassifications": [
+        "Acute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "3e9658b1-ddbd-4e98-b1c8-cba082ba5136",
+      "name": "Upper Trapezius & Levator Scapulae Stretch",
+      "category": "ROM",
+      "purpose": "Decrease muscular tension contributing to pain.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Decrease muscular tension contributing to pain."
+        },
+        {
+          "step": 2,
+          "instruction": "Hold 20 seconds each side, repeat 2–3 times daily."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref8_Rehab_NeckPain.txt",
+      "sourceProtocol": "Cervical / Neck Pain Rehabilitation",
+      "indicationsKeywords": [
+        "acute"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Decrease muscular tension contributing to pain.",
+      "defaultSets": "",
+      "defaultReps": "",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "20 sec",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 1,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Acute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "aeade831-3036-4a51-8a23-68d8c5b6591a",
+      "name": "Cervical AROM (Pain-Free Range)",
+      "category": "ROM",
+      "purpose": "Maintain joint mobility and reduce stiffness.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Maintain joint mobility and reduce stiffness."
+        },
+        {
+          "step": 2,
+          "instruction": "Slow rotation, flexion/extension, side-bending — 5 reps each."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref8_Rehab_NeckPain.txt",
+      "sourceProtocol": "Cervical / Neck Pain Rehabilitation",
+      "indicationsKeywords": [
+        "acute"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Maintain joint mobility and reduce stiffness.",
+      "defaultSets": "5",
+      "defaultReps": "5",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 1,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Acute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "1eee4551-7d82-4560-8968-5ebb2c0a9fcf",
+      "name": "Wall Posture Drill",
+      "category": "Functional",
+      "purpose": "Reinforce neutral cervical alignment.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Reinforce neutral cervical alignment."
+        },
+        {
+          "step": 2,
+          "instruction": "Stand with head, shoulders, and hips against wall; retract chin gently."
+        },
+        {
+          "step": 3,
+          "instruction": "Hold 10 seconds, 10 reps."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref8_Rehab_NeckPain.txt",
+      "sourceProtocol": "Cervical / Neck Pain Rehabilitation",
+      "indicationsKeywords": [
+        "subacute"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Reinforce neutral cervical alignment.",
+      "defaultSets": "10",
+      "defaultReps": "10",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "10 sec",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [
+        "Standing"
+      ],
+      "equipmentNeeded": [
+        "Wall"
+      ],
+      "movementPlanes": [],
+      "difficulty": 1,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Acute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "4db889d1-d2bd-4ebe-b6aa-11e7db9293cb",
+      "name": "Shoulder Blade Squeezes (Scapular Setting)",
+      "category": "Functional",
+      "purpose": "Integrate scapular control with cervical posture.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Integrate scapular control with cervical posture."
+        },
+        {
+          "step": 2,
+          "instruction": "Hold 5 seconds, 2 x 10 reps."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref8_Rehab_NeckPain.txt",
+      "sourceProtocol": "Cervical / Neck Pain Rehabilitation",
+      "indicationsKeywords": [
+        "subacute"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Integrate scapular control with cervical posture.",
+      "defaultSets": "10",
+      "defaultReps": "10",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "5 sec",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 1,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Acute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "a08f5007-d299-44a2-8903-62c68f67213b",
+      "name": "Theraband Rows (Light Resistance)",
+      "category": "Balance",
+      "purpose": "Strengthen mid and lower trapezius to support cervical posture.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Strengthen mid and lower trapezius to support cervical posture."
+        },
+        {
+          "step": 2,
+          "instruction": "2 x 15 reps; focus on squeezing shoulder blades together."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref8_Rehab_NeckPain.txt",
+      "sourceProtocol": "Cervical / Neck Pain Rehabilitation",
+      "indicationsKeywords": [
+        "balance training",
+        "subacute",
+        "fall prevention"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Strengthen mid and lower trapezius to support cervical posture.",
+      "defaultSets": "15",
+      "defaultReps": "15",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [],
+      "equipmentNeeded": [
+        "Resistance band"
+      ],
+      "movementPlanes": [],
+      "difficulty": 1,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Acute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "40f37c1e-016d-4a51-9b9b-be4d184b5cbc",
+      "name": "Prone Cervical Retraction (“Chin Lift Off Table”)",
+      "category": "Functional",
+      "purpose": "Strengthen deep neck extensors.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Strengthen deep neck extensors."
+        },
+        {
+          "step": 2,
+          "instruction": "2 x 10 reps, slow controlled movement."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref8_Rehab_NeckPain.txt",
+      "sourceProtocol": "Cervical / Neck Pain Rehabilitation",
+      "indicationsKeywords": [
+        "subacute"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Strengthen deep neck extensors.",
+      "defaultSets": "10",
+      "defaultReps": "10",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [
+        "Supine"
+      ],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 1,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Acute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "db797188-0bd7-4f57-b50c-b746cbfc5d65",
+      "name": "Y/T/W Scapular Exercises (Prone or with Bands)",
+      "category": "Functional",
+      "purpose": "Strengthen postural stabilizers and endurance of cervical support muscles.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Strengthen postural stabilizers and endurance of cervical support muscles."
+        },
+        {
+          "step": 2,
+          "instruction": "Perform 2 x 10 reps each shape, maintain chin tuck throughout."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref8_Rehab_NeckPain.txt",
+      "sourceProtocol": "Cervical / Neck Pain Rehabilitation",
+      "indicationsKeywords": [
+        "functional"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Strengthen postural stabilizers and endurance of cervical support muscles.",
+      "defaultSets": "10",
+      "defaultReps": "10",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [
+        "Supine"
+      ],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 2,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Subacute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "da3c1e6e-4c93-463b-9a83-df9184ae1bc6",
+      "name": "Resistance Band Chin Retractions",
+      "category": "Balance",
+      "purpose": "Progress deep neck flexor activation against load.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Progress deep neck flexor activation against load."
+        },
+        {
+          "step": 2,
+          "instruction": "Light band, 2 x 10 reps."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref8_Rehab_NeckPain.txt",
+      "sourceProtocol": "Cervical / Neck Pain Rehabilitation",
+      "indicationsKeywords": [
+        "balance training",
+        "functional",
+        "fall prevention"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Progress deep neck flexor activation against load.",
+      "defaultSets": "10",
+      "defaultReps": "10",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [],
+      "equipmentNeeded": [
+        "Resistance band"
+      ],
+      "movementPlanes": [],
+      "difficulty": 2,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Subacute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "a1c2511f-0822-41fa-adc6-83d601aa05e5",
+      "name": "Postural Endurance Holds (Wall or Ball)",
+      "category": "Functional",
+      "purpose": "Train long-term stability under light load.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Train long-term stability under light load."
+        },
+        {
+          "step": 2,
+          "instruction": "Maintain retracted chin + scapular control 30 seconds x 3."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref8_Rehab_NeckPain.txt",
+      "sourceProtocol": "Cervical / Neck Pain Rehabilitation",
+      "indicationsKeywords": [
+        "functional"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Train long-term stability under light load.",
+      "defaultSets": "",
+      "defaultReps": "",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "30 sec",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [],
+      "equipmentNeeded": [
+        "Wall"
+      ],
+      "movementPlanes": [],
+      "difficulty": 2,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Subacute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "0adc62ec-4eb9-456d-9ef9-d84b22242f16",
+      "name": "Cervical Balance & Proprioception with Laser or Dowel",
+      "category": "Balance",
+      "purpose": "Re-establish neck position awareness.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Re-establish neck position awareness."
+        },
+        {
+          "step": 2,
+          "instruction": "Use a small laser/dowel to trace target on wall; 2 min total practice."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref8_Rehab_NeckPain.txt",
+      "sourceProtocol": "Cervical / Neck Pain Rehabilitation",
+      "indicationsKeywords": [
+        "balance training",
+        "functional",
+        "fall prevention"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Re-establish neck position awareness.",
+      "defaultSets": "",
+      "defaultReps": "",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "2 min",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [
+        "Seated"
+      ],
+      "equipmentNeeded": [
+        "Wall"
+      ],
+      "movementPlanes": [],
+      "difficulty": 2,
+      "loadLevel": "Non-Weight Bearing",
+      "conditionClassifications": [
+        "Subacute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "c8b4ffe6-aa10-4888-9392-93124b500d52",
+      "name": "Dynamic Scapular Mobility (Wall Slides / Angel on Wall)",
+      "category": "Functional",
+      "purpose": "Improve shoulder mobility while maintaining cervical neutrality.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Improve shoulder mobility while maintaining cervical neutrality."
+        },
+        {
+          "step": 2,
+          "instruction": "2 x 10 slow reps."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref8_Rehab_NeckPain.txt",
+      "sourceProtocol": "Cervical / Neck Pain Rehabilitation",
+      "indicationsKeywords": [
+        "functional"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Improve shoulder mobility while maintaining cervical neutrality.",
+      "defaultSets": "",
+      "defaultReps": "",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [],
+      "equipmentNeeded": [
+        "Wall"
+      ],
+      "movementPlanes": [],
+      "difficulty": 2,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Subacute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "6f637c93-ac82-4ab8-b051-f2b5882c3a41",
+      "name": "Ergonomic Breaks / Micro-Movement Routine",
+      "category": "Functional",
+      "purpose": "Prevent recurrence during desk work.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Prevent recurrence during desk work."
+        },
+        {
+          "step": 2,
+          "instruction": "Every 30–45 minutes: chin tuck + scapular squeeze x 10."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref8_Rehab_NeckPain.txt",
+      "sourceProtocol": "Cervical / Neck Pain Rehabilitation",
+      "indicationsKeywords": [
+        "functional"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Prevent recurrence during desk work.",
+      "defaultSets": "",
+      "defaultReps": "",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "30–45 min",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 2,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Subacute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "5efdffe2-b0ae-4ad9-a910-80ea39ce38b1",
+      "name": "Chin Tucks (Supine or Seated)",
+      "category": "Functional",
+      "purpose": "Activate deep cervical flexors and minimize forward head posture.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Activate deep cervical flexors and minimize forward head posture."
+        },
+        {
+          "step": 2,
+          "instruction": "10 reps, 2 sets, hold 3–5 seconds."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref8_Rehab_NeckPain.txt",
+      "sourceProtocol": "Cervical / Neck Pain Rehabilitation",
+      "indicationsKeywords": [
+        "acute"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Activate deep cervical flexors and minimize forward head posture.",
+      "defaultSets": "10",
+      "defaultReps": "10",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "3–5 sec",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [
+        "Seated",
+        "Supine"
+      ],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 1,
+      "loadLevel": "Non-Weight Bearing",
+      "conditionClassifications": [
+        "Acute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "9d85ab15-31d9-4d82-9076-c2a885dfec91",
+      "name": "Gentle Cervical AROM (Pain-Free Range)",
+      "category": "ROM",
+      "purpose": "",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Slow flexion, extension, rotation, and side-bending."
+        },
+        {
+          "step": 2,
+          "instruction": "5–10 reps each direction, 2–3x/day; stop before pain."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref8_Rehab_NeckPain.txt",
+      "sourceProtocol": "Cervical / Neck Pain Rehabilitation",
+      "indicationsKeywords": [
+        "acute"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "",
+      "defaultSets": "5–10",
+      "defaultReps": "5–10",
+      "defaultHold": "",
+      "defaultFrequency": "2–3x/day",
+      "defaultDuration": "",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 1,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Acute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "4e8862e1-4dfc-48e5-a6be-21098bb5be52",
+      "name": "Scapular Retraction (Seated or Standing)",
+      "category": "Functional",
+      "purpose": "",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Squeeze shoulder blades together gently, hold 5 seconds."
+        },
+        {
+          "step": 2,
+          "instruction": "10 reps, 2 sets."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref8_Rehab_NeckPain.txt",
+      "sourceProtocol": "Cervical / Neck Pain Rehabilitation",
+      "indicationsKeywords": [
+        "acute"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "",
+      "defaultSets": "10",
+      "defaultReps": "10",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "5 sec",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [
+        "Seated",
+        "Standing"
+      ],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 1,
+      "loadLevel": "Non-Weight Bearing",
+      "conditionClassifications": [
+        "Acute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "03d76a17-deb7-412e-aac2-b26840da644e",
+      "name": "Upper Trapezius & Levator Scapulae Stretch",
+      "category": "ROM",
+      "purpose": "",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Hold 15–20 seconds each side, repeat 2–3 times daily."
+        },
+        {
+          "step": 2,
+          "instruction": "Avoid overstretching early on."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref8_Rehab_NeckPain.txt",
+      "sourceProtocol": "Cervical / Neck Pain Rehabilitation",
+      "indicationsKeywords": [
+        "acute"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "",
+      "defaultSets": "",
+      "defaultReps": "",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "15–20 sec",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 1,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Acute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "2bb31bef-b2e8-4d96-8b58-94ed11f60158",
+      "name": "Isometric Neck Exercises",
+      "category": "Functional",
+      "purpose": "",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Apply gentle pressure into the hand (front, back, sides)."
+        },
+        {
+          "step": 2,
+          "instruction": "5-second holds, 5 reps each direction, 2–3x/day."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref8_Rehab_NeckPain.txt",
+      "sourceProtocol": "Cervical / Neck Pain Rehabilitation",
+      "indicationsKeywords": [
+        "acute"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "",
+      "defaultSets": "5",
+      "defaultReps": "5",
+      "defaultHold": "",
+      "defaultFrequency": "2–3x/day",
+      "defaultDuration": "",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 1,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Acute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "86eafbb8-73a0-4d37-a602-ef4d4fc204a5",
+      "name": "Postural Awareness (Neutral Alignment Practice)",
+      "category": "Functional",
+      "purpose": "",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Sit or stand with ears over shoulders, shoulders relaxed."
+        },
+        {
+          "step": 2,
+          "instruction": "Practice holding 20–30 seconds several times daily."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref8_Rehab_NeckPain.txt",
+      "sourceProtocol": "Cervical / Neck Pain Rehabilitation",
+      "indicationsKeywords": [
+        "acute"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "",
+      "defaultSets": "",
+      "defaultReps": "",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "20–30 sec",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [
+        "Seated",
+        "Standing"
+      ],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 1,
+      "loadLevel": "Non-Weight Bearing",
+      "conditionClassifications": [
+        "Acute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "6acaf07a-f25d-4624-9c2c-0c4a0c1ea994",
+      "name": "Wall Posture Drill",
+      "category": "Functional",
+      "purpose": "",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Stand against wall; retract chin and gently flatten upper back."
+        },
+        {
+          "step": 2,
+          "instruction": "Hold 10 seconds, repeat 10–12 reps."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref8_Rehab_NeckPain.txt",
+      "sourceProtocol": "Cervical / Neck Pain Rehabilitation",
+      "indicationsKeywords": [
+        "subacute"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "",
+      "defaultSets": "10–12",
+      "defaultReps": "10–12",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "10 sec",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [
+        "Standing"
+      ],
+      "equipmentNeeded": [
+        "Wall"
+      ],
+      "movementPlanes": [],
+      "difficulty": 1,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Acute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "981caf38-2d03-4316-8e0d-572dfac5f237",
+      "name": "Scapular Setting with Arm Movement",
+      "category": "Functional",
+      "purpose": "",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Hold scapular retraction while slowly raising and lowering arms."
+        },
+        {
+          "step": 2,
+          "instruction": "2 x 10 reps; avoid shoulder shrugging."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref8_Rehab_NeckPain.txt",
+      "sourceProtocol": "Cervical / Neck Pain Rehabilitation",
+      "indicationsKeywords": [
+        "subacute"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "",
+      "defaultSets": "10",
+      "defaultReps": "10",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 1,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Acute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "cd5dccf1-6978-4dc6-92f8-cb9bcb1efeb0",
+      "name": "Prone Neck Extension (Face Down)",
+      "category": "Functional",
+      "purpose": "",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Gently lift head an inch off surface while maintaining chin tuck."
+        },
+        {
+          "step": 2,
+          "instruction": "10 reps, 2 sets; avoid hyperextension."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref8_Rehab_NeckPain.txt",
+      "sourceProtocol": "Cervical / Neck Pain Rehabilitation",
+      "indicationsKeywords": [
+        "subacute"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "",
+      "defaultSets": "10",
+      "defaultReps": "10",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [
+        "Supine"
+      ],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 1,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Acute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "a38d85e4-e639-43ab-aeaf-f7954dd1321e",
+      "name": "Theraband Rows",
+      "category": "Strengthening",
+      "purpose": "",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Strengthen middle trapezius and rhomboids to stabilize neck posture."
+        },
+        {
+          "step": 2,
+          "instruction": "2 x 15 reps, light resistance."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref8_Rehab_NeckPain.txt",
+      "sourceProtocol": "Cervical / Neck Pain Rehabilitation",
+      "indicationsKeywords": [
+        "subacute"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "",
+      "defaultSets": "15",
+      "defaultReps": "15",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [],
+      "equipmentNeeded": [
+        "Resistance band"
+      ],
+      "movementPlanes": [],
+      "difficulty": 1,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Acute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "0fa7c8c3-712f-46a6-bb13-fbfc08a40c9c",
+      "name": "Cervical Laser Tracking (Seated)",
+      "category": "Balance",
+      "purpose": "",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Use laser pointer or penlight fixed to forehead to trace small patterns on wall (circle, figure-eight)."
+        },
+        {
+          "step": 2,
+          "instruction": "1–2 minutes total, 1–2x/day."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref8_Rehab_NeckPain.txt",
+      "sourceProtocol": "Cervical / Neck Pain Rehabilitation",
+      "indicationsKeywords": [
+        "subacute"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "",
+      "defaultSets": "",
+      "defaultReps": "",
+      "defaultHold": "",
+      "defaultFrequency": "1–2x/day",
+      "defaultDuration": "1–2 min",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [
+        "Seated"
+      ],
+      "equipmentNeeded": [
+        "Wall"
+      ],
+      "movementPlanes": [],
+      "difficulty": 1,
+      "loadLevel": "Non-Weight Bearing",
+      "conditionClassifications": [
+        "Acute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "b9f14a72-96e4-4081-bc44-5105148bd10f",
+      "name": "Gentle Thoracic Mobility (Cat–Cow or Wall Angels)",
+      "category": "Functional",
+      "purpose": "",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Encourage segmental mobility without neck strain."
+        },
+        {
+          "step": 2,
+          "instruction": "10 slow reps, 1–2 sets."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref8_Rehab_NeckPain.txt",
+      "sourceProtocol": "Cervical / Neck Pain Rehabilitation",
+      "indicationsKeywords": [
+        "subacute"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "",
+      "defaultSets": "1–2",
+      "defaultReps": "",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [],
+      "equipmentNeeded": [
+        "Wall"
+      ],
+      "movementPlanes": [],
+      "difficulty": 1,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Acute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "a38b5477-5391-4ce8-ae4e-68fc52cb5e53",
+      "name": "Resistance Band Chin Retraction",
+      "category": "Balance",
+      "purpose": "",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Anchor band at head height, perform chin tucks against light tension."
+        },
+        {
+          "step": 2,
+          "instruction": "2 x 10 reps, 3–4x/week."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref8_Rehab_NeckPain.txt",
+      "sourceProtocol": "Cervical / Neck Pain Rehabilitation",
+      "indicationsKeywords": [
+        "balance training",
+        "functional",
+        "fall prevention"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "",
+      "defaultSets": "10",
+      "defaultReps": "10",
+      "defaultHold": "",
+      "defaultFrequency": "4x/week",
+      "defaultDuration": "",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [],
+      "equipmentNeeded": [
+        "Resistance band"
+      ],
+      "movementPlanes": [],
+      "difficulty": 2,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Subacute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "4d95b6e1-46ac-4ec7-adce-51806bccc49b",
+      "name": "Proprioceptive Head Control with Laser / Target",
+      "category": "Functional",
+      "purpose": "",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Track moving or stationary target (X, circle) on wall using gentle cervical motion."
+        },
+        {
+          "step": 2,
+          "instruction": "1–2 minutes, 2x/day."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref8_Rehab_NeckPain.txt",
+      "sourceProtocol": "Cervical / Neck Pain Rehabilitation",
+      "indicationsKeywords": [
+        "functional"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "",
+      "defaultSets": "",
+      "defaultReps": "",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "1–2 min",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [],
+      "equipmentNeeded": [
+        "Wall"
+      ],
+      "movementPlanes": [],
+      "difficulty": 2,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Subacute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "0f7ea708-9fc4-493b-8dc0-67bea568ece1",
+      "name": "Y/T/W Scapular Endurance Series",
+      "category": "Functional",
+      "purpose": "",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Prone or with resistance bands; maintain chin tuck throughout."
+        },
+        {
+          "step": 2,
+          "instruction": "2 sets of 10 each pattern."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref8_Rehab_NeckPain.txt",
+      "sourceProtocol": "Cervical / Neck Pain Rehabilitation",
+      "indicationsKeywords": [
+        "functional"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "",
+      "defaultSets": "2",
+      "defaultReps": "",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [
+        "Supine"
+      ],
+      "equipmentNeeded": [
+        "Resistance band"
+      ],
+      "movementPlanes": [],
+      "difficulty": 2,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Subacute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "c1126a76-d210-4708-98e8-f1f728f55c86",
+      "name": "Seated Balance with Neck Motion",
+      "category": "Balance",
+      "purpose": "",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Sit on stability ball; gently rotate or nod head while maintaining balance."
+        },
+        {
+          "step": 2,
+          "instruction": "2–3 minutes total practice."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref8_Rehab_NeckPain.txt",
+      "sourceProtocol": "Cervical / Neck Pain Rehabilitation",
+      "indicationsKeywords": [
+        "balance training",
+        "functional",
+        "fall prevention"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "",
+      "defaultSets": "",
+      "defaultReps": "",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "2–3 min",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [
+        "Seated"
+      ],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 2,
+      "loadLevel": "Non-Weight Bearing",
+      "conditionClassifications": [
+        "Subacute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "68994d9a-530f-4e99-893c-3046ec6c55a4",
+      "name": "Dynamic Posture Integration (Wall Slide with Chin Tuck)",
+      "category": "Functional",
+      "purpose": "",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Slide arms overhead on wall while maintaining cervical retraction."
+        },
+        {
+          "step": 2,
+          "instruction": "2 x 10 slow reps."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref8_Rehab_NeckPain.txt",
+      "sourceProtocol": "Cervical / Neck Pain Rehabilitation",
+      "indicationsKeywords": [
+        "functional"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "",
+      "defaultSets": "",
+      "defaultReps": "",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [],
+      "equipmentNeeded": [
+        "Wall"
+      ],
+      "movementPlanes": [],
+      "difficulty": 2,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Subacute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "b2c17bf4-318c-42e2-9005-b3ff85ceafde",
+      "name": "Workstation Posture Breaks",
+      "category": "Functional",
+      "purpose": "",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Every 30–45 minutes: chin tuck, scapular squeeze, gentle neck rotation."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref8_Rehab_NeckPain.txt",
+      "sourceProtocol": "Cervical / Neck Pain Rehabilitation",
+      "indicationsKeywords": [
+        "functional"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "",
+      "defaultSets": "",
+      "defaultReps": "",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "30–45 min",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 2,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Subacute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+﻿# SOAPB Reference: Neurological Examination Findings
+# Purpose: Standardized documentation for deep tendon reflexes (DTRs), pathological reflexes,
+# motor strength (myotomes), and sensation (dermatomes) across spinal levels.
+# Use for new exams, re-exams, and neurologically relevant cases.
+
+
+──────────────────────────────
+## Deep Tendon Reflexes (DTRs)
+──────────────────────────────
+| Reflex | Spinal Level | Normal Response |
+|---------|---------------|----------------|
+| Biceps | C5 | 2+ bilaterally |
+| Brachioradialis | C6 | 2+ bilaterally |
+| Triceps | C7 | 2+ bilaterally |
+| Patellar | L4 | 2+ bilaterally |
+| Achilles | S1 | 2+ bilaterally |
+
+
+**Pathological Reflexes**
+- **Babinski:** Negative bilaterally  
+- **Hoffman’s:** Negative bilaterally  
+- **Clonus:** Absent  
+
+
+──────────────────────────────
+## Motor Strength (Myotomes)
+──────────────────────────────
+| Myotome | Muscles Tested | Spinal Level | Normal Strength |
+|----------|----------------|--------------|----------------|
+| Shoulder abduction | Deltoid | C5 | 5/5 bilaterally |
+| Elbow flexion | Biceps | C5–C6 | 5/5 bilaterally |
+| Wrist extension | Extensor carpi radialis | C6 | 5/5 bilaterally |
+| Elbow extension | Triceps | C7 | 5/5 bilaterally |
+| Wrist flexion | Flexor carpi radialis/ulnaris | C7 | 5/5 bilaterally |
+| Finger flexion | Flexor digitorum profundus | C8 | 5/5 bilaterally |
+| Finger abduction/adduction | Interossei | T1 | 5/5 bilaterally |
+| Hip flexion | Iliopsoas | L2–L3 | 5/5 bilaterally |
+| Knee extension | Quadriceps | L3–L4 | 5/5 bilaterally |
+| Dorsiflexion | Tibialis anterior | L4 | 5/5 bilaterally |
+| Great toe extension | Extensor hallucis longus | L5 | 5/5 bilaterally |
+| Plantar flexion | Gastrocnemius/soleus | S1 | 5/5 bilaterally |
+
+
+──────────────────────────────
+## Sensory Examination (Dermatomes)
+──────────────────────────────
+| Dermatome | Area of Sensation | Spinal Level | Normal Finding |
+|------------|------------------|---------------|----------------|
+| Lateral upper arm | Deltoid region | C5 | Intact bilaterally |
+| Lateral forearm, thumb | Radial side | C6 | Intact bilaterally |
+| Middle finger | Central hand | C7 | Intact bilaterally |
+| Medial forearm, little finger | Ulnar side | C8 | Intact bilaterally |
+| Medial arm | Axilla | T1 | Intact bilaterally |
+| Anterior thigh | Mid-thigh | L2 | Intact bilaterally |
+| Medial knee | Patellar region | L3 | Intact bilaterally |
+| Medial lower leg, ankle | Medial malleolus | L4 | Intact bilaterally |
+| Dorsum of foot, great toe | L5 | Intact bilaterally |
+| Lateral foot, heel | S1 | Intact bilaterally |
+
+
+──────────────────────────────
+## Documentation Notes
+──────────────────────────────
+- Reflexes graded on 0–4+ scale (2+ = normal).  
+- Motor strength graded 0–5 (5/5 = normal).  
+- Record deviations such as asymmetry, hypo/hyperreflexia, weakness, or sensory loss.  
+- Example format for exam documentation:
+  “Patellar reflex 2+ bilaterally; Babinski negative; Motor 5/5 throughout; Sensation intact.”
+
+
+──────────────────────────────
+# End of Neuro Findings Reference
+──────────────────────────────

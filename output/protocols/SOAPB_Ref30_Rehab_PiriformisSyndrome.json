@@ -1,0 +1,1328 @@
+{
+  "protocol_ref": "refunknown",
+  "protocol_name": "Piriformis Syndrome / Deep Gluteal Entrapment Rehabilitation",
+  "source_file": "SOAPB_Ref30_Rehab_PiriformisSyndrome.txt",
+  "version": "1.0.0",
+  "last_updated": "2025-10-21T16:08:07.579497",
+  "schema_version": "1.0",
+  "phases": 4,
+  "total_exercises": 27,
+  "exercises": [
+    {
+      "exerciseID": "a50e09fa-286e-456f-ab75-27ef384dae6e",
+      "name": "Modified Figure-4 Stretch (Supine Piriformis Stretch)",
+      "category": "ROM",
+      "purpose": "Reduce piriformis spasm and sciatic irritation.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Reduce piriformis spasm and sciatic irritation."
+        },
+        {
+          "step": 2,
+          "instruction": "Cross ankle over opposite knee, gently pull thigh toward chest."
+        },
+        {
+          "step": 3,
+          "instruction": "Hold 20–30 seconds, 2–3 reps per side."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref30_Rehab_PiriformisSyndrome.txt",
+      "sourceProtocol": "Piriformis Syndrome / Deep Gluteal Entrapment Rehabilitation",
+      "indicationsKeywords": [
+        "acute"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Reduce piriformis spasm and sciatic irritation.",
+      "defaultSets": "2–3",
+      "defaultReps": "2–3",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "20–30 sec",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [
+        "Seated",
+        "Supine"
+      ],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 1,
+      "loadLevel": "Non-Weight Bearing",
+      "conditionClassifications": [
+        "Acute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "f282e351-7a84-4148-bb1b-0e7ede9df20c",
+      "name": "Seated Piriformis Stretch",
+      "category": "ROM",
+      "purpose": "Gentle stretch for those unable to lie supine.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Gentle stretch for those unable to lie supine."
+        },
+        {
+          "step": 2,
+          "instruction": "Sit tall, cross leg over opposite knee, lean forward slightly."
+        },
+        {
+          "step": 3,
+          "instruction": "Hold 20 seconds, 2 reps."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref30_Rehab_PiriformisSyndrome.txt",
+      "sourceProtocol": "Piriformis Syndrome / Deep Gluteal Entrapment Rehabilitation",
+      "indicationsKeywords": [
+        "acute"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Gentle stretch for those unable to lie supine.",
+      "defaultSets": "2",
+      "defaultReps": "2",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "20 sec",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [
+        "Seated",
+        "Supine"
+      ],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 1,
+      "loadLevel": "Non-Weight Bearing",
+      "conditionClassifications": [
+        "Acute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "9acdaafb-c609-457a-a290-9da4240af551",
+      "name": "Knee-to-Chest (Single-Leg)",
+      "category": "Functional",
+      "purpose": "Maintain hip and low-back mobility.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Maintain hip and low-back mobility."
+        },
+        {
+          "step": 2,
+          "instruction": "Hold 15 seconds, 2 reps each leg."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref30_Rehab_PiriformisSyndrome.txt",
+      "sourceProtocol": "Piriformis Syndrome / Deep Gluteal Entrapment Rehabilitation",
+      "indicationsKeywords": [
+        "acute"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Maintain hip and low-back mobility.",
+      "defaultSets": "2",
+      "defaultReps": "2",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "15 sec",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 1,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Acute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "32323e6b-0744-4e6d-927c-f60037f5fc58",
+      "name": "Pelvic Tilts (Supine)",
+      "category": "Functional",
+      "purpose": "Encourage gentle lumbopelvic motion.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Encourage gentle lumbopelvic motion."
+        },
+        {
+          "step": 2,
+          "instruction": "2 x 10 reps, slow and controlled."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref30_Rehab_PiriformisSyndrome.txt",
+      "sourceProtocol": "Piriformis Syndrome / Deep Gluteal Entrapment Rehabilitation",
+      "indicationsKeywords": [
+        "acute"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Encourage gentle lumbopelvic motion.",
+      "defaultSets": "10",
+      "defaultReps": "10",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [
+        "Supine"
+      ],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 1,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Acute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "eb0eab72-62f0-4e71-88e4-a613c3bb4003",
+      "name": "Heat or Moist Compress (10–15 min)",
+      "category": "Functional",
+      "purpose": "Relax muscle tone and increase circulation.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Relax muscle tone and increase circulation."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref30_Rehab_PiriformisSyndrome.txt",
+      "sourceProtocol": "Piriformis Syndrome / Deep Gluteal Entrapment Rehabilitation",
+      "indicationsKeywords": [
+        "acute"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Relax muscle tone and increase circulation.",
+      "defaultSets": "",
+      "defaultReps": "",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 1,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Acute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "f0b70de5-1c13-4bfa-95ce-d36533834974",
+      "name": "Gentle Walking (Short Duration)",
+      "category": "Functional",
+      "purpose": "Maintain circulation, avoid prolonged sitting.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Maintain circulation, avoid prolonged sitting."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref30_Rehab_PiriformisSyndrome.txt",
+      "sourceProtocol": "Piriformis Syndrome / Deep Gluteal Entrapment Rehabilitation",
+      "indicationsKeywords": [
+        "acute"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Maintain circulation, avoid prolonged sitting.",
+      "defaultSets": "",
+      "defaultReps": "",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [
+        "Seated"
+      ],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 1,
+      "loadLevel": "Non-Weight Bearing",
+      "conditionClassifications": [
+        "Acute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "7050fc21-885d-4a1b-b69b-4b11678639aa",
+      "name": "Active Piriformis Stretch (Leg Press Variation)",
+      "category": "ROM",
+      "purpose": "",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Cross leg over opposite knee; gently press ankle downward with thigh."
+        },
+        {
+          "step": 2,
+          "instruction": "Hold 5 seconds, 10 reps."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref30_Rehab_PiriformisSyndrome.txt",
+      "sourceProtocol": "Piriformis Syndrome / Deep Gluteal Entrapment Rehabilitation",
+      "indicationsKeywords": [
+        "subacute"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "",
+      "defaultSets": "10",
+      "defaultReps": "10",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "5 sec",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [
+        "Seated"
+      ],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 1,
+      "loadLevel": "Non-Weight Bearing",
+      "conditionClassifications": [
+        "Acute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "a065a4d4-6a11-4828-9d67-fd5c51442603",
+      "name": "Glute Bridge",
+      "category": "Functional",
+      "purpose": "Strengthen glute max and reduce piriformis dominance.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Strengthen glute max and reduce piriformis dominance."
+        },
+        {
+          "step": 2,
+          "instruction": "2 x 10 reps, hold 3 seconds at top."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref30_Rehab_PiriformisSyndrome.txt",
+      "sourceProtocol": "Piriformis Syndrome / Deep Gluteal Entrapment Rehabilitation",
+      "indicationsKeywords": [
+        "subacute"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Strengthen glute max and reduce piriformis dominance.",
+      "defaultSets": "10",
+      "defaultReps": "10",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "3 sec",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 1,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Acute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "b3815a30-46f1-426c-9cec-66b9402765a6",
+      "name": "Clamshells",
+      "category": "Functional",
+      "purpose": "Activate glute med and improve pelvic stability.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Activate glute med and improve pelvic stability."
+        },
+        {
+          "step": 2,
+          "instruction": "2 x 15 reps per side."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref30_Rehab_PiriformisSyndrome.txt",
+      "sourceProtocol": "Piriformis Syndrome / Deep Gluteal Entrapment Rehabilitation",
+      "indicationsKeywords": [
+        "subacute"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Activate glute med and improve pelvic stability.",
+      "defaultSets": "15",
+      "defaultReps": "15",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 1,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Acute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "1ba97996-446a-46ef-9d45-7fbaeec1dc47",
+      "name": "Hip Internal/External Rotation (Supine or Band)",
+      "category": "Functional",
+      "purpose": "Restore rotational balance.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Restore rotational balance."
+        },
+        {
+          "step": 2,
+          "instruction": "10 reps each direction, 2 sets."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref30_Rehab_PiriformisSyndrome.txt",
+      "sourceProtocol": "Piriformis Syndrome / Deep Gluteal Entrapment Rehabilitation",
+      "indicationsKeywords": [
+        "subacute"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Restore rotational balance.",
+      "defaultSets": "10",
+      "defaultReps": "10",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [
+        "Supine"
+      ],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 1,
+      "loadLevel": "Full Weight Bearing",
+      "conditionClassifications": [
+        "Acute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "d4ff2af1-6f7f-4cfc-a393-0536a7eea1dc",
+      "name": "Kneeling Hip Flexor Stretch",
+      "category": "ROM",
+      "purpose": "Reduce anterior chain tightness contributing to posterior compression.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Reduce anterior chain tightness contributing to posterior compression."
+        },
+        {
+          "step": 2,
+          "instruction": "Hold 20 seconds, 2 reps each side."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref30_Rehab_PiriformisSyndrome.txt",
+      "sourceProtocol": "Piriformis Syndrome / Deep Gluteal Entrapment Rehabilitation",
+      "indicationsKeywords": [
+        "subacute"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Reduce anterior chain tightness contributing to posterior compression.",
+      "defaultSets": "2",
+      "defaultReps": "2",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "20 sec",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 1,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Acute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "5732d7e3-83c3-41f8-b1b3-2eea62969d34",
+      "name": "Sciatic Nerve Glide (Pain-Free)",
+      "category": "Functional",
+      "purpose": "",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Hip at 90°, gently extend knee and dorsiflex ankle, then relax."
+        },
+        {
+          "step": 2,
+          "instruction": "10 reps per leg."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref30_Rehab_PiriformisSyndrome.txt",
+      "sourceProtocol": "Piriformis Syndrome / Deep Gluteal Entrapment Rehabilitation",
+      "indicationsKeywords": [
+        "subacute"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "",
+      "defaultSets": "10",
+      "defaultReps": "10",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 1,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Acute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "b64a0009-bc95-4b19-842e-a4779cf2a4cf",
+      "name": "Quadruped Rock Backs",
+      "category": "Functional",
+      "purpose": "Mobilize hips through flexion range.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Mobilize hips through flexion range."
+        },
+        {
+          "step": 2,
+          "instruction": "10 slow reps."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref30_Rehab_PiriformisSyndrome.txt",
+      "sourceProtocol": "Piriformis Syndrome / Deep Gluteal Entrapment Rehabilitation",
+      "indicationsKeywords": [
+        "subacute"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Mobilize hips through flexion range.",
+      "defaultSets": "",
+      "defaultReps": "",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 1,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Acute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "4c96b3c6-ac56-4427-91e5-b3414cf8d029",
+      "name": "Bridge with March",
+      "category": "Functional",
+      "purpose": "Train hip control and glute activation during dynamic load.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Train hip control and glute activation during dynamic load."
+        },
+        {
+          "step": 2,
+          "instruction": "2 x 10 reps alternating legs."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref30_Rehab_PiriformisSyndrome.txt",
+      "sourceProtocol": "Piriformis Syndrome / Deep Gluteal Entrapment Rehabilitation",
+      "indicationsKeywords": [
+        "functional strength & coordination"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Train hip control and glute activation during dynamic load.",
+      "defaultSets": "10",
+      "defaultReps": "10",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 2,
+      "loadLevel": "Full Weight Bearing",
+      "conditionClassifications": [
+        "Subacute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "6bc7d230-11cd-492d-9a54-6b9ed7caf555",
+      "name": "Side-Lying Hip Abduction",
+      "category": "Functional",
+      "purpose": "Strengthen glute med for pelvic balance.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Strengthen glute med for pelvic balance."
+        },
+        {
+          "step": 2,
+          "instruction": "2 x 10–15 reps per side."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref30_Rehab_PiriformisSyndrome.txt",
+      "sourceProtocol": "Piriformis Syndrome / Deep Gluteal Entrapment Rehabilitation",
+      "indicationsKeywords": [
+        "functional strength & coordination"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Strengthen glute med for pelvic balance.",
+      "defaultSets": "10–15",
+      "defaultReps": "10–15",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [
+        "Supine",
+        "Side-lying"
+      ],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 2,
+      "loadLevel": "Non-Weight Bearing",
+      "conditionClassifications": [
+        "Subacute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "2aaeb8ee-88f3-46b3-8e78-311b2c977dfb",
+      "name": "Monster Walks / Lateral Band Walks",
+      "category": "Functional",
+      "purpose": "Build glute med endurance and stabilize pelvis.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Build glute med endurance and stabilize pelvis."
+        },
+        {
+          "step": 2,
+          "instruction": "3 sets of 10 steps each direction."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref30_Rehab_PiriformisSyndrome.txt",
+      "sourceProtocol": "Piriformis Syndrome / Deep Gluteal Entrapment Rehabilitation",
+      "indicationsKeywords": [
+        "functional strength & coordination"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Build glute med endurance and stabilize pelvis.",
+      "defaultSets": "3",
+      "defaultReps": "",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 2,
+      "loadLevel": "Full Weight Bearing",
+      "conditionClassifications": [
+        "Subacute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "d718eba9-1c36-4230-8647-b1e0b56a675b",
+      "name": "Standing Hip Hinge",
+      "category": "Functional",
+      "purpose": "Train proper hip motion patterning.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Train proper hip motion patterning."
+        },
+        {
+          "step": 2,
+          "instruction": "2 x 10 reps, maintain neutral spine."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref30_Rehab_PiriformisSyndrome.txt",
+      "sourceProtocol": "Piriformis Syndrome / Deep Gluteal Entrapment Rehabilitation",
+      "indicationsKeywords": [
+        "functional strength & coordination"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Train proper hip motion patterning.",
+      "defaultSets": "10",
+      "defaultReps": "10",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [
+        "Standing"
+      ],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 2,
+      "loadLevel": "Full Weight Bearing",
+      "conditionClassifications": [
+        "Subacute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "6487195e-7c85-415b-95b1-0b66f81d7e0b",
+      "name": "Bird-Dog",
+      "category": "Functional",
+      "purpose": "Integrate lumbopelvic and hip stability.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Integrate lumbopelvic and hip stability."
+        },
+        {
+          "step": 2,
+          "instruction": "2 x 10 reps."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref30_Rehab_PiriformisSyndrome.txt",
+      "sourceProtocol": "Piriformis Syndrome / Deep Gluteal Entrapment Rehabilitation",
+      "indicationsKeywords": [
+        "functional strength & coordination"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Integrate lumbopelvic and hip stability.",
+      "defaultSets": "10",
+      "defaultReps": "10",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 2,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Subacute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "8bd25856-0876-4493-9b24-da5a621da32c",
+      "name": "Wall Squats with Band",
+      "category": "Functional",
+      "purpose": "Engage glutes and core under controlled compression.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Engage glutes and core under controlled compression."
+        },
+        {
+          "step": 2,
+          "instruction": "Hold 5 seconds, 10 reps."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref30_Rehab_PiriformisSyndrome.txt",
+      "sourceProtocol": "Piriformis Syndrome / Deep Gluteal Entrapment Rehabilitation",
+      "indicationsKeywords": [
+        "functional strength & coordination"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Engage glutes and core under controlled compression.",
+      "defaultSets": "10",
+      "defaultReps": "10",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "5 sec",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [],
+      "equipmentNeeded": [
+        "Wall"
+      ],
+      "movementPlanes": [],
+      "difficulty": 2,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Subacute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "99854f3c-2b33-49f5-95a7-85d7979ddb98",
+      "name": "Foam Roller Release (Glute / Piriformis)",
+      "category": "Functional",
+      "purpose": "Maintain soft-tissue flexibility.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Maintain soft-tissue flexibility."
+        },
+        {
+          "step": 2,
+          "instruction": "30–45 seconds per side."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref30_Rehab_PiriformisSyndrome.txt",
+      "sourceProtocol": "Piriformis Syndrome / Deep Gluteal Entrapment Rehabilitation",
+      "indicationsKeywords": [
+        "functional strength & coordination"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Maintain soft-tissue flexibility.",
+      "defaultSets": "",
+      "defaultReps": "",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "30–45 sec",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [],
+      "equipmentNeeded": [
+        "Foam pad"
+      ],
+      "movementPlanes": [],
+      "difficulty": 3,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Subacute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "bbcfe19f-7f04-4c74-a0c6-a75dccd3e872",
+      "name": "Dynamic Lunge with Rotation",
+      "category": "Functional",
+      "purpose": "Integrate hip and trunk control.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Integrate hip and trunk control."
+        },
+        {
+          "step": 2,
+          "instruction": "2 x 10 reps each leg."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref30_Rehab_PiriformisSyndrome.txt",
+      "sourceProtocol": "Piriformis Syndrome / Deep Gluteal Entrapment Rehabilitation",
+      "indicationsKeywords": [
+        "functional / maintenance"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Integrate hip and trunk control.",
+      "defaultSets": "10",
+      "defaultReps": "10",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 3,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Chronic"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "e3f212a5-5ca2-4c92-befe-9ccdb96488ad",
+      "name": "Single-Leg Bridge",
+      "category": "Functional",
+      "purpose": "Strengthen glutes in unilateral control.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Strengthen glutes in unilateral control."
+        },
+        {
+          "step": 2,
+          "instruction": "2 x 10 reps each side."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref30_Rehab_PiriformisSyndrome.txt",
+      "sourceProtocol": "Piriformis Syndrome / Deep Gluteal Entrapment Rehabilitation",
+      "indicationsKeywords": [
+        "functional / maintenance"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Strengthen glutes in unilateral control.",
+      "defaultSets": "10",
+      "defaultReps": "10",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 3,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Chronic"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "8f9ac2ec-b93a-4997-9b37-adc8ac8eee8d",
+      "name": "Standing Hip Extension with Band",
+      "category": "Functional",
+      "purpose": "Maintain glute activation and endurance.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Maintain glute activation and endurance."
+        },
+        {
+          "step": 2,
+          "instruction": "2 x 10–12 reps."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref30_Rehab_PiriformisSyndrome.txt",
+      "sourceProtocol": "Piriformis Syndrome / Deep Gluteal Entrapment Rehabilitation",
+      "indicationsKeywords": [
+        "functional / maintenance"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Maintain glute activation and endurance.",
+      "defaultSets": "10–12",
+      "defaultReps": "10–12",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [
+        "Standing"
+      ],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 3,
+      "loadLevel": "Full Weight Bearing",
+      "conditionClassifications": [
+        "Chronic"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "13d9b891-f38d-4d07-9616-c938f6444d5a",
+      "name": "Side Plank with Hip Abduction",
+      "category": "Functional",
+      "purpose": "Reinforce lateral chain strength.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Reinforce lateral chain strength."
+        },
+        {
+          "step": 2,
+          "instruction": "Hold 10–15 seconds, 2 reps per side."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref30_Rehab_PiriformisSyndrome.txt",
+      "sourceProtocol": "Piriformis Syndrome / Deep Gluteal Entrapment Rehabilitation",
+      "indicationsKeywords": [
+        "functional / maintenance"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Reinforce lateral chain strength.",
+      "defaultSets": "2",
+      "defaultReps": "2",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "10–15 sec",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 3,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Chronic"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "fc9273ef-3ec1-41fc-acd2-82cc4b73b6a3",
+      "name": "Postural Reset Routine",
+      "category": "Functional",
+      "purpose": "",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Chin tuck → scapular set → abdominal brace → glute activation → deep breath."
+        },
+        {
+          "step": 2,
+          "instruction": "Repeat 3–5x/day."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref30_Rehab_PiriformisSyndrome.txt",
+      "sourceProtocol": "Piriformis Syndrome / Deep Gluteal Entrapment Rehabilitation",
+      "indicationsKeywords": [
+        "functional / maintenance"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "",
+      "defaultSets": "",
+      "defaultReps": "",
+      "defaultHold": "",
+      "defaultFrequency": "3–5x/day",
+      "defaultDuration": "",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 3,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Chronic"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "b177370a-8fd2-48e8-a825-b8d7db034ff4",
+      "name": "Walking & Movement Hygiene",
+      "category": "Functional",
+      "purpose": "",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Take standing/movement breaks every 30–45 minutes; avoid prolonged sitting."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref30_Rehab_PiriformisSyndrome.txt",
+      "sourceProtocol": "Piriformis Syndrome / Deep Gluteal Entrapment Rehabilitation",
+      "indicationsKeywords": [
+        "functional / maintenance"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "",
+      "defaultSets": "",
+      "defaultReps": "",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "30–45 min",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [
+        "Seated",
+        "Standing"
+      ],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 3,
+      "loadLevel": "Non-Weight Bearing",
+      "conditionClassifications": [
+        "Chronic"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "71a32886-3b06-409d-86f7-0bcfe5c4060a",
+      "name": "Stretch Routine",
+      "category": "ROM",
+      "purpose": "",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Include figure-4, hip flexor, and hamstring stretches daily."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref30_Rehab_PiriformisSyndrome.txt",
+      "sourceProtocol": "Piriformis Syndrome / Deep Gluteal Entrapment Rehabilitation",
+      "indicationsKeywords": [
+        "functional / maintenance"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "",
+      "defaultSets": "",
+      "defaultReps": "",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 3,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Chronic"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    }
+  ]
+}

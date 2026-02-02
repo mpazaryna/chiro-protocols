@@ -1,0 +1,1286 @@
+{
+  "protocol_ref": "refunknown",
+  "protocol_name": "Hip Pain / Gluteal Weakness / Trochanteric Bursitis Rehabilitation",
+  "source_file": "SOAPB_Ref14_Rehab_HipPain.txt",
+  "version": "1.0.0",
+  "last_updated": "2025-10-21T16:08:07.566999",
+  "schema_version": "1.0",
+  "phases": 4,
+  "total_exercises": 26,
+  "exercises": [
+    {
+      "exerciseID": "89f2c9c8-522d-4031-843d-0e0747175551",
+      "name": "Supine Piriformis Stretch (Figure-4)",
+      "category": "ROM",
+      "purpose": "Reduce tension in external rotators.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Reduce tension in external rotators."
+        },
+        {
+          "step": 2,
+          "instruction": "Hold 20–30 seconds, 2–3 reps per side."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref14_Rehab_HipPain.txt",
+      "sourceProtocol": "Hip Pain / Gluteal Weakness / Trochanteric Bursitis Rehabilitation",
+      "indicationsKeywords": [
+        "acute"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Reduce tension in external rotators.",
+      "defaultSets": "2–3",
+      "defaultReps": "2–3",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "20–30 sec",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [
+        "Supine"
+      ],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 1,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Acute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "bafdf526-7552-4664-a943-24be88027998",
+      "name": "Hip Flexor Stretch (Half-Kneeling)",
+      "category": "ROM",
+      "purpose": "Reduce anterior hip tension.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Reduce anterior hip tension."
+        },
+        {
+          "step": 2,
+          "instruction": "Hold 20 seconds, 2 reps per side; keep pelvis neutral."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref14_Rehab_HipPain.txt",
+      "sourceProtocol": "Hip Pain / Gluteal Weakness / Trochanteric Bursitis Rehabilitation",
+      "indicationsKeywords": [
+        "acute"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Reduce anterior hip tension.",
+      "defaultSets": "2",
+      "defaultReps": "2",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "20 sec",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 1,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Acute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "98b34ae4-a2dd-4966-a7bb-a957a0c98e59",
+      "name": "Hamstring Stretch (Supine Strap)",
+      "category": "ROM",
+      "purpose": "Maintain posterior chain flexibility.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Maintain posterior chain flexibility."
+        },
+        {
+          "step": 2,
+          "instruction": "Hold 20 seconds, 2 reps."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref14_Rehab_HipPain.txt",
+      "sourceProtocol": "Hip Pain / Gluteal Weakness / Trochanteric Bursitis Rehabilitation",
+      "indicationsKeywords": [
+        "acute"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Maintain posterior chain flexibility.",
+      "defaultSets": "2",
+      "defaultReps": "2",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "20 sec",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [
+        "Supine"
+      ],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 1,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Acute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "31512480-6204-47db-8d79-ddd09640e71e",
+      "name": "Pelvic Tilts",
+      "category": "Functional",
+      "purpose": "Gently mobilize lumbar–pelvic region.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Gently mobilize lumbar–pelvic region."
+        },
+        {
+          "step": 2,
+          "instruction": "Flatten low back; hold 5 seconds, 2 x 10 reps."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref14_Rehab_HipPain.txt",
+      "sourceProtocol": "Hip Pain / Gluteal Weakness / Trochanteric Bursitis Rehabilitation",
+      "indicationsKeywords": [
+        "acute"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Gently mobilize lumbar–pelvic region.",
+      "defaultSets": "10",
+      "defaultReps": "10",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "5 sec",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 1,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Acute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "165fc89e-d74b-4a9f-83a7-38e9af90ae02",
+      "name": "Isometric Glute Sets",
+      "category": "Functional",
+      "purpose": "Begin gluteal activation without motion.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Begin gluteal activation without motion."
+        },
+        {
+          "step": 2,
+          "instruction": "Squeeze glutes, hold 5 seconds, 2 x 10 reps."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref14_Rehab_HipPain.txt",
+      "sourceProtocol": "Hip Pain / Gluteal Weakness / Trochanteric Bursitis Rehabilitation",
+      "indicationsKeywords": [
+        "acute"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Begin gluteal activation without motion.",
+      "defaultSets": "10",
+      "defaultReps": "10",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "5 sec",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 1,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Acute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "77de0e20-6caa-4c72-87d9-b7541fea89a1",
+      "name": "Isometric Hip Abduction (Belt or Band)",
+      "category": "Functional",
+      "purpose": "Engage lateral stabilizers safely.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Engage lateral stabilizers safely."
+        },
+        {
+          "step": 2,
+          "instruction": "Press knees outward; hold 5 seconds, 2 x 10 reps."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref14_Rehab_HipPain.txt",
+      "sourceProtocol": "Hip Pain / Gluteal Weakness / Trochanteric Bursitis Rehabilitation",
+      "indicationsKeywords": [
+        "acute"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Engage lateral stabilizers safely.",
+      "defaultSets": "10",
+      "defaultReps": "10",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "5 sec",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 1,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Acute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "722acc66-9dff-4e69-9628-accb318a8757",
+      "name": "Bridges",
+      "category": "Functional",
+      "purpose": "Strengthen glute max and posterior chain.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Strengthen glute max and posterior chain."
+        },
+        {
+          "step": 2,
+          "instruction": "Lift hips to line with knees/shoulders; hold 3–5 seconds."
+        },
+        {
+          "step": 3,
+          "instruction": "2 x 10 reps."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref14_Rehab_HipPain.txt",
+      "sourceProtocol": "Hip Pain / Gluteal Weakness / Trochanteric Bursitis Rehabilitation",
+      "indicationsKeywords": [
+        "subacute"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Strengthen glute max and posterior chain.",
+      "defaultSets": "10",
+      "defaultReps": "10",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "3–5 sec",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 1,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Acute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "ff0e8953-4c9a-4c39-b7a5-adf9ac99c084",
+      "name": "Clamshells",
+      "category": "Functional",
+      "purpose": "Activate glute med to stabilize pelvis.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Activate glute med to stabilize pelvis."
+        },
+        {
+          "step": 2,
+          "instruction": "2 x 15 reps per side, slow and controlled."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref14_Rehab_HipPain.txt",
+      "sourceProtocol": "Hip Pain / Gluteal Weakness / Trochanteric Bursitis Rehabilitation",
+      "indicationsKeywords": [
+        "subacute"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Activate glute med to stabilize pelvis.",
+      "defaultSets": "15",
+      "defaultReps": "15",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 1,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Acute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "c27b55f4-f0b0-4216-a335-156ca0e593b0",
+      "name": "Side-Lying Hip Abduction",
+      "category": "Functional",
+      "purpose": "Strengthen abductors; prevent Trendelenburg pattern.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Strengthen abductors; prevent Trendelenburg pattern."
+        },
+        {
+          "step": 2,
+          "instruction": "2 x 10–15 reps each side."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref14_Rehab_HipPain.txt",
+      "sourceProtocol": "Hip Pain / Gluteal Weakness / Trochanteric Bursitis Rehabilitation",
+      "indicationsKeywords": [
+        "subacute"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Strengthen abductors; prevent Trendelenburg pattern.",
+      "defaultSets": "10–15",
+      "defaultReps": "10–15",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [
+        "Supine",
+        "Side-lying"
+      ],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 1,
+      "loadLevel": "Non-Weight Bearing",
+      "conditionClassifications": [
+        "Acute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "71b49fcc-88ac-4b4b-879c-43bde8c3bac4",
+      "name": "Standing Hip Extension (Band or Bodyweight)",
+      "category": "Strengthening",
+      "purpose": "Strengthen hip extensors without lumbar compensation.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Strengthen hip extensors without lumbar compensation."
+        },
+        {
+          "step": 2,
+          "instruction": "2 x 10 reps each leg."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref14_Rehab_HipPain.txt",
+      "sourceProtocol": "Hip Pain / Gluteal Weakness / Trochanteric Bursitis Rehabilitation",
+      "indicationsKeywords": [
+        "subacute"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Strengthen hip extensors without lumbar compensation.",
+      "defaultSets": "10",
+      "defaultReps": "10",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [
+        "Standing"
+      ],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 1,
+      "loadLevel": "Full Weight Bearing",
+      "conditionClassifications": [
+        "Acute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "cdce6199-24f6-4191-b9e4-1acdf23f1b47",
+      "name": "Seated Piriformis Stretch",
+      "category": "ROM",
+      "purpose": "Gentle mobility for posterior hip.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Gentle mobility for posterior hip."
+        },
+        {
+          "step": 2,
+          "instruction": "Hold 20 seconds, repeat 2–3 times."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref14_Rehab_HipPain.txt",
+      "sourceProtocol": "Hip Pain / Gluteal Weakness / Trochanteric Bursitis Rehabilitation",
+      "indicationsKeywords": [
+        "subacute"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Gentle mobility for posterior hip.",
+      "defaultSets": "",
+      "defaultReps": "",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "20 sec",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [
+        "Seated"
+      ],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 1,
+      "loadLevel": "Non-Weight Bearing",
+      "conditionClassifications": [
+        "Acute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "1e027b8b-5b72-4bdd-a934-9e28cdd0032a",
+      "name": "Cat–Cow with Hip Focus",
+      "category": "Functional",
+      "purpose": "Maintain lumbar–pelvic motion coordination.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Maintain lumbar–pelvic motion coordination."
+        },
+        {
+          "step": 2,
+          "instruction": "2 x 10 slow cycles."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref14_Rehab_HipPain.txt",
+      "sourceProtocol": "Hip Pain / Gluteal Weakness / Trochanteric Bursitis Rehabilitation",
+      "indicationsKeywords": [
+        "subacute"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Maintain lumbar–pelvic motion coordination.",
+      "defaultSets": "",
+      "defaultReps": "",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 1,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Acute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "a801d547-a558-44b9-941c-1c97f4a6de16",
+      "name": "Mini Squats (Wall or Counter Support)",
+      "category": "Functional",
+      "purpose": "Reintroduce functional loading under control.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Reintroduce functional loading under control."
+        },
+        {
+          "step": 2,
+          "instruction": "2 x 10 reps; avoid deep flexion early."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref14_Rehab_HipPain.txt",
+      "sourceProtocol": "Hip Pain / Gluteal Weakness / Trochanteric Bursitis Rehabilitation",
+      "indicationsKeywords": [
+        "subacute"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Reintroduce functional loading under control.",
+      "defaultSets": "10",
+      "defaultReps": "10",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [],
+      "equipmentNeeded": [
+        "Wall"
+      ],
+      "movementPlanes": [],
+      "difficulty": 1,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Acute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "46a3444e-8d1f-4598-8727-e067848fdc39",
+      "name": "Single-Leg Bridge",
+      "category": "Functional",
+      "purpose": "Challenge unilateral glute strength.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Challenge unilateral glute strength."
+        },
+        {
+          "step": 2,
+          "instruction": "2 x 10 reps each leg."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref14_Rehab_HipPain.txt",
+      "sourceProtocol": "Hip Pain / Gluteal Weakness / Trochanteric Bursitis Rehabilitation",
+      "indicationsKeywords": [
+        "functional strength & balance"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Challenge unilateral glute strength.",
+      "defaultSets": "10",
+      "defaultReps": "10",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 2,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Subacute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "3d1e055f-34e3-4d64-9f00-df9d44b54fda",
+      "name": "Lateral Band Walks / Monster Walks",
+      "category": "Functional",
+      "purpose": "Strengthen glute med and hip external rotators.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Strengthen glute med and hip external rotators."
+        },
+        {
+          "step": 2,
+          "instruction": "3 sets of 10 steps each direction."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref14_Rehab_HipPain.txt",
+      "sourceProtocol": "Hip Pain / Gluteal Weakness / Trochanteric Bursitis Rehabilitation",
+      "indicationsKeywords": [
+        "functional strength & balance"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Strengthen glute med and hip external rotators.",
+      "defaultSets": "3",
+      "defaultReps": "",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 2,
+      "loadLevel": "Full Weight Bearing",
+      "conditionClassifications": [
+        "Subacute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "91a94aa7-ff76-4dbb-b96f-665044bc31f7",
+      "name": "Step-Ups (Low Step)",
+      "category": "Functional",
+      "purpose": "Improve hip extension strength and control.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Improve hip extension strength and control."
+        },
+        {
+          "step": 2,
+          "instruction": "2 x 10 reps each leg."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref14_Rehab_HipPain.txt",
+      "sourceProtocol": "Hip Pain / Gluteal Weakness / Trochanteric Bursitis Rehabilitation",
+      "indicationsKeywords": [
+        "functional strength & balance"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Improve hip extension strength and control.",
+      "defaultSets": "10",
+      "defaultReps": "10",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 2,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Subacute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "c9bc9f16-b0a5-4c6b-825e-aaf5cf55ac04",
+      "name": "Wall Squats with Band",
+      "category": "Functional",
+      "purpose": "Co-activate glute, quad, and core muscles.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Co-activate glute, quad, and core muscles."
+        },
+        {
+          "step": 2,
+          "instruction": "Hold 5 seconds; 10 reps."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref14_Rehab_HipPain.txt",
+      "sourceProtocol": "Hip Pain / Gluteal Weakness / Trochanteric Bursitis Rehabilitation",
+      "indicationsKeywords": [
+        "functional strength & balance"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Co-activate glute, quad, and core muscles.",
+      "defaultSets": "10",
+      "defaultReps": "10",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "5 sec",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [],
+      "equipmentNeeded": [
+        "Wall"
+      ],
+      "movementPlanes": [],
+      "difficulty": 2,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Subacute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "99208a26-6c7f-4e68-90fc-2ffdd753bd58",
+      "name": "Standing Hip Hinge (Stick or Wall Feedback)",
+      "category": "Functional",
+      "purpose": "Teach proper hip movement without lumbar strain.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Teach proper hip movement without lumbar strain."
+        },
+        {
+          "step": 2,
+          "instruction": "2 x 10 slow reps."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref14_Rehab_HipPain.txt",
+      "sourceProtocol": "Hip Pain / Gluteal Weakness / Trochanteric Bursitis Rehabilitation",
+      "indicationsKeywords": [
+        "functional strength & balance"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Teach proper hip movement without lumbar strain.",
+      "defaultSets": "",
+      "defaultReps": "",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [
+        "Standing"
+      ],
+      "equipmentNeeded": [
+        "Wall"
+      ],
+      "movementPlanes": [],
+      "difficulty": 2,
+      "loadLevel": "Full Weight Bearing",
+      "conditionClassifications": [
+        "Subacute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "0dbc422b-c8f9-4d35-bbce-6ed228b24fae",
+      "name": "Hip Airplanes (Hands on Wall)",
+      "category": "Functional",
+      "purpose": "Train hip rotation control and balance.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Train hip rotation control and balance."
+        },
+        {
+          "step": 2,
+          "instruction": "Slight bend in stance leg; rotate trunk open/closed."
+        },
+        {
+          "step": 3,
+          "instruction": "10 reps each leg."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref14_Rehab_HipPain.txt",
+      "sourceProtocol": "Hip Pain / Gluteal Weakness / Trochanteric Bursitis Rehabilitation",
+      "indicationsKeywords": [
+        "functional strength & balance"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Train hip rotation control and balance.",
+      "defaultSets": "10",
+      "defaultReps": "10",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [],
+      "equipmentNeeded": [
+        "Wall"
+      ],
+      "movementPlanes": [],
+      "difficulty": 2,
+      "loadLevel": "Full Weight Bearing",
+      "conditionClassifications": [
+        "Subacute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "c1dd840b-b2ee-4a6b-ad1e-6e779519711b",
+      "name": "Single-Leg Balance with Arm Reach",
+      "category": "Balance",
+      "purpose": "Improve proprioception and dynamic stability.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Improve proprioception and dynamic stability."
+        },
+        {
+          "step": 2,
+          "instruction": "Hold 20 seconds, reach forward and sideways, 2 reps each."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref14_Rehab_HipPain.txt",
+      "sourceProtocol": "Hip Pain / Gluteal Weakness / Trochanteric Bursitis Rehabilitation",
+      "indicationsKeywords": [
+        "functional strength & balance",
+        "balance training",
+        "fall prevention"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Improve proprioception and dynamic stability.",
+      "defaultSets": "2",
+      "defaultReps": "2",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "20 sec",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 2,
+      "loadLevel": "Full Weight Bearing",
+      "conditionClassifications": [
+        "Subacute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "6c883996-a63e-4614-b134-1a5542bb3af5",
+      "name": "Split Squat / Stationary Lunge",
+      "category": "Functional",
+      "purpose": "Develop functional lower-extremity strength.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Develop functional lower-extremity strength."
+        },
+        {
+          "step": 2,
+          "instruction": "2 x 10 reps each leg; maintain upright trunk."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref14_Rehab_HipPain.txt",
+      "sourceProtocol": "Hip Pain / Gluteal Weakness / Trochanteric Bursitis Rehabilitation",
+      "indicationsKeywords": [
+        "return to function / maintenance"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Develop functional lower-extremity strength.",
+      "defaultSets": "10",
+      "defaultReps": "10",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 3,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Chronic"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "0c431611-3eac-4159-9ccf-94912d52c2d6",
+      "name": "Lateral Step-Down",
+      "category": "Functional",
+      "purpose": "Strengthen eccentric glute med control.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Strengthen eccentric glute med control."
+        },
+        {
+          "step": 2,
+          "instruction": "2 x 10 reps each leg."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref14_Rehab_HipPain.txt",
+      "sourceProtocol": "Hip Pain / Gluteal Weakness / Trochanteric Bursitis Rehabilitation",
+      "indicationsKeywords": [
+        "return to function / maintenance"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Strengthen eccentric glute med control.",
+      "defaultSets": "10",
+      "defaultReps": "10",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 3,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Chronic"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "a3c2dc10-277b-4fca-b69b-e388b6001f6c",
+      "name": "Standing Cable or Band Hip Rotations",
+      "category": "Functional",
+      "purpose": "Reinforce rotary stability and control.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Reinforce rotary stability and control."
+        },
+        {
+          "step": 2,
+          "instruction": "2 x 10 reps each direction."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref14_Rehab_HipPain.txt",
+      "sourceProtocol": "Hip Pain / Gluteal Weakness / Trochanteric Bursitis Rehabilitation",
+      "indicationsKeywords": [
+        "return to function / maintenance"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Reinforce rotary stability and control.",
+      "defaultSets": "10",
+      "defaultReps": "10",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [
+        "Standing"
+      ],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 3,
+      "loadLevel": "Full Weight Bearing",
+      "conditionClassifications": [
+        "Chronic"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "3d89d421-fc3f-484c-87c7-0c7c0f0af60f",
+      "name": "Dynamic Lunge with Reach",
+      "category": "Functional",
+      "purpose": "Integrate hip, core, and balance control.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Integrate hip, core, and balance control."
+        },
+        {
+          "step": 2,
+          "instruction": "2 x 10 slow reps per leg."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref14_Rehab_HipPain.txt",
+      "sourceProtocol": "Hip Pain / Gluteal Weakness / Trochanteric Bursitis Rehabilitation",
+      "indicationsKeywords": [
+        "return to function / maintenance"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Integrate hip, core, and balance control.",
+      "defaultSets": "",
+      "defaultReps": "",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 3,
+      "loadLevel": "Full Weight Bearing",
+      "conditionClassifications": [
+        "Chronic"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "4a260769-1b9d-4c72-a0af-9926eb05a809",
+      "name": "Foam Roller IT Band / TFL Release",
+      "category": "Functional",
+      "purpose": "Maintain soft-tissue mobility around hip.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Maintain soft-tissue mobility around hip."
+        },
+        {
+          "step": 2,
+          "instruction": "30–45 seconds per side."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref14_Rehab_HipPain.txt",
+      "sourceProtocol": "Hip Pain / Gluteal Weakness / Trochanteric Bursitis Rehabilitation",
+      "indicationsKeywords": [
+        "return to function / maintenance"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Maintain soft-tissue mobility around hip.",
+      "defaultSets": "",
+      "defaultReps": "",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "30–45 sec",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [],
+      "equipmentNeeded": [
+        "Foam pad"
+      ],
+      "movementPlanes": [],
+      "difficulty": 4,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Chronic"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "d00b7ff7-2ec5-4dd8-8b6b-aa151959e037",
+      "name": "Postural Reset Routine",
+      "category": "Functional",
+      "purpose": "",
+      "instructions": "daily for maintenance",
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref14_Rehab_HipPain.txt",
+      "sourceProtocol": "Hip Pain / Gluteal Weakness / Trochanteric Bursitis Rehabilitation",
+      "indicationsKeywords": [
+        "return to function / maintenance"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "",
+      "defaultSets": "",
+      "defaultReps": "",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 3,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Chronic"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    }
+  ]
+}

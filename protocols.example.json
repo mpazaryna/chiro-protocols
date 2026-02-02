@@ -1,0 +1,25 @@
+{
+  "version": "1.0.0",
+  "last_updated": "2025-10-21",
+  "description": "Manifest of John's Google Docs rehabilitation protocols",
+  "protocols": [
+    {
+      "ref": "8",
+      "name": "Cervical / Neck Pain Rehabilitation",
+      "doc_id": "YOUR_GOOGLE_DOC_ID_HERE",
+      "notes": "Get doc_id from URL: https://docs.google.com/document/d/DOC_ID_HERE/edit"
+    },
+    {
+      "ref": "13",
+      "name": "Ankle Sprain Rehabilitation",
+      "doc_id": "YOUR_GOOGLE_DOC_ID_HERE",
+      "notes": ""
+    },
+    {
+      "ref": "31",
+      "name": "Vestibular / Balance / Positional Vertigo Rehabilitation",
+      "doc_id": "YOUR_GOOGLE_DOC_ID_HERE",
+      "notes": ""
+    }
+  ]
+}

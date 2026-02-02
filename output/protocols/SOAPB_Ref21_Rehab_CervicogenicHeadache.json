@@ -1,0 +1,1204 @@
+{
+  "protocol_ref": "refunknown",
+  "protocol_name": "Cervicogenic Headache / Upper Cervical Dysfunction Rehabilitation",
+  "source_file": "SOAPB_Ref21_Rehab_CervicogenicHeadache.txt",
+  "version": "1.0.0",
+  "last_updated": "2025-10-21T16:08:07.572441",
+  "schema_version": "1.0",
+  "phases": 4,
+  "total_exercises": 23,
+  "exercises": [
+    {
+      "exerciseID": "d4fb247e-187e-4e7a-9bbb-c639d11a2918",
+      "name": "Chin Tucks (Supine or Standing)",
+      "category": "Functional",
+      "purpose": "Activate deep neck flexors and unload upper cervical joints.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Activate deep neck flexors and unload upper cervical joints."
+        },
+        {
+          "step": 2,
+          "instruction": "Gently retract chin (as if making a double chin), hold 5 seconds."
+        },
+        {
+          "step": 3,
+          "instruction": "2 x 10 reps, several times daily."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref21_Rehab_CervicogenicHeadache.txt",
+      "sourceProtocol": "Cervicogenic Headache / Upper Cervical Dysfunction Rehabilitation",
+      "indicationsKeywords": [
+        "acute"
+      ],
+      "contraindicationsKeywords": [
+        "severe active vertigo"
+      ],
+      "clinicalReasoningNotes": "Activate deep neck flexors and unload upper cervical joints.",
+      "defaultSets": "10",
+      "defaultReps": "10",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "5 sec",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [
+        "Standing",
+        "Supine"
+      ],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 1,
+      "loadLevel": "Full Weight Bearing",
+      "conditionClassifications": [
+        "Acute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "943048d9-dbda-46bb-b687-69c9a26db8d3",
+      "name": "Suboccipital Release (Tennis Ball or Towel Roll)",
+      "category": "Functional",
+      "purpose": "Reduce tension and trigger points in upper cervical muscles.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Reduce tension and trigger points in upper cervical muscles."
+        },
+        {
+          "step": 2,
+          "instruction": "Lie on back with two tennis balls in sock under skull base; relax 1–2 minutes."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref21_Rehab_CervicogenicHeadache.txt",
+      "sourceProtocol": "Cervicogenic Headache / Upper Cervical Dysfunction Rehabilitation",
+      "indicationsKeywords": [
+        "acute"
+      ],
+      "contraindicationsKeywords": [
+        "severe active vertigo"
+      ],
+      "clinicalReasoningNotes": "Reduce tension and trigger points in upper cervical muscles.",
+      "defaultSets": "",
+      "defaultReps": "",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "1–2 min",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [
+        "Supine"
+      ],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 1,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Acute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "337a6cea-4be6-4b28-a41c-b486f54f52fc",
+      "name": "Gentle Cervical AROM (Pain-Free Range)",
+      "category": "ROM",
+      "purpose": "Maintain mobility and prevent stiffness.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Maintain mobility and prevent stiffness."
+        },
+        {
+          "step": 2,
+          "instruction": "Rotation, flexion, extension, side-bending; 5–10 reps each."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref21_Rehab_CervicogenicHeadache.txt",
+      "sourceProtocol": "Cervicogenic Headache / Upper Cervical Dysfunction Rehabilitation",
+      "indicationsKeywords": [
+        "acute"
+      ],
+      "contraindicationsKeywords": [
+        "severe active vertigo"
+      ],
+      "clinicalReasoningNotes": "Maintain mobility and prevent stiffness.",
+      "defaultSets": "5–10",
+      "defaultReps": "5–10",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 1,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Acute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "12c877a9-9679-41bf-b42e-b6464da66e07",
+      "name": "Levator Scapulae Stretch",
+      "category": "ROM",
+      "purpose": "Reduce neck-to-shoulder tension contributing to headaches.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Reduce neck-to-shoulder tension contributing to headaches."
+        },
+        {
+          "step": 2,
+          "instruction": "Look down and toward opposite armpit; hold 20 seconds, 2 reps per side."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref21_Rehab_CervicogenicHeadache.txt",
+      "sourceProtocol": "Cervicogenic Headache / Upper Cervical Dysfunction Rehabilitation",
+      "indicationsKeywords": [
+        "acute"
+      ],
+      "contraindicationsKeywords": [
+        "severe active vertigo"
+      ],
+      "clinicalReasoningNotes": "Reduce neck-to-shoulder tension contributing to headaches.",
+      "defaultSets": "2",
+      "defaultReps": "2",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "20 sec",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [
+        "Seated"
+      ],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 1,
+      "loadLevel": "Non-Weight Bearing",
+      "conditionClassifications": [
+        "Acute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "2bda114a-f195-4f74-a638-66ff1a64aadf",
+      "name": "Upper Trapezius Stretch",
+      "category": "ROM",
+      "purpose": "Decrease muscle tightness and improve cervical balance.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Decrease muscle tightness and improve cervical balance."
+        },
+        {
+          "step": 2,
+          "instruction": "Gently pull ear toward shoulder; hold 20 seconds, 2 reps per side."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref21_Rehab_CervicogenicHeadache.txt",
+      "sourceProtocol": "Cervicogenic Headache / Upper Cervical Dysfunction Rehabilitation",
+      "indicationsKeywords": [
+        "acute"
+      ],
+      "contraindicationsKeywords": [
+        "severe active vertigo"
+      ],
+      "clinicalReasoningNotes": "Decrease muscle tightness and improve cervical balance.",
+      "defaultSets": "2",
+      "defaultReps": "2",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "20 sec",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 1,
+      "loadLevel": "Full Weight Bearing",
+      "conditionClassifications": [
+        "Acute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "e8931ac5-9905-489b-8efa-f3df07144a44",
+      "name": "Controlled Diaphragmatic Breathing",
+      "category": "Functional",
+      "purpose": "Encourage parasympathetic relaxation and reduce tension.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Encourage parasympathetic relaxation and reduce tension."
+        },
+        {
+          "step": 2,
+          "instruction": "5 slow breaths, focus on rib and abdominal expansion."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref21_Rehab_CervicogenicHeadache.txt",
+      "sourceProtocol": "Cervicogenic Headache / Upper Cervical Dysfunction Rehabilitation",
+      "indicationsKeywords": [
+        "acute"
+      ],
+      "contraindicationsKeywords": [
+        "severe active vertigo"
+      ],
+      "clinicalReasoningNotes": "Encourage parasympathetic relaxation and reduce tension.",
+      "defaultSets": "",
+      "defaultReps": "",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 1,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Acute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "078f799d-7fd6-423a-a178-224a0333397d",
+      "name": "Chin Tuck with Head Lift (Deep Flexor Progression)",
+      "category": "ROM",
+      "purpose": "Strengthen longus colli/capitis without overusing SCM.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Strengthen longus colli/capitis without overusing SCM."
+        },
+        {
+          "step": 2,
+          "instruction": "Chin tuck + slight head lift 1–2 cm off surface, hold 5 seconds."
+        },
+        {
+          "step": 3,
+          "instruction": "2 x 10 reps."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref21_Rehab_CervicogenicHeadache.txt",
+      "sourceProtocol": "Cervicogenic Headache / Upper Cervical Dysfunction Rehabilitation",
+      "indicationsKeywords": [
+        "subacute"
+      ],
+      "contraindicationsKeywords": [
+        "severe active vertigo"
+      ],
+      "clinicalReasoningNotes": "Strengthen longus colli/capitis without overusing SCM.",
+      "defaultSets": "10",
+      "defaultReps": "10",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "5 sec",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 1,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Acute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "f51c2112-39b5-4af2-9fab-92c409ffc284",
+      "name": "Wall Posture Drill",
+      "category": "Functional",
+      "purpose": "Reinforce neutral head and scapular alignment.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Reinforce neutral head and scapular alignment."
+        },
+        {
+          "step": 2,
+          "instruction": "Stand with head, shoulders, and hips touching wall; hold 20 seconds."
+        },
+        {
+          "step": 3,
+          "instruction": "3 reps, 2–3x/day."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref21_Rehab_CervicogenicHeadache.txt",
+      "sourceProtocol": "Cervicogenic Headache / Upper Cervical Dysfunction Rehabilitation",
+      "indicationsKeywords": [
+        "subacute"
+      ],
+      "contraindicationsKeywords": [
+        "severe active vertigo"
+      ],
+      "clinicalReasoningNotes": "Reinforce neutral head and scapular alignment.",
+      "defaultSets": "3",
+      "defaultReps": "3",
+      "defaultHold": "",
+      "defaultFrequency": "2–3x/day",
+      "defaultDuration": "20 sec",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [
+        "Standing"
+      ],
+      "equipmentNeeded": [
+        "Wall"
+      ],
+      "movementPlanes": [],
+      "difficulty": 1,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Acute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "0eb80c42-53ba-4794-815c-c20b88de0a89",
+      "name": "Scapular Retraction",
+      "category": "Functional",
+      "purpose": "Engage postural scapular support to unload cervical spine.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Engage postural scapular support to unload cervical spine."
+        },
+        {
+          "step": 2,
+          "instruction": "Hold 5 seconds, 2 x 10 reps."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref21_Rehab_CervicogenicHeadache.txt",
+      "sourceProtocol": "Cervicogenic Headache / Upper Cervical Dysfunction Rehabilitation",
+      "indicationsKeywords": [
+        "subacute"
+      ],
+      "contraindicationsKeywords": [
+        "severe active vertigo"
+      ],
+      "clinicalReasoningNotes": "Engage postural scapular support to unload cervical spine.",
+      "defaultSets": "10",
+      "defaultReps": "10",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "5 sec",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 1,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Acute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "51ca10c9-0a7a-43a8-b2cf-325ad6930b74",
+      "name": "Seated “W” Scapular Squeeze",
+      "category": "Functional",
+      "purpose": "Integrate mid-back and cervical postural control.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Integrate mid-back and cervical postural control."
+        },
+        {
+          "step": 2,
+          "instruction": "Squeeze shoulder blades down and back, 2 x 10 reps."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref21_Rehab_CervicogenicHeadache.txt",
+      "sourceProtocol": "Cervicogenic Headache / Upper Cervical Dysfunction Rehabilitation",
+      "indicationsKeywords": [
+        "subacute"
+      ],
+      "contraindicationsKeywords": [
+        "severe active vertigo"
+      ],
+      "clinicalReasoningNotes": "Integrate mid-back and cervical postural control.",
+      "defaultSets": "10",
+      "defaultReps": "10",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [
+        "Seated"
+      ],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 1,
+      "loadLevel": "Non-Weight Bearing",
+      "conditionClassifications": [
+        "Acute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "4b95b0ac-6a50-4289-8f71-09a55d1948a3",
+      "name": "Thoracic Extension over Chair",
+      "category": "Functional",
+      "purpose": "Reduce upper thoracic stiffness contributing to neck loading.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Reduce upper thoracic stiffness contributing to neck loading."
+        },
+        {
+          "step": 2,
+          "instruction": "10 slow reps, 2 sets."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref21_Rehab_CervicogenicHeadache.txt",
+      "sourceProtocol": "Cervicogenic Headache / Upper Cervical Dysfunction Rehabilitation",
+      "indicationsKeywords": [
+        "subacute"
+      ],
+      "contraindicationsKeywords": [
+        "severe active vertigo"
+      ],
+      "clinicalReasoningNotes": "Reduce upper thoracic stiffness contributing to neck loading.",
+      "defaultSets": "2",
+      "defaultReps": "",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 1,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Acute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "a54338ff-21b5-4a95-bccf-8508920d882e",
+      "name": "Gentle Self-Massage (Suboccipital & Upper Cervical Area)",
+      "category": "Functional",
+      "purpose": "Improve circulation and reduce tension.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Improve circulation and reduce tension."
+        },
+        {
+          "step": 2,
+          "instruction": "1–2 minutes, daily."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref21_Rehab_CervicogenicHeadache.txt",
+      "sourceProtocol": "Cervicogenic Headache / Upper Cervical Dysfunction Rehabilitation",
+      "indicationsKeywords": [
+        "subacute"
+      ],
+      "contraindicationsKeywords": [
+        "severe active vertigo"
+      ],
+      "clinicalReasoningNotes": "Improve circulation and reduce tension.",
+      "defaultSets": "",
+      "defaultReps": "",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "1–2 min",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 1,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Acute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "e13dde01-4d29-458d-a256-d0fb0a0df259",
+      "name": "Chin Tuck + Band Row (Integrated Posture)",
+      "category": "Functional",
+      "purpose": "Combine deep neck flexor activation with scapular stability.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Combine deep neck flexor activation with scapular stability."
+        },
+        {
+          "step": 2,
+          "instruction": "Maintain chin tuck while performing band row."
+        },
+        {
+          "step": 3,
+          "instruction": "2 x 10–12 reps."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref21_Rehab_CervicogenicHeadache.txt",
+      "sourceProtocol": "Cervicogenic Headache / Upper Cervical Dysfunction Rehabilitation",
+      "indicationsKeywords": [
+        "endurance & functional integration"
+      ],
+      "contraindicationsKeywords": [
+        "severe active vertigo"
+      ],
+      "clinicalReasoningNotes": "Combine deep neck flexor activation with scapular stability.",
+      "defaultSets": "10–12",
+      "defaultReps": "10–12",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 2,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Subacute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "4a2d51aa-4c9e-4f4c-8e75-655d8503e1b0",
+      "name": "Seated “Nod” with Resistance Band (Gentle)",
+      "category": "Balance",
+      "purpose": "Progress cervical stabilizer endurance.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Progress cervical stabilizer endurance."
+        },
+        {
+          "step": 2,
+          "instruction": "Attach band behind head, nod slowly forward 5–10°, 2 x 10 reps."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref21_Rehab_CervicogenicHeadache.txt",
+      "sourceProtocol": "Cervicogenic Headache / Upper Cervical Dysfunction Rehabilitation",
+      "indicationsKeywords": [
+        "balance training",
+        "endurance & functional integration",
+        "fall prevention"
+      ],
+      "contraindicationsKeywords": [
+        "severe active vertigo"
+      ],
+      "clinicalReasoningNotes": "Progress cervical stabilizer endurance.",
+      "defaultSets": "10",
+      "defaultReps": "10",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [
+        "Seated"
+      ],
+      "equipmentNeeded": [
+        "Resistance band"
+      ],
+      "movementPlanes": [],
+      "difficulty": 2,
+      "loadLevel": "Non-Weight Bearing",
+      "conditionClassifications": [
+        "Subacute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "2fe6d720-e37d-4eb2-a322-7d7237e0e51e",
+      "name": "Prone Y/T/W Series",
+      "category": "Functional",
+      "purpose": "Strengthen postural muscles supporting neck alignment.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Strengthen postural muscles supporting neck alignment."
+        },
+        {
+          "step": 2,
+          "instruction": "2 x 10 each pattern; focus on maintaining neutral head position."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref21_Rehab_CervicogenicHeadache.txt",
+      "sourceProtocol": "Cervicogenic Headache / Upper Cervical Dysfunction Rehabilitation",
+      "indicationsKeywords": [
+        "endurance & functional integration"
+      ],
+      "contraindicationsKeywords": [
+        "severe active vertigo"
+      ],
+      "clinicalReasoningNotes": "Strengthen postural muscles supporting neck alignment.",
+      "defaultSets": "",
+      "defaultReps": "",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [
+        "Seated",
+        "Supine"
+      ],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 2,
+      "loadLevel": "Non-Weight Bearing",
+      "conditionClassifications": [
+        "Subacute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "8ebb78d5-e74e-49ca-b496-257f7b1f816c",
+      "name": "Serratus Wall Slide with Chin Tuck",
+      "category": "Functional",
+      "purpose": "Reinforce cervical–scapular coordination.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Reinforce cervical–scapular coordination."
+        },
+        {
+          "step": 2,
+          "instruction": "Slide arms overhead while maintaining chin tuck; 2 x 10 reps."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref21_Rehab_CervicogenicHeadache.txt",
+      "sourceProtocol": "Cervicogenic Headache / Upper Cervical Dysfunction Rehabilitation",
+      "indicationsKeywords": [
+        "endurance & functional integration"
+      ],
+      "contraindicationsKeywords": [
+        "severe active vertigo"
+      ],
+      "clinicalReasoningNotes": "Reinforce cervical–scapular coordination.",
+      "defaultSets": "10",
+      "defaultReps": "10",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [],
+      "equipmentNeeded": [
+        "Wall"
+      ],
+      "movementPlanes": [],
+      "difficulty": 2,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Subacute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "cbbe403a-fe90-4a6e-a83a-0b93083574bd",
+      "name": "Cervical Proprioception (Laser or Wall Target)",
+      "category": "Functional",
+      "purpose": "Train head position awareness.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Train head position awareness."
+        },
+        {
+          "step": 2,
+          "instruction": "Attach small laser/pointer to forehead; trace small target shapes."
+        },
+        {
+          "step": 3,
+          "instruction": "1–2 minutes, 1–2x/day."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref21_Rehab_CervicogenicHeadache.txt",
+      "sourceProtocol": "Cervicogenic Headache / Upper Cervical Dysfunction Rehabilitation",
+      "indicationsKeywords": [
+        "endurance & functional integration"
+      ],
+      "contraindicationsKeywords": [
+        "severe active vertigo"
+      ],
+      "clinicalReasoningNotes": "Train head position awareness.",
+      "defaultSets": "",
+      "defaultReps": "",
+      "defaultHold": "",
+      "defaultFrequency": "1–2x/day",
+      "defaultDuration": "1–2 min",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [
+        "Seated"
+      ],
+      "equipmentNeeded": [
+        "Wall"
+      ],
+      "movementPlanes": [],
+      "difficulty": 2,
+      "loadLevel": "Non-Weight Bearing",
+      "conditionClassifications": [
+        "Subacute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "a6032962-c53e-4948-8c95-aba33a87a904",
+      "name": "Breathing & Relaxation Routine",
+      "category": "Functional",
+      "purpose": "Counteract tension headaches through autonomic reset.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Counteract tension headaches through autonomic reset."
+        },
+        {
+          "step": 2,
+          "instruction": "5 deep breaths with slow exhalation; repeat hourly during work."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref21_Rehab_CervicogenicHeadache.txt",
+      "sourceProtocol": "Cervicogenic Headache / Upper Cervical Dysfunction Rehabilitation",
+      "indicationsKeywords": [
+        "endurance & functional integration"
+      ],
+      "contraindicationsKeywords": [
+        "severe active vertigo"
+      ],
+      "clinicalReasoningNotes": "Counteract tension headaches through autonomic reset.",
+      "defaultSets": "",
+      "defaultReps": "",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 2,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Subacute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "6a0a4fcd-b2b2-4036-9f15-6daca94fdf24",
+      "name": "Daily Postural Reset",
+      "category": "Functional",
+      "purpose": "",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Chin tuck → scapular set → deep breath → gentle head rotation x 5."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref21_Rehab_CervicogenicHeadache.txt",
+      "sourceProtocol": "Cervicogenic Headache / Upper Cervical Dysfunction Rehabilitation",
+      "indicationsKeywords": [
+        "maintenance / prevention"
+      ],
+      "contraindicationsKeywords": [
+        "severe active vertigo"
+      ],
+      "clinicalReasoningNotes": "",
+      "defaultSets": "",
+      "defaultReps": "",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 3,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Chronic"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "2749f492-a1be-4bed-bcb2-8139e654cb75",
+      "name": "Ergonomic Micro-Break Routine",
+      "category": "Functional",
+      "purpose": "",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Every 30–45 minutes: stand, extend thoracic spine, roll shoulders, perform chin tuck x 5."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref21_Rehab_CervicogenicHeadache.txt",
+      "sourceProtocol": "Cervicogenic Headache / Upper Cervical Dysfunction Rehabilitation",
+      "indicationsKeywords": [
+        "maintenance / prevention"
+      ],
+      "contraindicationsKeywords": [
+        "severe active vertigo"
+      ],
+      "clinicalReasoningNotes": "",
+      "defaultSets": "",
+      "defaultReps": "",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "30–45 min",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [
+        "Standing"
+      ],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 3,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Chronic"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "52b06743-7430-46bb-8842-214a5795e6ec",
+      "name": "Foam Roller Thoracic Extension",
+      "category": "Functional",
+      "purpose": "Maintain thoracic mobility for cervical unloading.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Maintain thoracic mobility for cervical unloading."
+        },
+        {
+          "step": 2,
+          "instruction": "10 slow reps."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref21_Rehab_CervicogenicHeadache.txt",
+      "sourceProtocol": "Cervicogenic Headache / Upper Cervical Dysfunction Rehabilitation",
+      "indicationsKeywords": [
+        "maintenance / prevention"
+      ],
+      "contraindicationsKeywords": [
+        "severe active vertigo"
+      ],
+      "clinicalReasoningNotes": "Maintain thoracic mobility for cervical unloading.",
+      "defaultSets": "",
+      "defaultReps": "",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [],
+      "equipmentNeeded": [
+        "Foam pad"
+      ],
+      "movementPlanes": [],
+      "difficulty": 4,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Chronic"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "63a0e76b-51c5-4b47-9f40-aa8be0d59b19",
+      "name": "Doorway Pec Stretch",
+      "category": "ROM",
+      "purpose": "Prevent anterior shoulder tightness contributing to forward head posture.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Prevent anterior shoulder tightness contributing to forward head posture."
+        },
+        {
+          "step": 2,
+          "instruction": "Hold 20 seconds, 2 reps."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref21_Rehab_CervicogenicHeadache.txt",
+      "sourceProtocol": "Cervicogenic Headache / Upper Cervical Dysfunction Rehabilitation",
+      "indicationsKeywords": [
+        "maintenance / prevention"
+      ],
+      "contraindicationsKeywords": [
+        "severe active vertigo"
+      ],
+      "clinicalReasoningNotes": "Prevent anterior shoulder tightness contributing to forward head posture.",
+      "defaultSets": "2",
+      "defaultReps": "2",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "20 sec",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 3,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Chronic"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "03685703-63bf-4295-bf70-34419f480e4e",
+      "name": "Sleep Posture Education",
+      "category": "Functional",
+      "purpose": "",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Pillow height supports neutral neck; avoid stomach sleeping."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref21_Rehab_CervicogenicHeadache.txt",
+      "sourceProtocol": "Cervicogenic Headache / Upper Cervical Dysfunction Rehabilitation",
+      "indicationsKeywords": [
+        "maintenance / prevention"
+      ],
+      "contraindicationsKeywords": [
+        "severe active vertigo"
+      ],
+      "clinicalReasoningNotes": "",
+      "defaultSets": "",
+      "defaultReps": "",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [],
+      "equipmentNeeded": [
+        "Pillow"
+      ],
+      "movementPlanes": [],
+      "difficulty": 3,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Chronic"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    }
+  ]
+}

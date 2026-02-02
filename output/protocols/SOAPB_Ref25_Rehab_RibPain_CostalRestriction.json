@@ -1,0 +1,1261 @@
+{
+  "protocol_ref": "refunknown",
+  "protocol_name": "Rib Pain / Intercostal Strain / Costovertebral Restriction Rehabilitation",
+  "source_file": "SOAPB_Ref25_Rehab_RibPain_CostalRestriction.txt",
+  "version": "1.0.0",
+  "last_updated": "2025-10-21T16:08:07.575481",
+  "schema_version": "1.0",
+  "phases": 4,
+  "total_exercises": 25,
+  "exercises": [
+    {
+      "exerciseID": "101298e1-877e-4d72-9ca2-c520510357f9",
+      "name": "Diaphragmatic Breathing",
+      "category": "Functional",
+      "purpose": "Reduce intercostal strain and improve rib mobility.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Reduce intercostal strain and improve rib mobility."
+        },
+        {
+          "step": 2,
+          "instruction": "Place one hand on chest, one on abdomen; breathe into belly, expand ribs laterally."
+        },
+        {
+          "step": 3,
+          "instruction": "5 deep breaths, 3–5x/day."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref25_Rehab_RibPain_CostalRestriction.txt",
+      "sourceProtocol": "Rib Pain / Intercostal Strain / Costovertebral Restriction Rehabilitation",
+      "indicationsKeywords": [
+        "acute"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Reduce intercostal strain and improve rib mobility.",
+      "defaultSets": "",
+      "defaultReps": "",
+      "defaultHold": "",
+      "defaultFrequency": "3–5x/day",
+      "defaultDuration": "",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 1,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Acute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "1ac25077-63bc-4836-afed-6203f93d452a",
+      "name": "Gentle Thoracic Rotation (Seated or Supine)",
+      "category": "Functional",
+      "purpose": "Maintain mobility between costovertebral joints.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Maintain mobility between costovertebral joints."
+        },
+        {
+          "step": 2,
+          "instruction": "Cross arms over chest, rotate gently side-to-side."
+        },
+        {
+          "step": 3,
+          "instruction": "10 slow reps."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref25_Rehab_RibPain_CostalRestriction.txt",
+      "sourceProtocol": "Rib Pain / Intercostal Strain / Costovertebral Restriction Rehabilitation",
+      "indicationsKeywords": [
+        "acute"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Maintain mobility between costovertebral joints.",
+      "defaultSets": "",
+      "defaultReps": "",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [
+        "Seated",
+        "Supine"
+      ],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 1,
+      "loadLevel": "Non-Weight Bearing",
+      "conditionClassifications": [
+        "Acute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "3af15b25-e537-49ba-b6cb-e95f72ca02c3",
+      "name": "Supported Side-Bend Stretch",
+      "category": "ROM",
+      "purpose": "Relieve tightness in intercostals.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Relieve tightness in intercostals."
+        },
+        {
+          "step": 2,
+          "instruction": "Sit or stand, reach arm overhead and bend away from pain side."
+        },
+        {
+          "step": 3,
+          "instruction": "Hold 15–20 seconds, 2–3 reps."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref25_Rehab_RibPain_CostalRestriction.txt",
+      "sourceProtocol": "Rib Pain / Intercostal Strain / Costovertebral Restriction Rehabilitation",
+      "indicationsKeywords": [
+        "acute"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Relieve tightness in intercostals.",
+      "defaultSets": "2–3",
+      "defaultReps": "2–3",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "15–20 sec",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [
+        "Seated",
+        "Standing",
+        "Supine"
+      ],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 1,
+      "loadLevel": "Non-Weight Bearing",
+      "conditionClassifications": [
+        "Acute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "ac00a4c1-9d08-47b5-9dba-738a6199ccc7",
+      "name": "Intercostal Self-Massage (Optional Ball or Finger Pressure)",
+      "category": "Functional",
+      "purpose": "Reduce localized tenderness.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Reduce localized tenderness."
+        },
+        {
+          "step": 2,
+          "instruction": "Gentle circular massage along rib space 1–2 minutes."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref25_Rehab_RibPain_CostalRestriction.txt",
+      "sourceProtocol": "Rib Pain / Intercostal Strain / Costovertebral Restriction Rehabilitation",
+      "indicationsKeywords": [
+        "acute"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Reduce localized tenderness.",
+      "defaultSets": "",
+      "defaultReps": "",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "1–2 min",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 1,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Acute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "3b7831a2-367a-4703-8045-2e819c088531",
+      "name": "Wall-Supported Shoulder Flexion",
+      "category": "ROM",
+      "purpose": "Mobilize thoracic cage through shoulder motion.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Mobilize thoracic cage through shoulder motion."
+        },
+        {
+          "step": 2,
+          "instruction": "Slide arms up wall slowly, 10 reps."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref25_Rehab_RibPain_CostalRestriction.txt",
+      "sourceProtocol": "Rib Pain / Intercostal Strain / Costovertebral Restriction Rehabilitation",
+      "indicationsKeywords": [
+        "acute"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Mobilize thoracic cage through shoulder motion.",
+      "defaultSets": "10",
+      "defaultReps": "10",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [],
+      "equipmentNeeded": [
+        "Wall"
+      ],
+      "movementPlanes": [],
+      "difficulty": 1,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Acute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "df3f9258-b720-4e70-a50a-9a17015d54ef",
+      "name": "Cold or Heat Application",
+      "category": "Functional",
+      "purpose": "",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Ice for acute strain; heat for chronic tightness, 10–15 minutes."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref25_Rehab_RibPain_CostalRestriction.txt",
+      "sourceProtocol": "Rib Pain / Intercostal Strain / Costovertebral Restriction Rehabilitation",
+      "indicationsKeywords": [
+        "acute"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "",
+      "defaultSets": "",
+      "defaultReps": "",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "10–15 min",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 1,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Acute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "c9388de8-6c20-4515-99bf-a7c45600c727",
+      "name": "Thoracic Extension over Chair or Foam Roller",
+      "category": "Functional",
+      "purpose": "Reintroduce costovertebral mobility.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Reintroduce costovertebral mobility."
+        },
+        {
+          "step": 2,
+          "instruction": "10 slow reps; stop if sharp pain."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref25_Rehab_RibPain_CostalRestriction.txt",
+      "sourceProtocol": "Rib Pain / Intercostal Strain / Costovertebral Restriction Rehabilitation",
+      "indicationsKeywords": [
+        "subacute"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Reintroduce costovertebral mobility.",
+      "defaultSets": "",
+      "defaultReps": "",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [],
+      "equipmentNeeded": [
+        "Foam pad"
+      ],
+      "movementPlanes": [],
+      "difficulty": 2,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Acute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "2c27c38c-49e9-402a-a319-2fe2a9a0047e",
+      "name": "Open Book Stretch (Side-Lying)",
+      "category": "ROM",
+      "purpose": "Restore rotation and rib expansion.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Restore rotation and rib expansion."
+        },
+        {
+          "step": 2,
+          "instruction": "10 slow reps each side."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref25_Rehab_RibPain_CostalRestriction.txt",
+      "sourceProtocol": "Rib Pain / Intercostal Strain / Costovertebral Restriction Rehabilitation",
+      "indicationsKeywords": [
+        "subacute"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Restore rotation and rib expansion.",
+      "defaultSets": "",
+      "defaultReps": "",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [
+        "Supine",
+        "Side-lying"
+      ],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 1,
+      "loadLevel": "Non-Weight Bearing",
+      "conditionClassifications": [
+        "Acute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "549db15a-a84c-477e-b8c1-6857533172df",
+      "name": "Side-Lying Rib Expansion Breathing",
+      "category": "Functional",
+      "purpose": "Target restricted rib motion.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Target restricted rib motion."
+        },
+        {
+          "step": 2,
+          "instruction": "Lie with painful side up; breathe deeply into that side."
+        },
+        {
+          "step": 3,
+          "instruction": "5 breaths, 3 sets."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref25_Rehab_RibPain_CostalRestriction.txt",
+      "sourceProtocol": "Rib Pain / Intercostal Strain / Costovertebral Restriction Rehabilitation",
+      "indicationsKeywords": [
+        "subacute"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Target restricted rib motion.",
+      "defaultSets": "3",
+      "defaultReps": "",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [
+        "Supine",
+        "Side-lying"
+      ],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 1,
+      "loadLevel": "Non-Weight Bearing",
+      "conditionClassifications": [
+        "Acute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "a785199b-cca4-43fa-9dcd-d202931836e9",
+      "name": "Scapular Retraction",
+      "category": "Functional",
+      "purpose": "Improve posture and rib movement with shoulder mechanics.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Improve posture and rib movement with shoulder mechanics."
+        },
+        {
+          "step": 2,
+          "instruction": "Hold 5 seconds, 2 x 10 reps."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref25_Rehab_RibPain_CostalRestriction.txt",
+      "sourceProtocol": "Rib Pain / Intercostal Strain / Costovertebral Restriction Rehabilitation",
+      "indicationsKeywords": [
+        "subacute"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Improve posture and rib movement with shoulder mechanics.",
+      "defaultSets": "10",
+      "defaultReps": "10",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "5 sec",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 1,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Acute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "a7c68335-17bc-4161-8c1d-7d8c7fe79878",
+      "name": "Cat–Cow Mobilization",
+      "category": "Functional",
+      "purpose": "Encourage segmental motion of thoracic spine.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Encourage segmental motion of thoracic spine."
+        },
+        {
+          "step": 2,
+          "instruction": "10–12 reps, slow breathing pattern."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref25_Rehab_RibPain_CostalRestriction.txt",
+      "sourceProtocol": "Rib Pain / Intercostal Strain / Costovertebral Restriction Rehabilitation",
+      "indicationsKeywords": [
+        "subacute"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Encourage segmental motion of thoracic spine.",
+      "defaultSets": "10–12",
+      "defaultReps": "10–12",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 1,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Acute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "c23e114e-2600-4f94-9eb0-f3aa8913eb3d",
+      "name": "Seated Lateral Flexion with Deep Breath",
+      "category": "ROM",
+      "purpose": "Coordinate mobility with breathing.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Coordinate mobility with breathing."
+        },
+        {
+          "step": 2,
+          "instruction": "Bend gently to each side, inhale deeply into stretched side."
+        },
+        {
+          "step": 3,
+          "instruction": "5 reps each direction."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref25_Rehab_RibPain_CostalRestriction.txt",
+      "sourceProtocol": "Rib Pain / Intercostal Strain / Costovertebral Restriction Rehabilitation",
+      "indicationsKeywords": [
+        "subacute"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Coordinate mobility with breathing.",
+      "defaultSets": "5",
+      "defaultReps": "5",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [
+        "Seated"
+      ],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 1,
+      "loadLevel": "Non-Weight Bearing",
+      "conditionClassifications": [
+        "Acute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "867b336a-8693-4464-80b5-05ba034106a4",
+      "name": "Resisted Band Rows",
+      "category": "Functional",
+      "purpose": "Strengthen scapular stabilizers and improve thoracic posture.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Strengthen scapular stabilizers and improve thoracic posture."
+        },
+        {
+          "step": 2,
+          "instruction": "2 x 15 reps."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref25_Rehab_RibPain_CostalRestriction.txt",
+      "sourceProtocol": "Rib Pain / Intercostal Strain / Costovertebral Restriction Rehabilitation",
+      "indicationsKeywords": [
+        "functional strength & breathing coordination"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Strengthen scapular stabilizers and improve thoracic posture.",
+      "defaultSets": "15",
+      "defaultReps": "15",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 2,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Subacute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "6cca1740-5f63-4e4e-b1fe-62cb95148a31",
+      "name": "Wall Angels",
+      "category": "Functional",
+      "purpose": "Train scapular rhythm and thoracic extension.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Train scapular rhythm and thoracic extension."
+        },
+        {
+          "step": 2,
+          "instruction": "2 x 10 slow reps."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref25_Rehab_RibPain_CostalRestriction.txt",
+      "sourceProtocol": "Rib Pain / Intercostal Strain / Costovertebral Restriction Rehabilitation",
+      "indicationsKeywords": [
+        "functional strength & breathing coordination"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Train scapular rhythm and thoracic extension.",
+      "defaultSets": "",
+      "defaultReps": "",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [],
+      "equipmentNeeded": [
+        "Wall"
+      ],
+      "movementPlanes": [],
+      "difficulty": 2,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Subacute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "0f22b872-4d12-4963-94d2-2d2258119d13",
+      "name": "Bird-Dog",
+      "category": "Functional",
+      "purpose": "Coordinate trunk and rib movement during core activation.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Coordinate trunk and rib movement during core activation."
+        },
+        {
+          "step": 2,
+          "instruction": "2 x 10 reps."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref25_Rehab_RibPain_CostalRestriction.txt",
+      "sourceProtocol": "Rib Pain / Intercostal Strain / Costovertebral Restriction Rehabilitation",
+      "indicationsKeywords": [
+        "functional strength & breathing coordination"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Coordinate trunk and rib movement during core activation.",
+      "defaultSets": "10",
+      "defaultReps": "10",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 2,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Subacute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "057ce2ac-ca1c-497c-9ada-0b6716559650",
+      "name": "Serratus Punch (Supine)",
+      "category": "Functional",
+      "purpose": "Activate serratus anterior to support rib motion.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Activate serratus anterior to support rib motion."
+        },
+        {
+          "step": 2,
+          "instruction": "2 x 15 reps."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref25_Rehab_RibPain_CostalRestriction.txt",
+      "sourceProtocol": "Rib Pain / Intercostal Strain / Costovertebral Restriction Rehabilitation",
+      "indicationsKeywords": [
+        "functional strength & breathing coordination"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Activate serratus anterior to support rib motion.",
+      "defaultSets": "15",
+      "defaultReps": "15",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [
+        "Supine"
+      ],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 2,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Subacute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "03c2e07c-8de0-4c4f-b3db-1eb165aaf2db",
+      "name": "Deep Breath with Arm Elevation",
+      "category": "Functional",
+      "purpose": "Integrate rib and scapular movement.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Integrate rib and scapular movement."
+        },
+        {
+          "step": 2,
+          "instruction": "Inhale while raising arms, exhale lowering; 10 reps."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref25_Rehab_RibPain_CostalRestriction.txt",
+      "sourceProtocol": "Rib Pain / Intercostal Strain / Costovertebral Restriction Rehabilitation",
+      "indicationsKeywords": [
+        "functional strength & breathing coordination"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Integrate rib and scapular movement.",
+      "defaultSets": "10",
+      "defaultReps": "10",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 2,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Subacute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "bb827468-a9db-43bf-8fe3-03baae6e0296",
+      "name": "Thoracic Rotation with Band (Standing)",
+      "category": "Functional",
+      "purpose": "Strengthen rotational control through rib cage.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Strengthen rotational control through rib cage."
+        },
+        {
+          "step": 2,
+          "instruction": "2 x 10 reps per side."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref25_Rehab_RibPain_CostalRestriction.txt",
+      "sourceProtocol": "Rib Pain / Intercostal Strain / Costovertebral Restriction Rehabilitation",
+      "indicationsKeywords": [
+        "functional strength & breathing coordination"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Strengthen rotational control through rib cage.",
+      "defaultSets": "10",
+      "defaultReps": "10",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [
+        "Standing"
+      ],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 2,
+      "loadLevel": "Full Weight Bearing",
+      "conditionClassifications": [
+        "Subacute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "1c7b746c-dcd7-4f98-be86-30c1dc30f439",
+      "name": "Quadruped Lateral Rocking",
+      "category": "Functional",
+      "purpose": "Mobilize rib and thoracic segments in side-plane.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Mobilize rib and thoracic segments in side-plane."
+        },
+        {
+          "step": 2,
+          "instruction": "10 slow reps."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref25_Rehab_RibPain_CostalRestriction.txt",
+      "sourceProtocol": "Rib Pain / Intercostal Strain / Costovertebral Restriction Rehabilitation",
+      "indicationsKeywords": [
+        "functional strength & breathing coordination"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Mobilize rib and thoracic segments in side-plane.",
+      "defaultSets": "",
+      "defaultReps": "",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 2,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Subacute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "19f6498a-f3fe-4491-97b4-786f62a31bd2",
+      "name": "Standing Thoracic Rotation",
+      "category": "Functional",
+      "purpose": "Maintain full mobility.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Maintain full mobility."
+        },
+        {
+          "step": 2,
+          "instruction": "10 reps each side."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref25_Rehab_RibPain_CostalRestriction.txt",
+      "sourceProtocol": "Rib Pain / Intercostal Strain / Costovertebral Restriction Rehabilitation",
+      "indicationsKeywords": [
+        "functional / maintenance"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Maintain full mobility.",
+      "defaultSets": "10",
+      "defaultReps": "10",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [
+        "Standing"
+      ],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 3,
+      "loadLevel": "Full Weight Bearing",
+      "conditionClassifications": [
+        "Chronic"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "fb06d91d-6407-43f1-beeb-0d6f86fee99e",
+      "name": "Foam Roller Thoracic Mobilization",
+      "category": "Functional",
+      "purpose": "Prevent costovertebral stiffness.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Prevent costovertebral stiffness."
+        },
+        {
+          "step": 2,
+          "instruction": "30–60 seconds total."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref25_Rehab_RibPain_CostalRestriction.txt",
+      "sourceProtocol": "Rib Pain / Intercostal Strain / Costovertebral Restriction Rehabilitation",
+      "indicationsKeywords": [
+        "functional / maintenance"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Prevent costovertebral stiffness.",
+      "defaultSets": "",
+      "defaultReps": "",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "30–60 sec",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [],
+      "equipmentNeeded": [
+        "Foam pad"
+      ],
+      "movementPlanes": [],
+      "difficulty": 4,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Chronic"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "390c60cd-e1cf-4544-938c-63502074347d",
+      "name": "Postural Reset Routine",
+      "category": "Functional",
+      "purpose": "",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Chin tuck → scapular set → thoracic extension → deep breath."
+        },
+        {
+          "step": 2,
+          "instruction": "Repeat 3–5x/day."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref25_Rehab_RibPain_CostalRestriction.txt",
+      "sourceProtocol": "Rib Pain / Intercostal Strain / Costovertebral Restriction Rehabilitation",
+      "indicationsKeywords": [
+        "functional / maintenance"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "",
+      "defaultSets": "",
+      "defaultReps": "",
+      "defaultHold": "",
+      "defaultFrequency": "3–5x/day",
+      "defaultDuration": "",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 3,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Chronic"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "ab86f292-4886-4766-afd8-f9eea8c9e59e",
+      "name": "Side Stretch with Deep Breathing",
+      "category": "ROM",
+      "purpose": "Maintain intercostal flexibility.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Maintain intercostal flexibility."
+        },
+        {
+          "step": 2,
+          "instruction": "2–3 reps per side, daily."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref25_Rehab_RibPain_CostalRestriction.txt",
+      "sourceProtocol": "Rib Pain / Intercostal Strain / Costovertebral Restriction Rehabilitation",
+      "indicationsKeywords": [
+        "functional / maintenance"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Maintain intercostal flexibility.",
+      "defaultSets": "2–3",
+      "defaultReps": "2–3",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 3,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Chronic"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "8b203c2e-14f1-409c-8ce6-4eda894d5512",
+      "name": "Walking with Focused Breathing",
+      "category": "Functional",
+      "purpose": "Integrate full chest expansion during movement.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Integrate full chest expansion during movement."
+        },
+        {
+          "step": 2,
+          "instruction": "10–15 minutes daily."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref25_Rehab_RibPain_CostalRestriction.txt",
+      "sourceProtocol": "Rib Pain / Intercostal Strain / Costovertebral Restriction Rehabilitation",
+      "indicationsKeywords": [
+        "functional / maintenance"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Integrate full chest expansion during movement.",
+      "defaultSets": "",
+      "defaultReps": "",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "10–15 min",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 3,
+      "loadLevel": "Full Weight Bearing",
+      "conditionClassifications": [
+        "Chronic"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "03e1661a-93cf-492f-9b4f-e2be68929c78",
+      "name": "Optional: Resistance Band Diaphragmatic Breathing",
+      "category": "Balance",
+      "purpose": "",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Place band around lower ribs, inhale against gentle resistance."
+        },
+        {
+          "step": 2,
+          "instruction": "10 breaths, 2–3 sets."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref25_Rehab_RibPain_CostalRestriction.txt",
+      "sourceProtocol": "Rib Pain / Intercostal Strain / Costovertebral Restriction Rehabilitation",
+      "indicationsKeywords": [
+        "functional / maintenance",
+        "balance training",
+        "fall prevention"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "",
+      "defaultSets": "2–3",
+      "defaultReps": "",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [],
+      "equipmentNeeded": [
+        "Resistance band"
+      ],
+      "movementPlanes": [],
+      "difficulty": 3,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Chronic"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    }
+  ]
+}

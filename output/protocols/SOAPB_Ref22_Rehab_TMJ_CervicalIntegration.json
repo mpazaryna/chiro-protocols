@@ -1,0 +1,1143 @@
+{
+  "protocol_ref": "refunknown",
+  "protocol_name": "TMJ Dysfunction / Cervicogenic Integration Rehabilitation",
+  "source_file": "SOAPB_Ref22_Rehab_TMJ_CervicalIntegration.txt",
+  "version": "1.0.0",
+  "last_updated": "2025-10-21T16:08:07.573142",
+  "schema_version": "1.0",
+  "phases": 4,
+  "total_exercises": 23,
+  "exercises": [
+    {
+      "exerciseID": "3d7e856f-6553-47ac-bd2d-730b7468a1da",
+      "name": "Controlled Rest Position",
+      "category": "Functional",
+      "purpose": "Establish TMJ neutral to reduce joint compression.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Establish TMJ neutral to reduce joint compression."
+        },
+        {
+          "step": 2,
+          "instruction": "Tongue lightly rests on roof of mouth behind upper teeth; lips closed, teeth apart."
+        },
+        {
+          "step": 3,
+          "instruction": "Practice 30–60 seconds, several times daily."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref22_Rehab_TMJ_CervicalIntegration.txt",
+      "sourceProtocol": "TMJ Dysfunction / Cervicogenic Integration Rehabilitation",
+      "indicationsKeywords": [
+        "acute"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Establish TMJ neutral to reduce joint compression.",
+      "defaultSets": "",
+      "defaultReps": "",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "30–60 sec",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [
+        "Seated"
+      ],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 1,
+      "loadLevel": "Non-Weight Bearing",
+      "conditionClassifications": [
+        "Acute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "96693a2b-5c81-48a8-997b-dd3213be01e6",
+      "name": "Gentle Jaw AROM (Pain-Free)",
+      "category": "ROM",
+      "purpose": "Maintain movement without irritation.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Maintain movement without irritation."
+        },
+        {
+          "step": 2,
+          "instruction": "Open/close slowly within pain-free range; avoid protrusion."
+        },
+        {
+          "step": 3,
+          "instruction": "5–10 reps, 2–3x/day."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref22_Rehab_TMJ_CervicalIntegration.txt",
+      "sourceProtocol": "TMJ Dysfunction / Cervicogenic Integration Rehabilitation",
+      "indicationsKeywords": [
+        "acute"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Maintain movement without irritation.",
+      "defaultSets": "5–10",
+      "defaultReps": "5–10",
+      "defaultHold": "",
+      "defaultFrequency": "2–3x/day",
+      "defaultDuration": "",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 1,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Acute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "1cffd02e-b5ae-4f72-ab08-beb8870c23e0",
+      "name": "Suboccipital & Masseter Self-Massage",
+      "category": "Functional",
+      "purpose": "Decrease tension in upper cervical and jaw muscles.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Decrease tension in upper cervical and jaw muscles."
+        },
+        {
+          "step": 2,
+          "instruction": "Gentle circular massage 1–2 min along jawline and skull base."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref22_Rehab_TMJ_CervicalIntegration.txt",
+      "sourceProtocol": "TMJ Dysfunction / Cervicogenic Integration Rehabilitation",
+      "indicationsKeywords": [
+        "acute"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Decrease tension in upper cervical and jaw muscles.",
+      "defaultSets": "",
+      "defaultReps": "",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "1–2 min",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 1,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Acute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "de1b8435-cdcb-4339-ba18-3def827d9b79",
+      "name": "Heat or Moist Compress (10–15 min)",
+      "category": "Functional",
+      "purpose": "Relax muscles and improve circulation before stretching.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Relax muscles and improve circulation before stretching."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref22_Rehab_TMJ_CervicalIntegration.txt",
+      "sourceProtocol": "TMJ Dysfunction / Cervicogenic Integration Rehabilitation",
+      "indicationsKeywords": [
+        "acute"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Relax muscles and improve circulation before stretching.",
+      "defaultSets": "",
+      "defaultReps": "",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 1,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Acute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "38f6403a-c39f-4cc7-a85d-50ebc0c10dc2",
+      "name": "Diaphragmatic Breathing",
+      "category": "Functional",
+      "purpose": "Decrease sympathetic tension and jaw clenching.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Decrease sympathetic tension and jaw clenching."
+        },
+        {
+          "step": 2,
+          "instruction": "5 slow breaths; feel abdomen rise and fall."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref22_Rehab_TMJ_CervicalIntegration.txt",
+      "sourceProtocol": "TMJ Dysfunction / Cervicogenic Integration Rehabilitation",
+      "indicationsKeywords": [
+        "acute"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Decrease sympathetic tension and jaw clenching.",
+      "defaultSets": "",
+      "defaultReps": "",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 1,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Acute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "192abbd2-3db0-4131-acab-a5a49b7fe6e8",
+      "name": "Cervical Neutral Awareness",
+      "category": "Functional",
+      "purpose": "Reduce mechanical stress from forward-head posture.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Reduce mechanical stress from forward-head posture."
+        },
+        {
+          "step": 2,
+          "instruction": "Chin tuck hold 5 seconds; repeat 10x, several times/day."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref22_Rehab_TMJ_CervicalIntegration.txt",
+      "sourceProtocol": "TMJ Dysfunction / Cervicogenic Integration Rehabilitation",
+      "indicationsKeywords": [
+        "acute"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Reduce mechanical stress from forward-head posture.",
+      "defaultSets": "",
+      "defaultReps": "",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "5 sec",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 1,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Acute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "ef616989-188a-4f21-ba27-ce34f751c0ad",
+      "name": "Tongue-Controlled Jaw Opening (“Goldfish Exercise”)",
+      "category": "Functional",
+      "purpose": "Retrain proper disc-condyle motion.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Retrain proper disc-condyle motion."
+        },
+        {
+          "step": 2,
+          "instruction": "Keep tongue on palate; slowly open halfway, then close."
+        },
+        {
+          "step": 3,
+          "instruction": "6–10 reps, 2–3x/day."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref22_Rehab_TMJ_CervicalIntegration.txt",
+      "sourceProtocol": "TMJ Dysfunction / Cervicogenic Integration Rehabilitation",
+      "indicationsKeywords": [
+        "controlled motion & neuromuscular coordination"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Retrain proper disc-condyle motion.",
+      "defaultSets": "6–10",
+      "defaultReps": "6–10",
+      "defaultHold": "",
+      "defaultFrequency": "2–3x/day",
+      "defaultDuration": "",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 2,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Subacute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "b875deee-43fc-4329-be74-56110f282e3a",
+      "name": "Assisted Controlled Opening (Mirror Feedback)",
+      "category": "Functional",
+      "purpose": "Correct deviation or deflection during opening.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Correct deviation or deflection during opening."
+        },
+        {
+          "step": 2,
+          "instruction": "Use mirror to ensure straight motion; stop before pain."
+        },
+        {
+          "step": 3,
+          "instruction": "5–10 reps."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref22_Rehab_TMJ_CervicalIntegration.txt",
+      "sourceProtocol": "TMJ Dysfunction / Cervicogenic Integration Rehabilitation",
+      "indicationsKeywords": [
+        "controlled motion & neuromuscular coordination"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Correct deviation or deflection during opening.",
+      "defaultSets": "5–10",
+      "defaultReps": "5–10",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 2,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Subacute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "02354ba7-6ce1-4d4e-93ce-ba142d58d393",
+      "name": "Resisted Jaw Opening (Light Finger Resistance)",
+      "category": "Balance",
+      "purpose": "Gentle strengthening of depressor muscles.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Gentle strengthening of depressor muscles."
+        },
+        {
+          "step": 2,
+          "instruction": "Apply light resistance under chin; open slightly, hold 5 sec."
+        },
+        {
+          "step": 3,
+          "instruction": "5 reps."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref22_Rehab_TMJ_CervicalIntegration.txt",
+      "sourceProtocol": "TMJ Dysfunction / Cervicogenic Integration Rehabilitation",
+      "indicationsKeywords": [
+        "balance training",
+        "controlled motion & neuromuscular coordination",
+        "fall prevention"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Gentle strengthening of depressor muscles.",
+      "defaultSets": "5",
+      "defaultReps": "5",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "5 sec",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 2,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Subacute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "ac742785-f378-4cac-95e1-b393fdd5aee5",
+      "name": "Isometric Stabilization Drills",
+      "category": "Functional",
+      "purpose": "Improve TMJ and cervical co-activation.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Improve TMJ and cervical co-activation."
+        },
+        {
+          "step": 2,
+          "instruction": "Resist gentle pressure on chin forward, backward, lateral; hold 5 sec each."
+        },
+        {
+          "step": 3,
+          "instruction": "5 reps per direction."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref22_Rehab_TMJ_CervicalIntegration.txt",
+      "sourceProtocol": "TMJ Dysfunction / Cervicogenic Integration Rehabilitation",
+      "indicationsKeywords": [
+        "controlled motion & neuromuscular coordination"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Improve TMJ and cervical co-activation.",
+      "defaultSets": "5",
+      "defaultReps": "5",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "5 sec",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 2,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Subacute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "b90611d3-9bda-4bcb-9e81-b42c05b0ec63",
+      "name": "Scapular Retraction (Seated or Standing)",
+      "category": "Functional",
+      "purpose": "Reinforce postural base for cervical and TMJ function.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Reinforce postural base for cervical and TMJ function."
+        },
+        {
+          "step": 2,
+          "instruction": "Hold 5 sec, 2 x 10 reps."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref22_Rehab_TMJ_CervicalIntegration.txt",
+      "sourceProtocol": "TMJ Dysfunction / Cervicogenic Integration Rehabilitation",
+      "indicationsKeywords": [
+        "controlled motion & neuromuscular coordination"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Reinforce postural base for cervical and TMJ function.",
+      "defaultSets": "10",
+      "defaultReps": "10",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "5 sec",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [
+        "Seated",
+        "Standing"
+      ],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 2,
+      "loadLevel": "Non-Weight Bearing",
+      "conditionClassifications": [
+        "Subacute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "2c8e4f1b-b5b9-48f9-9682-f673969a9afc",
+      "name": "Chin Tuck with Gentle Jaw Opening",
+      "category": "Functional",
+      "purpose": "Coordinate cervical and mandibular control.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Coordinate cervical and mandibular control."
+        },
+        {
+          "step": 2,
+          "instruction": "Perform small chin tuck, then open jaw slightly; 2 x 10 reps."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref22_Rehab_TMJ_CervicalIntegration.txt",
+      "sourceProtocol": "TMJ Dysfunction / Cervicogenic Integration Rehabilitation",
+      "indicationsKeywords": [
+        "controlled motion & neuromuscular coordination"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Coordinate cervical and mandibular control.",
+      "defaultSets": "10",
+      "defaultReps": "10",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 2,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Subacute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "dff217cf-337e-4cb2-a0a8-412ed6dff58d",
+      "name": "Controlled Full Jaw Opening",
+      "category": "Functional",
+      "purpose": "Progress range without clicking or deviation.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Progress range without clicking or deviation."
+        },
+        {
+          "step": 2,
+          "instruction": "Open slowly with tongue on palate; stop before symptoms."
+        },
+        {
+          "step": 3,
+          "instruction": "10 reps."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref22_Rehab_TMJ_CervicalIntegration.txt",
+      "sourceProtocol": "TMJ Dysfunction / Cervicogenic Integration Rehabilitation",
+      "indicationsKeywords": [
+        "functional control & relaxation training"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Progress range without clicking or deviation.",
+      "defaultSets": "10",
+      "defaultReps": "10",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 2,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Subacute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "ff784dee-3a92-4139-9111-ff1077e36e7f",
+      "name": "Resisted Lateral Deviation",
+      "category": "Functional",
+      "purpose": "Strengthen pterygoid and balance side-to-side motion.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Strengthen pterygoid and balance side-to-side motion."
+        },
+        {
+          "step": 2,
+          "instruction": "Resist gently with one finger; 5-second holds, 5 reps per side."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref22_Rehab_TMJ_CervicalIntegration.txt",
+      "sourceProtocol": "TMJ Dysfunction / Cervicogenic Integration Rehabilitation",
+      "indicationsKeywords": [
+        "functional control & relaxation training"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Strengthen pterygoid and balance side-to-side motion.",
+      "defaultSets": "5",
+      "defaultReps": "5",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 2,
+      "loadLevel": "Full Weight Bearing",
+      "conditionClassifications": [
+        "Subacute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "1e8ecc63-bed3-4942-a065-8d9a875b7f39",
+      "name": "Self-Stretch for Jaw Opening",
+      "category": "ROM",
+      "purpose": "Maintain flexibility of masticatory muscles.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Maintain flexibility of masticatory muscles."
+        },
+        {
+          "step": 2,
+          "instruction": "Light pressure under chin; hold 5 seconds, repeat 5x."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref22_Rehab_TMJ_CervicalIntegration.txt",
+      "sourceProtocol": "TMJ Dysfunction / Cervicogenic Integration Rehabilitation",
+      "indicationsKeywords": [
+        "functional control & relaxation training"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Maintain flexibility of masticatory muscles.",
+      "defaultSets": "",
+      "defaultReps": "",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "5 sec",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 2,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Subacute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "825b4707-e076-4120-bed4-ae9cc23997b3",
+      "name": "Masseter Stretch (Gentle Mouth Open + Massage)",
+      "category": "ROM",
+      "purpose": "Reduce hypertonicity.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Reduce hypertonicity."
+        },
+        {
+          "step": 2,
+          "instruction": "30 seconds of gentle self-massage daily."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref22_Rehab_TMJ_CervicalIntegration.txt",
+      "sourceProtocol": "TMJ Dysfunction / Cervicogenic Integration Rehabilitation",
+      "indicationsKeywords": [
+        "functional control & relaxation training"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Reduce hypertonicity.",
+      "defaultSets": "",
+      "defaultReps": "",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "30 sec",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 2,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Subacute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "b3c102ff-5747-4ee2-95fb-18c5ffb0d5eb",
+      "name": "Jaw Relaxation Cueing",
+      "category": "Functional",
+      "purpose": "Train awareness to break clenching habits.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Train awareness to break clenching habits."
+        },
+        {
+          "step": 2,
+          "instruction": "“Lips together, teeth apart, tongue up” — repeat hourly or during stress."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref22_Rehab_TMJ_CervicalIntegration.txt",
+      "sourceProtocol": "TMJ Dysfunction / Cervicogenic Integration Rehabilitation",
+      "indicationsKeywords": [
+        "functional control & relaxation training"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Train awareness to break clenching habits.",
+      "defaultSets": "",
+      "defaultReps": "",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 2,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Subacute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "73842656-c9ae-4764-85e0-6517be0d7d11",
+      "name": "Upper Cervical Mobility Drills",
+      "category": "Functional",
+      "purpose": "",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Gentle rotation and side-bending stretches; 5–10 reps each direction."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref22_Rehab_TMJ_CervicalIntegration.txt",
+      "sourceProtocol": "TMJ Dysfunction / Cervicogenic Integration Rehabilitation",
+      "indicationsKeywords": [
+        "functional control & relaxation training"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "",
+      "defaultSets": "5–10",
+      "defaultReps": "5–10",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 2,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Subacute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "cd648005-7f3d-498b-bdfd-aac1a965293c",
+      "name": "Wall Posture Alignment",
+      "category": "Functional",
+      "purpose": "",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Head, shoulders, hips against wall; chin tucked, jaw relaxed."
+        },
+        {
+          "step": 2,
+          "instruction": "Hold 20 seconds, 3 reps."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref22_Rehab_TMJ_CervicalIntegration.txt",
+      "sourceProtocol": "TMJ Dysfunction / Cervicogenic Integration Rehabilitation",
+      "indicationsKeywords": [
+        "postural integration & maintenance"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "",
+      "defaultSets": "3",
+      "defaultReps": "3",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "20 sec",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [],
+      "equipmentNeeded": [
+        "Wall"
+      ],
+      "movementPlanes": [],
+      "difficulty": 3,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Chronic"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "61632fc4-5055-4b68-aad9-b3243192d1f9",
+      "name": "Scapular Setting + Chin Tuck Routine",
+      "category": "Functional",
+      "purpose": "",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Combine scapular squeeze with chin tuck; hold 5 sec."
+        },
+        {
+          "step": 2,
+          "instruction": "2 x 10 reps."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref22_Rehab_TMJ_CervicalIntegration.txt",
+      "sourceProtocol": "TMJ Dysfunction / Cervicogenic Integration Rehabilitation",
+      "indicationsKeywords": [
+        "postural integration & maintenance"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "",
+      "defaultSets": "10",
+      "defaultReps": "10",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "5 sec",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 3,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Chronic"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "4c9b62bf-c935-47b3-8b0a-1568b9412195",
+      "name": "Thoracic Extension over Chair",
+      "category": "Functional",
+      "purpose": "Maintain mobility above cervical region.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Maintain mobility above cervical region."
+        },
+        {
+          "step": 2,
+          "instruction": "10 slow reps."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref22_Rehab_TMJ_CervicalIntegration.txt",
+      "sourceProtocol": "TMJ Dysfunction / Cervicogenic Integration Rehabilitation",
+      "indicationsKeywords": [
+        "postural integration & maintenance"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Maintain mobility above cervical region.",
+      "defaultSets": "",
+      "defaultReps": "",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 3,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Chronic"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "068730b5-9f1e-43a4-b387-b8dea6578f42",
+      "name": "Daily Relaxation & Breathing Practice",
+      "category": "Functional",
+      "purpose": "Control bruxism triggers through parasympathetic reset.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Control bruxism triggers through parasympathetic reset."
+        },
+        {
+          "step": 2,
+          "instruction": "3–5 minutes slow, nasal breathing, focusing on jaw relaxation."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref22_Rehab_TMJ_CervicalIntegration.txt",
+      "sourceProtocol": "TMJ Dysfunction / Cervicogenic Integration Rehabilitation",
+      "indicationsKeywords": [
+        "postural integration & maintenance"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Control bruxism triggers through parasympathetic reset.",
+      "defaultSets": "",
+      "defaultReps": "",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "3–5 min",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 3,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Chronic"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "e4e2bd69-588e-483d-ba0c-d436999cb977",
+      "name": "Ergonomic and Sleep Position Review",
+      "category": "Functional",
+      "purpose": "",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Avoid stomach sleeping and forward head posture at work."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref22_Rehab_TMJ_CervicalIntegration.txt",
+      "sourceProtocol": "TMJ Dysfunction / Cervicogenic Integration Rehabilitation",
+      "indicationsKeywords": [
+        "postural integration & maintenance"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "",
+      "defaultSets": "",
+      "defaultReps": "",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [
+        "Seated"
+      ],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 3,
+      "loadLevel": "Non-Weight Bearing",
+      "conditionClassifications": [
+        "Chronic"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    }
+  ]
+}

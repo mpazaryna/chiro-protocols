@@ -1,0 +1,1268 @@
+{
+  "protocol_ref": "refunknown",
+  "protocol_name": "Low Back Pain / Lumbar Strain–Sprain Rehabilitation",
+  "source_file": "SOAPB_Ref10_Rehab_LowBackPain.txt",
+  "version": "1.0.0",
+  "last_updated": "2025-10-21T16:08:07.563268",
+  "schema_version": "1.0",
+  "phases": 4,
+  "total_exercises": 25,
+  "exercises": [
+    {
+      "exerciseID": "cbbeb2f8-9aba-43ab-a52e-1034a511a00f",
+      "name": "Pelvic Tilts (Supine)",
+      "category": "Functional",
+      "purpose": "Activate deep core and control lumbar positioning.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Activate deep core and control lumbar positioning."
+        },
+        {
+          "step": 2,
+          "instruction": "Flatten lower back against surface; hold 5 seconds."
+        },
+        {
+          "step": 3,
+          "instruction": "2 x 10 reps, several times daily."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref10_Rehab_LowBackPain.txt",
+      "sourceProtocol": "Low Back Pain / Lumbar Strain–Sprain Rehabilitation",
+      "indicationsKeywords": [
+        "acute"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Activate deep core and control lumbar positioning.",
+      "defaultSets": "10",
+      "defaultReps": "10",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "5 sec",
+      "bodyRegions": [
+        "Lumbar"
+      ],
+      "positions": [
+        "Seated",
+        "Supine"
+      ],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 1,
+      "loadLevel": "Non-Weight Bearing",
+      "conditionClassifications": [
+        "Acute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "0e56e794-5c25-4e5f-8b68-d0563d086df7",
+      "name": "Abdominal Bracing (Supine or Standing)",
+      "category": "Functional",
+      "purpose": "Engage transversus abdominis to stabilize spine.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Engage transversus abdominis to stabilize spine."
+        },
+        {
+          "step": 2,
+          "instruction": "Gently draw navel toward spine; hold 5–10 seconds."
+        },
+        {
+          "step": 3,
+          "instruction": "2 x 10 reps."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref10_Rehab_LowBackPain.txt",
+      "sourceProtocol": "Low Back Pain / Lumbar Strain–Sprain Rehabilitation",
+      "indicationsKeywords": [
+        "acute"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Engage transversus abdominis to stabilize spine.",
+      "defaultSets": "10",
+      "defaultReps": "10",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "5–10 sec",
+      "bodyRegions": [
+        "Lumbar"
+      ],
+      "positions": [
+        "Standing",
+        "Supine"
+      ],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 1,
+      "loadLevel": "Full Weight Bearing",
+      "conditionClassifications": [
+        "Acute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "53966e7e-7eb8-4a3a-a2bf-b228d1aa8f08",
+      "name": "Knee-to-Chest Stretch (Single then Double)",
+      "category": "ROM",
+      "purpose": "Gentle lumbar flexion to reduce tension.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Gentle lumbar flexion to reduce tension."
+        },
+        {
+          "step": 2,
+          "instruction": "Hold 15–20 seconds, 2–3 reps each leg."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref10_Rehab_LowBackPain.txt",
+      "sourceProtocol": "Low Back Pain / Lumbar Strain–Sprain Rehabilitation",
+      "indicationsKeywords": [
+        "acute"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Gentle lumbar flexion to reduce tension.",
+      "defaultSets": "2–3",
+      "defaultReps": "2–3",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "15–20 sec",
+      "bodyRegions": [
+        "Lumbar"
+      ],
+      "positions": [],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 1,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Acute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "0b5e5d66-58ae-403c-9d43-ae66d66d3505",
+      "name": "Hamstring Stretch (Supine Strap or Wall)",
+      "category": "ROM",
+      "purpose": "Decrease posterior chain tension.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Decrease posterior chain tension."
+        },
+        {
+          "step": 2,
+          "instruction": "Hold 20 seconds, 2–3 reps per side."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref10_Rehab_LowBackPain.txt",
+      "sourceProtocol": "Low Back Pain / Lumbar Strain–Sprain Rehabilitation",
+      "indicationsKeywords": [
+        "acute"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Decrease posterior chain tension.",
+      "defaultSets": "2–3",
+      "defaultReps": "2–3",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "20 sec",
+      "bodyRegions": [
+        "Lumbar"
+      ],
+      "positions": [
+        "Supine"
+      ],
+      "equipmentNeeded": [
+        "Wall"
+      ],
+      "movementPlanes": [],
+      "difficulty": 1,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Acute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "339dfc4b-50f9-421c-b629-6ebcc3e9694c",
+      "name": "Gentle Lumbar Rotation Stretch (Supine)",
+      "category": "ROM",
+      "purpose": "Improve segmental motion and reduce stiffness.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Improve segmental motion and reduce stiffness."
+        },
+        {
+          "step": 2,
+          "instruction": "Roll knees side-to-side; 10 slow reps each direction."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref10_Rehab_LowBackPain.txt",
+      "sourceProtocol": "Low Back Pain / Lumbar Strain–Sprain Rehabilitation",
+      "indicationsKeywords": [
+        "acute"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Improve segmental motion and reduce stiffness.",
+      "defaultSets": "",
+      "defaultReps": "",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "",
+      "bodyRegions": [
+        "Lumbar"
+      ],
+      "positions": [
+        "Supine"
+      ],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 1,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Acute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "928fdbe9-a81b-4157-9c89-ff14570098b6",
+      "name": "Cat–Cow Mobilization",
+      "category": "Functional",
+      "purpose": "Maintain motion through lumbar spine without compression.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Maintain motion through lumbar spine without compression."
+        },
+        {
+          "step": 2,
+          "instruction": "2 sets of 10 slow, pain-free reps."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref10_Rehab_LowBackPain.txt",
+      "sourceProtocol": "Low Back Pain / Lumbar Strain–Sprain Rehabilitation",
+      "indicationsKeywords": [
+        "acute"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Maintain motion through lumbar spine without compression.",
+      "defaultSets": "2",
+      "defaultReps": "",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "",
+      "bodyRegions": [
+        "Lumbar"
+      ],
+      "positions": [],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 1,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Acute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "9d963d18-8f89-44b5-9a69-64454a74a64d",
+      "name": "Glute Bridge",
+      "category": "Functional",
+      "purpose": "Strengthen glutes and posterior chain.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Strengthen glutes and posterior chain."
+        },
+        {
+          "step": 2,
+          "instruction": "Lift hips to line with knees/shoulders; hold 3–5 sec."
+        },
+        {
+          "step": 3,
+          "instruction": "2 x 10 reps."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref10_Rehab_LowBackPain.txt",
+      "sourceProtocol": "Low Back Pain / Lumbar Strain–Sprain Rehabilitation",
+      "indicationsKeywords": [
+        "subacute"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Strengthen glutes and posterior chain.",
+      "defaultSets": "10",
+      "defaultReps": "10",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "3–5 sec",
+      "bodyRegions": [
+        "Lumbar"
+      ],
+      "positions": [],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 1,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Acute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "c48a001f-d138-495f-a9c0-31aa97e6f0de",
+      "name": "Dead Bug (Core Control)",
+      "category": "Functional",
+      "purpose": "Strengthen deep core with limb dissociation.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Strengthen deep core with limb dissociation."
+        },
+        {
+          "step": 2,
+          "instruction": "Alternate arm/leg extensions while maintaining flat back."
+        },
+        {
+          "step": 3,
+          "instruction": "2 x 10 reps."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref10_Rehab_LowBackPain.txt",
+      "sourceProtocol": "Low Back Pain / Lumbar Strain–Sprain Rehabilitation",
+      "indicationsKeywords": [
+        "subacute"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Strengthen deep core with limb dissociation.",
+      "defaultSets": "10",
+      "defaultReps": "10",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "",
+      "bodyRegions": [
+        "Lumbar"
+      ],
+      "positions": [],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 1,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Acute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "e12ffde6-d356-474f-9240-8493168bcc63",
+      "name": "Quadruped / Bird-Dog",
+      "category": "Functional",
+      "purpose": "Improve spinal stability and coordination.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Improve spinal stability and coordination."
+        },
+        {
+          "step": 2,
+          "instruction": "Extend opposite arm and leg, hold 3 sec; keep spine neutral."
+        },
+        {
+          "step": 3,
+          "instruction": "2 x 10 reps."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref10_Rehab_LowBackPain.txt",
+      "sourceProtocol": "Low Back Pain / Lumbar Strain–Sprain Rehabilitation",
+      "indicationsKeywords": [
+        "subacute"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Improve spinal stability and coordination.",
+      "defaultSets": "10",
+      "defaultReps": "10",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "3 sec",
+      "bodyRegions": [
+        "Lumbar"
+      ],
+      "positions": [
+        "Seated"
+      ],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 1,
+      "loadLevel": "Non-Weight Bearing",
+      "conditionClassifications": [
+        "Acute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "28da5098-e600-4915-9fa6-74a62b70deaa",
+      "name": "Modified Side Plank (Knees Bent)",
+      "category": "Functional",
+      "purpose": "Strengthen lateral stabilizers (QL, obliques).",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Strengthen lateral stabilizers (QL, obliques)."
+        },
+        {
+          "step": 2,
+          "instruction": "Hold 10–20 sec; repeat 2–3 times per side."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref10_Rehab_LowBackPain.txt",
+      "sourceProtocol": "Low Back Pain / Lumbar Strain–Sprain Rehabilitation",
+      "indicationsKeywords": [
+        "subacute"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Strengthen lateral stabilizers (QL, obliques).",
+      "defaultSets": "",
+      "defaultReps": "",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "10–20 sec",
+      "bodyRegions": [
+        "Lumbar"
+      ],
+      "positions": [],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 1,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Acute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "7bb2b42f-9c4a-4f90-999c-7372f2c98fef",
+      "name": "Seated or Standing Lumbar Extension",
+      "category": "Functional",
+      "purpose": "Counteract flexion postures and promote joint motion.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Counteract flexion postures and promote joint motion."
+        },
+        {
+          "step": 2,
+          "instruction": "Gentle backward lean, 10 slow reps."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref10_Rehab_LowBackPain.txt",
+      "sourceProtocol": "Low Back Pain / Lumbar Strain–Sprain Rehabilitation",
+      "indicationsKeywords": [
+        "subacute"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Counteract flexion postures and promote joint motion.",
+      "defaultSets": "",
+      "defaultReps": "",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "",
+      "bodyRegions": [
+        "Lumbar"
+      ],
+      "positions": [
+        "Seated",
+        "Standing"
+      ],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 1,
+      "loadLevel": "Non-Weight Bearing",
+      "conditionClassifications": [
+        "Acute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "8b628bd1-015d-4917-a6fe-a416041c2d57",
+      "name": "Child’s Pose (Prayer Stretch)",
+      "category": "ROM",
+      "purpose": "Reduce paraspinal tension and promote flexion tolerance.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Reduce paraspinal tension and promote flexion tolerance."
+        },
+        {
+          "step": 2,
+          "instruction": "Hold 20–30 sec; repeat 2–3 times."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref10_Rehab_LowBackPain.txt",
+      "sourceProtocol": "Low Back Pain / Lumbar Strain–Sprain Rehabilitation",
+      "indicationsKeywords": [
+        "subacute"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Reduce paraspinal tension and promote flexion tolerance.",
+      "defaultSets": "",
+      "defaultReps": "",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "20–30 sec",
+      "bodyRegions": [
+        "Lumbar"
+      ],
+      "positions": [],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 1,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Acute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "f2d83e42-0247-41ba-aa75-6d7a29928459",
+      "name": "Piriformis Stretch",
+      "category": "ROM",
+      "purpose": "Decrease tension around SI and gluteal area.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Decrease tension around SI and gluteal area."
+        },
+        {
+          "step": 2,
+          "instruction": "Cross ankle over opposite knee; hold 20 sec, 2–3 reps per side."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref10_Rehab_LowBackPain.txt",
+      "sourceProtocol": "Low Back Pain / Lumbar Strain–Sprain Rehabilitation",
+      "indicationsKeywords": [
+        "subacute"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Decrease tension around SI and gluteal area.",
+      "defaultSets": "2–3",
+      "defaultReps": "2–3",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "20 sec",
+      "bodyRegions": [
+        "Lumbar"
+      ],
+      "positions": [
+        "Seated"
+      ],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 1,
+      "loadLevel": "Non-Weight Bearing",
+      "conditionClassifications": [
+        "Acute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "dd9d6587-ce57-4a6a-8c6c-be9bae69a1cd",
+      "name": "Full Bridge Progression",
+      "category": "Functional",
+      "purpose": "Increase posterior chain endurance.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Increase posterior chain endurance."
+        },
+        {
+          "step": 2,
+          "instruction": "3 x 10 reps, hold 5 sec at top."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref10_Rehab_LowBackPain.txt",
+      "sourceProtocol": "Low Back Pain / Lumbar Strain–Sprain Rehabilitation",
+      "indicationsKeywords": [
+        "functional / strength phase"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Increase posterior chain endurance.",
+      "defaultSets": "10",
+      "defaultReps": "10",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "5 sec",
+      "bodyRegions": [
+        "Lumbar"
+      ],
+      "positions": [],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 2,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Subacute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "99004bb9-bdfb-4da5-b428-ce15f5145378",
+      "name": "Plank (Forearm or Modified)",
+      "category": "Functional",
+      "purpose": "Global core endurance.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Global core endurance."
+        },
+        {
+          "step": 2,
+          "instruction": "Hold 15–30 sec; 3 reps."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref10_Rehab_LowBackPain.txt",
+      "sourceProtocol": "Low Back Pain / Lumbar Strain–Sprain Rehabilitation",
+      "indicationsKeywords": [
+        "functional / strength phase"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Global core endurance.",
+      "defaultSets": "3",
+      "defaultReps": "3",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "15–30 sec",
+      "bodyRegions": [
+        "Lumbar"
+      ],
+      "positions": [],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 2,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Subacute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "aeac38cb-e1c5-48b8-a44c-f5ba8869fe8a",
+      "name": "Side Plank (Full or Modified)",
+      "category": "Functional",
+      "purpose": "Strengthen obliques and lateral chain.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Strengthen obliques and lateral chain."
+        },
+        {
+          "step": 2,
+          "instruction": "Hold 15–30 sec; 2 reps per side."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref10_Rehab_LowBackPain.txt",
+      "sourceProtocol": "Low Back Pain / Lumbar Strain–Sprain Rehabilitation",
+      "indicationsKeywords": [
+        "functional / strength phase"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Strengthen obliques and lateral chain.",
+      "defaultSets": "2",
+      "defaultReps": "2",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "15–30 sec",
+      "bodyRegions": [
+        "Lumbar"
+      ],
+      "positions": [],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 2,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Subacute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "f751aada-19bd-4057-b4b5-96d7356bba2e",
+      "name": "McGill Curl-Up",
+      "category": "Functional",
+      "purpose": "Strengthen flexors while sparing lumbar discs.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Strengthen flexors while sparing lumbar discs."
+        },
+        {
+          "step": 2,
+          "instruction": "One leg bent, other straight; lift shoulders slightly."
+        },
+        {
+          "step": 3,
+          "instruction": "10 reps, 3–5 second holds."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref10_Rehab_LowBackPain.txt",
+      "sourceProtocol": "Low Back Pain / Lumbar Strain–Sprain Rehabilitation",
+      "indicationsKeywords": [
+        "functional / strength phase"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Strengthen flexors while sparing lumbar discs.",
+      "defaultSets": "10",
+      "defaultReps": "10",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "3–5 sec",
+      "bodyRegions": [
+        "Lumbar"
+      ],
+      "positions": [],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 2,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Subacute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "d68a168e-22b7-4cdf-a0e4-25b54bbb9700",
+      "name": "Standing Hip Hinge (Stick or Wall Feedback)",
+      "category": "Functional",
+      "purpose": "Teach safe bending mechanics.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Teach safe bending mechanics."
+        },
+        {
+          "step": 2,
+          "instruction": "Maintain neutral spine; hinge at hips."
+        },
+        {
+          "step": 3,
+          "instruction": "2 x 10 reps."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref10_Rehab_LowBackPain.txt",
+      "sourceProtocol": "Low Back Pain / Lumbar Strain–Sprain Rehabilitation",
+      "indicationsKeywords": [
+        "functional / strength phase"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Teach safe bending mechanics.",
+      "defaultSets": "10",
+      "defaultReps": "10",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "",
+      "bodyRegions": [
+        "Lumbar"
+      ],
+      "positions": [
+        "Standing"
+      ],
+      "equipmentNeeded": [
+        "Wall"
+      ],
+      "movementPlanes": [],
+      "difficulty": 2,
+      "loadLevel": "Full Weight Bearing",
+      "conditionClassifications": [
+        "Subacute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "befe35f3-ba58-4845-9955-d31287c272d2",
+      "name": "Glute Med Activation (Side-Lying Clamshells)",
+      "category": "Functional",
+      "purpose": "Stabilize pelvis and reduce SI strain.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Stabilize pelvis and reduce SI strain."
+        },
+        {
+          "step": 2,
+          "instruction": "2 x 15 reps, slow and controlled."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref10_Rehab_LowBackPain.txt",
+      "sourceProtocol": "Low Back Pain / Lumbar Strain–Sprain Rehabilitation",
+      "indicationsKeywords": [
+        "functional / strength phase"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Stabilize pelvis and reduce SI strain.",
+      "defaultSets": "15",
+      "defaultReps": "15",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "",
+      "bodyRegions": [
+        "Lumbar"
+      ],
+      "positions": [
+        "Supine",
+        "Side-lying"
+      ],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 2,
+      "loadLevel": "Non-Weight Bearing",
+      "conditionClassifications": [
+        "Subacute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "e5919fb1-9395-46c2-b639-72a1ed575ff2",
+      "name": "Lunge or Split Squat (As Tolerated)",
+      "category": "Functional",
+      "purpose": "Integrate core control and lower-body strength.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Integrate core control and lower-body strength."
+        },
+        {
+          "step": 2,
+          "instruction": "2 x 10 reps per side."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref10_Rehab_LowBackPain.txt",
+      "sourceProtocol": "Low Back Pain / Lumbar Strain–Sprain Rehabilitation",
+      "indicationsKeywords": [
+        "functional / strength phase"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Integrate core control and lower-body strength.",
+      "defaultSets": "10",
+      "defaultReps": "10",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "",
+      "bodyRegions": [
+        "Lumbar"
+      ],
+      "positions": [],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 2,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Subacute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "cf88c43a-b5b4-40cd-8734-de74c4123f87",
+      "name": "Dynamic Lifting Pattern (Bodyweight Deadlift or Kettlebell)",
+      "category": "Strengthening",
+      "purpose": "Restore functional motion and lifting confidence.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Restore functional motion and lifting confidence."
+        },
+        {
+          "step": 2,
+          "instruction": "Begin with light load, focus on hip hinge and core engagement."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref10_Rehab_LowBackPain.txt",
+      "sourceProtocol": "Low Back Pain / Lumbar Strain–Sprain Rehabilitation",
+      "indicationsKeywords": [
+        "functional / strength phase"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Restore functional motion and lifting confidence.",
+      "defaultSets": "",
+      "defaultReps": "",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "",
+      "bodyRegions": [
+        "Lumbar"
+      ],
+      "positions": [],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 2,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Subacute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "34aa40bf-7480-4b4f-a9c0-fa2f3cc8e9ed",
+      "name": "Standing Pelvic Neutral Practice",
+      "category": "Functional",
+      "purpose": "Reinforce awareness of spinal alignment.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Reinforce awareness of spinal alignment."
+        },
+        {
+          "step": 2,
+          "instruction": "Practice neutral spine in standing for 30 sec intervals."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref10_Rehab_LowBackPain.txt",
+      "sourceProtocol": "Low Back Pain / Lumbar Strain–Sprain Rehabilitation",
+      "indicationsKeywords": [
+        "postural & maintenance"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Reinforce awareness of spinal alignment.",
+      "defaultSets": "",
+      "defaultReps": "",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "30 sec",
+      "bodyRegions": [
+        "Lumbar"
+      ],
+      "positions": [
+        "Standing"
+      ],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 3,
+      "loadLevel": "Full Weight Bearing",
+      "conditionClassifications": [
+        "Chronic"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "923d7246-6a51-4c93-822c-38ddb5c42e51",
+      "name": "Thoracic Extension over Foam Roller",
+      "category": "Functional",
+      "purpose": "Improve mid-back mobility to unload lumbar spine.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Improve mid-back mobility to unload lumbar spine."
+        },
+        {
+          "step": 2,
+          "instruction": "10 slow reps, avoid lumbar hyperextension."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref10_Rehab_LowBackPain.txt",
+      "sourceProtocol": "Low Back Pain / Lumbar Strain–Sprain Rehabilitation",
+      "indicationsKeywords": [
+        "postural & maintenance"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Improve mid-back mobility to unload lumbar spine.",
+      "defaultSets": "",
+      "defaultReps": "",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "",
+      "bodyRegions": [
+        "Lumbar"
+      ],
+      "positions": [],
+      "equipmentNeeded": [
+        "Foam pad"
+      ],
+      "movementPlanes": [],
+      "difficulty": 4,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Chronic"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "4b7ee6ab-409d-4be0-b5ed-4f4e3ee79a8e",
+      "name": "Core Endurance Circuit",
+      "category": "Functional",
+      "purpose": "",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Bird-dog → Side Plank → Glute Bridge → Curl-Up."
+        },
+        {
+          "step": 2,
+          "instruction": "Hold each 20 sec, repeat circuit 2–3 times."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref10_Rehab_LowBackPain.txt",
+      "sourceProtocol": "Low Back Pain / Lumbar Strain–Sprain Rehabilitation",
+      "indicationsKeywords": [
+        "postural & maintenance"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "",
+      "defaultSets": "",
+      "defaultReps": "",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "20 sec",
+      "bodyRegions": [
+        "Lumbar"
+      ],
+      "positions": [],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 3,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Chronic"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "848b0870-7674-41de-9285-2b8a88576422",
+      "name": "Postural Reset Breaks",
+      "category": "Functional",
+      "purpose": "",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Every 45 min: stand, extend spine, and walk briefly."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref10_Rehab_LowBackPain.txt",
+      "sourceProtocol": "Low Back Pain / Lumbar Strain–Sprain Rehabilitation",
+      "indicationsKeywords": [
+        "postural & maintenance"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "",
+      "defaultSets": "",
+      "defaultReps": "",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "45 min",
+      "bodyRegions": [
+        "Lumbar"
+      ],
+      "positions": [
+        "Standing"
+      ],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 3,
+      "loadLevel": "Full Weight Bearing",
+      "conditionClassifications": [
+        "Chronic"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    }
+  ]
+}

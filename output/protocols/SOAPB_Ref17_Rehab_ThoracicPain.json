@@ -1,0 +1,1266 @@
+{
+  "protocol_ref": "refunknown",
+  "protocol_name": "Thoracic Spine / Upper Back Pain / Postural Dysfunction Rehabilitation",
+  "source_file": "SOAPB_Ref17_Rehab_ThoracicPain.txt",
+  "version": "1.0.0",
+  "last_updated": "2025-10-21T16:08:07.569895",
+  "schema_version": "1.0",
+  "phases": 4,
+  "total_exercises": 25,
+  "exercises": [
+    {
+      "exerciseID": "e158c23a-6ddd-4a8f-8cb5-48bc976f9f47",
+      "name": "Seated Thoracic Extension over Chair",
+      "category": "Functional",
+      "purpose": "Mobilize thoracic segments safely.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Mobilize thoracic segments safely."
+        },
+        {
+          "step": 2,
+          "instruction": "Sit with mid-back against chair backrest; interlace fingers behind head, gently extend backward."
+        },
+        {
+          "step": 3,
+          "instruction": "10 slow reps, 2 sets."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref17_Rehab_ThoracicPain.txt",
+      "sourceProtocol": "Thoracic Spine / Upper Back Pain / Postural Dysfunction Rehabilitation",
+      "indicationsKeywords": [
+        "acute"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Mobilize thoracic segments safely.",
+      "defaultSets": "2",
+      "defaultReps": "",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "",
+      "bodyRegions": [
+        "Lumbar"
+      ],
+      "positions": [
+        "Seated"
+      ],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 1,
+      "loadLevel": "Non-Weight Bearing",
+      "conditionClassifications": [
+        "Acute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "5006e3d1-8491-4223-a6c3-a5ba13183252",
+      "name": "Cat–Cow Mobilization",
+      "category": "Functional",
+      "purpose": "Restore segmental mobility through thoracic and lumbar regions.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Restore segmental mobility through thoracic and lumbar regions."
+        },
+        {
+          "step": 2,
+          "instruction": "2 x 10 slow, controlled cycles."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref17_Rehab_ThoracicPain.txt",
+      "sourceProtocol": "Thoracic Spine / Upper Back Pain / Postural Dysfunction Rehabilitation",
+      "indicationsKeywords": [
+        "acute"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Restore segmental mobility through thoracic and lumbar regions.",
+      "defaultSets": "",
+      "defaultReps": "",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "",
+      "bodyRegions": [
+        "Lumbar"
+      ],
+      "positions": [],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 1,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Acute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "cc7af7a8-0387-4a91-8077-c5d39f052345",
+      "name": "Child’s Pose with Side Reach",
+      "category": "Functional",
+      "purpose": "Stretch thoracolumbar fascia and intercostals.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Stretch thoracolumbar fascia and intercostals."
+        },
+        {
+          "step": 2,
+          "instruction": "Hold 15–20 seconds per side, 2–3 reps."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref17_Rehab_ThoracicPain.txt",
+      "sourceProtocol": "Thoracic Spine / Upper Back Pain / Postural Dysfunction Rehabilitation",
+      "indicationsKeywords": [
+        "acute"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Stretch thoracolumbar fascia and intercostals.",
+      "defaultSets": "2–3",
+      "defaultReps": "2–3",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "15–20 sec",
+      "bodyRegions": [
+        "Lumbar"
+      ],
+      "positions": [],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 1,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Acute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "623b5e9c-d0b9-47c7-a6e5-2596cd5146ef",
+      "name": "Thread the Needle",
+      "category": "Functional",
+      "purpose": "Improve rotational flexibility.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Improve rotational flexibility."
+        },
+        {
+          "step": 2,
+          "instruction": "From quadruped, reach arm under opposite side and rotate gently; hold 10 seconds, 2–3 reps each side."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref17_Rehab_ThoracicPain.txt",
+      "sourceProtocol": "Thoracic Spine / Upper Back Pain / Postural Dysfunction Rehabilitation",
+      "indicationsKeywords": [
+        "acute"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Improve rotational flexibility.",
+      "defaultSets": "2–3",
+      "defaultReps": "2–3",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "10 sec",
+      "bodyRegions": [
+        "Lumbar"
+      ],
+      "positions": [
+        "Seated"
+      ],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 1,
+      "loadLevel": "Non-Weight Bearing",
+      "conditionClassifications": [
+        "Acute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "93f5b46f-edff-4893-974c-d9cb63ad0d60",
+      "name": "Scapular Retraction (Seated or Standing)",
+      "category": "Functional",
+      "purpose": "Activate mid-traps and rhomboids to support posture.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Activate mid-traps and rhomboids to support posture."
+        },
+        {
+          "step": 2,
+          "instruction": "2 x 10 reps; hold 5 seconds per squeeze."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref17_Rehab_ThoracicPain.txt",
+      "sourceProtocol": "Thoracic Spine / Upper Back Pain / Postural Dysfunction Rehabilitation",
+      "indicationsKeywords": [
+        "acute"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Activate mid-traps and rhomboids to support posture.",
+      "defaultSets": "10",
+      "defaultReps": "10",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "5 sec",
+      "bodyRegions": [
+        "Lumbar"
+      ],
+      "positions": [
+        "Seated",
+        "Standing"
+      ],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 1,
+      "loadLevel": "Non-Weight Bearing",
+      "conditionClassifications": [
+        "Acute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "14db3ad2-6676-4691-bc44-cff4918959f0",
+      "name": "Pec Stretch (Doorway or Corner)",
+      "category": "ROM",
+      "purpose": "Reduce anterior shoulder tightness contributing to thoracic flexion.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Reduce anterior shoulder tightness contributing to thoracic flexion."
+        },
+        {
+          "step": 2,
+          "instruction": "Hold 20 seconds, 2 reps."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref17_Rehab_ThoracicPain.txt",
+      "sourceProtocol": "Thoracic Spine / Upper Back Pain / Postural Dysfunction Rehabilitation",
+      "indicationsKeywords": [
+        "acute"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Reduce anterior shoulder tightness contributing to thoracic flexion.",
+      "defaultSets": "2",
+      "defaultReps": "2",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "20 sec",
+      "bodyRegions": [
+        "Lumbar"
+      ],
+      "positions": [],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 1,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Acute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "adec2279-f383-4b5a-9813-7cd5f88dfc67",
+      "name": "Wall Angels",
+      "category": "Functional",
+      "purpose": "Train scapular upward rotation and thoracic extension.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Train scapular upward rotation and thoracic extension."
+        },
+        {
+          "step": 2,
+          "instruction": "Back against wall, slide arms overhead; keep contact with wall."
+        },
+        {
+          "step": 3,
+          "instruction": "2 x 10 reps."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref17_Rehab_ThoracicPain.txt",
+      "sourceProtocol": "Thoracic Spine / Upper Back Pain / Postural Dysfunction Rehabilitation",
+      "indicationsKeywords": [
+        "subacute"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Train scapular upward rotation and thoracic extension.",
+      "defaultSets": "10",
+      "defaultReps": "10",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "",
+      "bodyRegions": [
+        "Lumbar"
+      ],
+      "positions": [],
+      "equipmentNeeded": [
+        "Wall"
+      ],
+      "movementPlanes": [],
+      "difficulty": 1,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Acute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "f3d9f930-df28-4e82-93d6-64f908e8c4c1",
+      "name": "Prone Scapular Retraction (T or W Position)",
+      "category": "Functional",
+      "purpose": "Strengthen mid/lower traps.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Strengthen mid/lower traps."
+        },
+        {
+          "step": 2,
+          "instruction": "Hold 3 seconds at top, 2 x 10 reps."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref17_Rehab_ThoracicPain.txt",
+      "sourceProtocol": "Thoracic Spine / Upper Back Pain / Postural Dysfunction Rehabilitation",
+      "indicationsKeywords": [
+        "subacute"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Strengthen mid/lower traps.",
+      "defaultSets": "10",
+      "defaultReps": "10",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "3 sec",
+      "bodyRegions": [
+        "Lumbar"
+      ],
+      "positions": [
+        "Seated",
+        "Supine"
+      ],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 1,
+      "loadLevel": "Non-Weight Bearing",
+      "conditionClassifications": [
+        "Acute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "d56f4472-7e6f-4630-bf0c-c0bc050e9360",
+      "name": "Resistance Band Rows",
+      "category": "Balance",
+      "purpose": "Strengthen rhomboids, lats, and scapular stabilizers.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Strengthen rhomboids, lats, and scapular stabilizers."
+        },
+        {
+          "step": 2,
+          "instruction": "2 x 15 reps, control motion both ways."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref17_Rehab_ThoracicPain.txt",
+      "sourceProtocol": "Thoracic Spine / Upper Back Pain / Postural Dysfunction Rehabilitation",
+      "indicationsKeywords": [
+        "balance training",
+        "subacute",
+        "fall prevention"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Strengthen rhomboids, lats, and scapular stabilizers.",
+      "defaultSets": "15",
+      "defaultReps": "15",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "",
+      "bodyRegions": [
+        "Lumbar"
+      ],
+      "positions": [],
+      "equipmentNeeded": [
+        "Resistance band"
+      ],
+      "movementPlanes": [],
+      "difficulty": 1,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Acute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "7190e6d9-0dbc-4b11-bb6c-ea806f661369",
+      "name": "Standing Y Raise (Band or Light Dumbbell)",
+      "category": "Strengthening",
+      "purpose": "Reinforce scapular upward rotation and shoulder stability.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Reinforce scapular upward rotation and shoulder stability."
+        },
+        {
+          "step": 2,
+          "instruction": "2 x 10 reps."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref17_Rehab_ThoracicPain.txt",
+      "sourceProtocol": "Thoracic Spine / Upper Back Pain / Postural Dysfunction Rehabilitation",
+      "indicationsKeywords": [
+        "subacute"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Reinforce scapular upward rotation and shoulder stability.",
+      "defaultSets": "10",
+      "defaultReps": "10",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "",
+      "bodyRegions": [
+        "Lumbar"
+      ],
+      "positions": [
+        "Standing"
+      ],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 1,
+      "loadLevel": "Full Weight Bearing",
+      "conditionClassifications": [
+        "Acute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "90cb10d7-2fd9-47da-9fe5-d5dff3166b22",
+      "name": "Thoracic Foam Roller Mobilization",
+      "category": "Functional",
+      "purpose": "Improve segmental extension mobility.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Improve segmental extension mobility."
+        },
+        {
+          "step": 2,
+          "instruction": "Lie perpendicular over roller, gently roll mid-back region."
+        },
+        {
+          "step": 3,
+          "instruction": "30–60 seconds total."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref17_Rehab_ThoracicPain.txt",
+      "sourceProtocol": "Thoracic Spine / Upper Back Pain / Postural Dysfunction Rehabilitation",
+      "indicationsKeywords": [
+        "subacute"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Improve segmental extension mobility.",
+      "defaultSets": "",
+      "defaultReps": "",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "30–60 sec",
+      "bodyRegions": [
+        "Lumbar"
+      ],
+      "positions": [
+        "Supine"
+      ],
+      "equipmentNeeded": [
+        "Foam pad"
+      ],
+      "movementPlanes": [],
+      "difficulty": 2,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Acute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "ab780622-681f-4c88-adb3-54b4c9990253",
+      "name": "Chest Opener Stretch (Standing)",
+      "category": "ROM",
+      "purpose": "Restore thoracic extension and open anterior chest.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Restore thoracic extension and open anterior chest."
+        },
+        {
+          "step": 2,
+          "instruction": "Interlace fingers behind back, lift hands gently; hold 15 seconds, 2 reps."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref17_Rehab_ThoracicPain.txt",
+      "sourceProtocol": "Thoracic Spine / Upper Back Pain / Postural Dysfunction Rehabilitation",
+      "indicationsKeywords": [
+        "subacute"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Restore thoracic extension and open anterior chest.",
+      "defaultSets": "2",
+      "defaultReps": "2",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "15 sec",
+      "bodyRegions": [
+        "Lumbar"
+      ],
+      "positions": [
+        "Standing"
+      ],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 1,
+      "loadLevel": "Full Weight Bearing",
+      "conditionClassifications": [
+        "Acute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "0e6a7ae9-6981-40e6-911e-9d4d7f59de19",
+      "name": "Bird-Dog",
+      "category": "Functional",
+      "purpose": "Coordinate thoracic, core, and gluteal stability.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Coordinate thoracic, core, and gluteal stability."
+        },
+        {
+          "step": 2,
+          "instruction": "Opposite arm and leg lift; hold 3 seconds; 2 x 10 reps."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref17_Rehab_ThoracicPain.txt",
+      "sourceProtocol": "Thoracic Spine / Upper Back Pain / Postural Dysfunction Rehabilitation",
+      "indicationsKeywords": [
+        "functional / endurance"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Coordinate thoracic, core, and gluteal stability.",
+      "defaultSets": "10",
+      "defaultReps": "10",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "3 sec",
+      "bodyRegions": [
+        "Lumbar"
+      ],
+      "positions": [
+        "Seated"
+      ],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 2,
+      "loadLevel": "Non-Weight Bearing",
+      "conditionClassifications": [
+        "Subacute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "6977c7d4-9986-4244-bd9c-0173b4073551",
+      "name": "Plank with Scapular Retraction",
+      "category": "Functional",
+      "purpose": "Strengthen scapular stabilizers and thoracic endurance.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Strengthen scapular stabilizers and thoracic endurance."
+        },
+        {
+          "step": 2,
+          "instruction": "Hold plank 15–30 seconds, retract scapulae gently without sagging."
+        },
+        {
+          "step": 3,
+          "instruction": "2–3 reps."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref17_Rehab_ThoracicPain.txt",
+      "sourceProtocol": "Thoracic Spine / Upper Back Pain / Postural Dysfunction Rehabilitation",
+      "indicationsKeywords": [
+        "functional / endurance"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Strengthen scapular stabilizers and thoracic endurance.",
+      "defaultSets": "2–3",
+      "defaultReps": "2–3",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "15–30 sec",
+      "bodyRegions": [
+        "Lumbar"
+      ],
+      "positions": [],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 2,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Subacute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "96a6ca89-6504-44ac-b0df-c32833648d8e",
+      "name": "Wall Slide with Chin Tuck",
+      "category": "Functional",
+      "purpose": "Reinforce thoracic extension with cervical alignment.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Reinforce thoracic extension with cervical alignment."
+        },
+        {
+          "step": 2,
+          "instruction": "10 slow reps, 2 sets."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref17_Rehab_ThoracicPain.txt",
+      "sourceProtocol": "Thoracic Spine / Upper Back Pain / Postural Dysfunction Rehabilitation",
+      "indicationsKeywords": [
+        "functional / endurance"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Reinforce thoracic extension with cervical alignment.",
+      "defaultSets": "2",
+      "defaultReps": "",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "",
+      "bodyRegions": [
+        "Lumbar"
+      ],
+      "positions": [],
+      "equipmentNeeded": [
+        "Wall"
+      ],
+      "movementPlanes": [],
+      "difficulty": 2,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Subacute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "4413d1a9-bc82-4983-9499-640611d82a5e",
+      "name": "Theraband Pull-Aparts",
+      "category": "Strengthening",
+      "purpose": "Strengthen posterior chain and scapular retractors.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Strengthen posterior chain and scapular retractors."
+        },
+        {
+          "step": 2,
+          "instruction": "2 x 15 reps."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref17_Rehab_ThoracicPain.txt",
+      "sourceProtocol": "Thoracic Spine / Upper Back Pain / Postural Dysfunction Rehabilitation",
+      "indicationsKeywords": [
+        "functional / endurance"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Strengthen posterior chain and scapular retractors.",
+      "defaultSets": "15",
+      "defaultReps": "15",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "",
+      "bodyRegions": [
+        "Lumbar"
+      ],
+      "positions": [],
+      "equipmentNeeded": [
+        "Resistance band"
+      ],
+      "movementPlanes": [],
+      "difficulty": 2,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Subacute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "008f1e1d-e2c1-4020-8f09-10eaee734a72",
+      "name": "Thoracic Rotation Stretch (Half-Kneeling Open Book)",
+      "category": "ROM",
+      "purpose": "Improve rotational range and mid-back flexibility.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Improve rotational range and mid-back flexibility."
+        },
+        {
+          "step": 2,
+          "instruction": "10 slow reps per side."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref17_Rehab_ThoracicPain.txt",
+      "sourceProtocol": "Thoracic Spine / Upper Back Pain / Postural Dysfunction Rehabilitation",
+      "indicationsKeywords": [
+        "functional / endurance"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Improve rotational range and mid-back flexibility.",
+      "defaultSets": "",
+      "defaultReps": "",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "",
+      "bodyRegions": [
+        "Lumbar"
+      ],
+      "positions": [],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 2,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Subacute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "559d6363-62bd-44e0-85f1-4493346c82a0",
+      "name": "Serratus Wall Slides",
+      "category": "Functional",
+      "purpose": "Integrate scapular protraction with thoracic control.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Integrate scapular protraction with thoracic control."
+        },
+        {
+          "step": 2,
+          "instruction": "2 x 10 reps; maintain flat back contact."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref17_Rehab_ThoracicPain.txt",
+      "sourceProtocol": "Thoracic Spine / Upper Back Pain / Postural Dysfunction Rehabilitation",
+      "indicationsKeywords": [
+        "functional / endurance"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Integrate scapular protraction with thoracic control.",
+      "defaultSets": "10",
+      "defaultReps": "10",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "",
+      "bodyRegions": [
+        "Lumbar"
+      ],
+      "positions": [],
+      "equipmentNeeded": [
+        "Wall"
+      ],
+      "movementPlanes": [],
+      "difficulty": 2,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Subacute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "f69901a2-e062-481d-92f2-4b8ae19110f7",
+      "name": "Reverse Fly (Light Dumbbells or Band)",
+      "category": "Functional",
+      "purpose": "Build endurance in posterior deltoids and mid-traps.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Build endurance in posterior deltoids and mid-traps."
+        },
+        {
+          "step": 2,
+          "instruction": "2 x 10 reps."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref17_Rehab_ThoracicPain.txt",
+      "sourceProtocol": "Thoracic Spine / Upper Back Pain / Postural Dysfunction Rehabilitation",
+      "indicationsKeywords": [
+        "functional / endurance"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Build endurance in posterior deltoids and mid-traps.",
+      "defaultSets": "10",
+      "defaultReps": "10",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "",
+      "bodyRegions": [
+        "Lumbar"
+      ],
+      "positions": [],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 2,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Subacute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "b36b1c1a-b3f4-4a85-8674-0b12a8b04213",
+      "name": "Bridge with Arm Reach",
+      "category": "Functional",
+      "purpose": "Train thoracic rotation control under pelvic stability.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Train thoracic rotation control under pelvic stability."
+        },
+        {
+          "step": 2,
+          "instruction": "10 reps each arm."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref17_Rehab_ThoracicPain.txt",
+      "sourceProtocol": "Thoracic Spine / Upper Back Pain / Postural Dysfunction Rehabilitation",
+      "indicationsKeywords": [
+        "functional / endurance"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Train thoracic rotation control under pelvic stability.",
+      "defaultSets": "10",
+      "defaultReps": "10",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "",
+      "bodyRegions": [
+        "Lumbar"
+      ],
+      "positions": [],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 2,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Subacute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "60cf112e-e447-42f4-a415-010afeafdb55",
+      "name": "Wall Posture Drill",
+      "category": "Functional",
+      "purpose": "Reinforce alignment (head, shoulders, hips against wall).",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Reinforce alignment (head, shoulders, hips against wall)."
+        },
+        {
+          "step": 2,
+          "instruction": "Hold 20–30 seconds, repeat 3–4x/day."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref17_Rehab_ThoracicPain.txt",
+      "sourceProtocol": "Thoracic Spine / Upper Back Pain / Postural Dysfunction Rehabilitation",
+      "indicationsKeywords": [
+        "postural conditioning & maintenance"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Reinforce alignment (head, shoulders, hips against wall).",
+      "defaultSets": "",
+      "defaultReps": "",
+      "defaultHold": "",
+      "defaultFrequency": "3–4x/day",
+      "defaultDuration": "20–30 sec",
+      "bodyRegions": [
+        "Lumbar"
+      ],
+      "positions": [],
+      "equipmentNeeded": [
+        "Wall"
+      ],
+      "movementPlanes": [],
+      "difficulty": 3,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Chronic"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "df16f36e-ac32-4baf-bd95-3b38fe2caa14",
+      "name": "Standing Band Rows with External Rotation",
+      "category": "Functional",
+      "purpose": "Strengthen rotator cuff and scapular stabilizers together.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Strengthen rotator cuff and scapular stabilizers together."
+        },
+        {
+          "step": 2,
+          "instruction": "2 x 12 reps."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref17_Rehab_ThoracicPain.txt",
+      "sourceProtocol": "Thoracic Spine / Upper Back Pain / Postural Dysfunction Rehabilitation",
+      "indicationsKeywords": [
+        "postural conditioning & maintenance"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Strengthen rotator cuff and scapular stabilizers together.",
+      "defaultSets": "12",
+      "defaultReps": "12",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "",
+      "bodyRegions": [
+        "Lumbar"
+      ],
+      "positions": [
+        "Standing"
+      ],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 3,
+      "loadLevel": "Full Weight Bearing",
+      "conditionClassifications": [
+        "Chronic"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "80edac88-1ae0-4149-ba78-124e96c2978e",
+      "name": "Dynamic Hug (Band or Cables)",
+      "category": "Functional",
+      "purpose": "Combine scapular protraction and controlled eccentric return.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Combine scapular protraction and controlled eccentric return."
+        },
+        {
+          "step": 2,
+          "instruction": "2 x 12 reps."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref17_Rehab_ThoracicPain.txt",
+      "sourceProtocol": "Thoracic Spine / Upper Back Pain / Postural Dysfunction Rehabilitation",
+      "indicationsKeywords": [
+        "postural conditioning & maintenance"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Combine scapular protraction and controlled eccentric return.",
+      "defaultSets": "12",
+      "defaultReps": "12",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "",
+      "bodyRegions": [
+        "Lumbar"
+      ],
+      "positions": [],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 3,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Chronic"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "3633a4f7-91bd-4bd8-ae95-57019fd35dd4",
+      "name": "Foam Roller Thoracic Extension",
+      "category": "Functional",
+      "purpose": "Maintain mid-back mobility.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Maintain mid-back mobility."
+        },
+        {
+          "step": 2,
+          "instruction": "10 slow reps, 1–2x/day."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref17_Rehab_ThoracicPain.txt",
+      "sourceProtocol": "Thoracic Spine / Upper Back Pain / Postural Dysfunction Rehabilitation",
+      "indicationsKeywords": [
+        "postural conditioning & maintenance"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Maintain mid-back mobility.",
+      "defaultSets": "",
+      "defaultReps": "",
+      "defaultHold": "",
+      "defaultFrequency": "1–2x/day",
+      "defaultDuration": "",
+      "bodyRegions": [
+        "Lumbar"
+      ],
+      "positions": [],
+      "equipmentNeeded": [
+        "Foam pad"
+      ],
+      "movementPlanes": [],
+      "difficulty": 4,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Chronic"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "39286903-0f37-4bca-8857-75b35701a230",
+      "name": "Postural Reset Routine",
+      "category": "Functional",
+      "purpose": "",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Chin tuck → scapular set → shoulder roll back → deep breath → reach overhead."
+        },
+        {
+          "step": 2,
+          "instruction": "Repeat 3–5 times per session."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref17_Rehab_ThoracicPain.txt",
+      "sourceProtocol": "Thoracic Spine / Upper Back Pain / Postural Dysfunction Rehabilitation",
+      "indicationsKeywords": [
+        "postural conditioning & maintenance"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "",
+      "defaultSets": "",
+      "defaultReps": "",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "",
+      "bodyRegions": [
+        "Lumbar"
+      ],
+      "positions": [],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 3,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Chronic"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    }
+  ]
+}

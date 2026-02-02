@@ -1,0 +1,1298 @@
+{
+  "protocol_ref": "refunknown",
+  "protocol_name": "Thoracic Hyperkyphosis / Postural Correction Rehabilitation",
+  "source_file": "SOAPB_Ref29_Rehab_Kyphosis_PosturalCorrection.txt",
+  "version": "1.0.0",
+  "last_updated": "2025-10-21T16:08:07.578711",
+  "schema_version": "1.0",
+  "phases": 4,
+  "total_exercises": 26,
+  "exercises": [
+    {
+      "exerciseID": "2f7c3ea0-de98-4c5c-8125-3a963e73df70",
+      "name": "Postural Wall Alignment",
+      "category": "Functional",
+      "purpose": "Develop awareness of neutral spine.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Develop awareness of neutral spine."
+        },
+        {
+          "step": 2,
+          "instruction": "Stand with heels, buttocks, shoulders, and head against wall; gently tuck chin."
+        },
+        {
+          "step": 3,
+          "instruction": "Hold 20 seconds, 3–5 reps/day."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref29_Rehab_Kyphosis_PosturalCorrection.txt",
+      "sourceProtocol": "Thoracic Hyperkyphosis / Postural Correction Rehabilitation",
+      "indicationsKeywords": [
+        "awareness & mobility"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Develop awareness of neutral spine.",
+      "defaultSets": "3–5",
+      "defaultReps": "3–5",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "20 sec",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [
+        "Standing"
+      ],
+      "equipmentNeeded": [
+        "Wall"
+      ],
+      "movementPlanes": [],
+      "difficulty": 2,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Subacute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "45f930d3-ffac-49cc-bed8-bd1c1529c336",
+      "name": "Seated or Standing Chin Tucks",
+      "category": "Functional",
+      "purpose": "Reinforce cervical alignment and deep neck flexor activation.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Reinforce cervical alignment and deep neck flexor activation."
+        },
+        {
+          "step": 2,
+          "instruction": "Gently retract chin, hold 5 seconds, 2 x 10 reps."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref29_Rehab_Kyphosis_PosturalCorrection.txt",
+      "sourceProtocol": "Thoracic Hyperkyphosis / Postural Correction Rehabilitation",
+      "indicationsKeywords": [
+        "awareness & mobility"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Reinforce cervical alignment and deep neck flexor activation.",
+      "defaultSets": "10",
+      "defaultReps": "10",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "5 sec",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [
+        "Seated",
+        "Standing"
+      ],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 2,
+      "loadLevel": "Non-Weight Bearing",
+      "conditionClassifications": [
+        "Subacute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "363547e9-57f2-48fd-a188-dca2456c9687",
+      "name": "Thoracic Extension over Chair",
+      "category": "Functional",
+      "purpose": "Mobilize thoracic spine.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Mobilize thoracic spine."
+        },
+        {
+          "step": 2,
+          "instruction": "Sit mid-back against chair; interlace fingers behind head, lean backward."
+        },
+        {
+          "step": 3,
+          "instruction": "10 slow reps."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref29_Rehab_Kyphosis_PosturalCorrection.txt",
+      "sourceProtocol": "Thoracic Hyperkyphosis / Postural Correction Rehabilitation",
+      "indicationsKeywords": [
+        "awareness & mobility"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Mobilize thoracic spine.",
+      "defaultSets": "",
+      "defaultReps": "",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [
+        "Seated"
+      ],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 2,
+      "loadLevel": "Non-Weight Bearing",
+      "conditionClassifications": [
+        "Subacute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "67172800-2ad6-4c5c-a92e-dc4dabd7b1c2",
+      "name": "Foam Roller Thoracic Mobilization",
+      "category": "Functional",
+      "purpose": "Restore segmental mobility through thoracic extension.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Restore segmental mobility through thoracic extension."
+        },
+        {
+          "step": 2,
+          "instruction": "Roll mid-back area 30–60 seconds."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref29_Rehab_Kyphosis_PosturalCorrection.txt",
+      "sourceProtocol": "Thoracic Hyperkyphosis / Postural Correction Rehabilitation",
+      "indicationsKeywords": [
+        "awareness & mobility"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Restore segmental mobility through thoracic extension.",
+      "defaultSets": "",
+      "defaultReps": "",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "30–60 sec",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [],
+      "equipmentNeeded": [
+        "Foam pad"
+      ],
+      "movementPlanes": [],
+      "difficulty": 3,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Subacute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "5048cf93-cddf-49dd-94bc-16ada1f9f643",
+      "name": "Pectoralis Stretch (Doorway or Corner)",
+      "category": "ROM",
+      "purpose": "Reduce anterior chest tightness.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Reduce anterior chest tightness."
+        },
+        {
+          "step": 2,
+          "instruction": "Hold 20 seconds, 2–3 reps."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref29_Rehab_Kyphosis_PosturalCorrection.txt",
+      "sourceProtocol": "Thoracic Hyperkyphosis / Postural Correction Rehabilitation",
+      "indicationsKeywords": [
+        "awareness & mobility"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Reduce anterior chest tightness.",
+      "defaultSets": "2–3",
+      "defaultReps": "2–3",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "20 sec",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 2,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Subacute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "dc117123-c53d-4a86-9e34-7b34625af2a6",
+      "name": "Cat–Cow Stretch",
+      "category": "ROM",
+      "purpose": "Improve segmental mobility from cervical to lumbar spine.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Improve segmental mobility from cervical to lumbar spine."
+        },
+        {
+          "step": 2,
+          "instruction": "2 x 10 slow cycles."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref29_Rehab_Kyphosis_PosturalCorrection.txt",
+      "sourceProtocol": "Thoracic Hyperkyphosis / Postural Correction Rehabilitation",
+      "indicationsKeywords": [
+        "awareness & mobility"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Improve segmental mobility from cervical to lumbar spine.",
+      "defaultSets": "",
+      "defaultReps": "",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 2,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Subacute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "163fc718-bc8a-40d3-98c9-63241f1245b0",
+      "name": "Wall Angels",
+      "category": "Functional",
+      "purpose": "Strengthen mid/lower traps and improve overhead motion.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Strengthen mid/lower traps and improve overhead motion."
+        },
+        {
+          "step": 2,
+          "instruction": "Back and wrists against wall, slide arms overhead; 2 x 10 reps."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref29_Rehab_Kyphosis_PosturalCorrection.txt",
+      "sourceProtocol": "Thoracic Hyperkyphosis / Postural Correction Rehabilitation",
+      "indicationsKeywords": [
+        "postural activation & scapular control"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Strengthen mid/lower traps and improve overhead motion.",
+      "defaultSets": "10",
+      "defaultReps": "10",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [],
+      "equipmentNeeded": [
+        "Wall"
+      ],
+      "movementPlanes": [],
+      "difficulty": 2,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Subacute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "98543a7d-7cdb-438c-9ccc-b076dee1e1be",
+      "name": "Prone Y/T/W Series",
+      "category": "Functional",
+      "purpose": "Activate scapular stabilizers and postural endurance.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Activate scapular stabilizers and postural endurance."
+        },
+        {
+          "step": 2,
+          "instruction": "2 x 10 each pattern, focus on controlled motion."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref29_Rehab_Kyphosis_PosturalCorrection.txt",
+      "sourceProtocol": "Thoracic Hyperkyphosis / Postural Correction Rehabilitation",
+      "indicationsKeywords": [
+        "postural activation & scapular control"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Activate scapular stabilizers and postural endurance.",
+      "defaultSets": "",
+      "defaultReps": "",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [
+        "Supine"
+      ],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 2,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Subacute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "00b35883-4fbd-472a-b947-db6203dabc0c",
+      "name": "Scapular Retraction (Band or Bodyweight)",
+      "category": "Strengthening",
+      "purpose": "Reinforce mid-back stability.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Reinforce mid-back stability."
+        },
+        {
+          "step": 2,
+          "instruction": "Hold 5 seconds, 2 x 10 reps."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref29_Rehab_Kyphosis_PosturalCorrection.txt",
+      "sourceProtocol": "Thoracic Hyperkyphosis / Postural Correction Rehabilitation",
+      "indicationsKeywords": [
+        "postural activation & scapular control"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Reinforce mid-back stability.",
+      "defaultSets": "10",
+      "defaultReps": "10",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "5 sec",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 2,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Subacute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "7feddfe7-f22d-4c42-9618-0a2ec2593ccb",
+      "name": "Serratus Wall Slides",
+      "category": "Functional",
+      "purpose": "Improve scapular upward rotation and control.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Improve scapular upward rotation and control."
+        },
+        {
+          "step": 2,
+          "instruction": "2 x 10 reps, maintain neutral neck."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref29_Rehab_Kyphosis_PosturalCorrection.txt",
+      "sourceProtocol": "Thoracic Hyperkyphosis / Postural Correction Rehabilitation",
+      "indicationsKeywords": [
+        "postural activation & scapular control"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Improve scapular upward rotation and control.",
+      "defaultSets": "10",
+      "defaultReps": "10",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [],
+      "equipmentNeeded": [
+        "Wall"
+      ],
+      "movementPlanes": [],
+      "difficulty": 2,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Subacute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "0bf1f44a-3b8e-4e70-a508-438385861bc8",
+      "name": "Theraband Rows",
+      "category": "Strengthening",
+      "purpose": "Strengthen posterior chain.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Strengthen posterior chain."
+        },
+        {
+          "step": 2,
+          "instruction": "2 x 15 reps."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref29_Rehab_Kyphosis_PosturalCorrection.txt",
+      "sourceProtocol": "Thoracic Hyperkyphosis / Postural Correction Rehabilitation",
+      "indicationsKeywords": [
+        "postural activation & scapular control"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Strengthen posterior chain.",
+      "defaultSets": "15",
+      "defaultReps": "15",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [],
+      "equipmentNeeded": [
+        "Resistance band"
+      ],
+      "movementPlanes": [],
+      "difficulty": 2,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Subacute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "d62993b8-a9a6-4ead-b6c3-ab3791f29ef1",
+      "name": "Reverse Fly (Light Dumbbells or Band)",
+      "category": "Functional",
+      "purpose": "Strengthen posterior deltoid and rhomboids.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Strengthen posterior deltoid and rhomboids."
+        },
+        {
+          "step": 2,
+          "instruction": "2 x 10 reps."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref29_Rehab_Kyphosis_PosturalCorrection.txt",
+      "sourceProtocol": "Thoracic Hyperkyphosis / Postural Correction Rehabilitation",
+      "indicationsKeywords": [
+        "postural activation & scapular control"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Strengthen posterior deltoid and rhomboids.",
+      "defaultSets": "10",
+      "defaultReps": "10",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 2,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Subacute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "2063cf82-ea30-47a2-b7a1-98ea2278e78b",
+      "name": "Prone Shoulder Extension",
+      "category": "Functional",
+      "purpose": "Strengthen posterior shoulder and thoracic stabilizers.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Strengthen posterior shoulder and thoracic stabilizers."
+        },
+        {
+          "step": 2,
+          "instruction": "2 x 10 reps."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref29_Rehab_Kyphosis_PosturalCorrection.txt",
+      "sourceProtocol": "Thoracic Hyperkyphosis / Postural Correction Rehabilitation",
+      "indicationsKeywords": [
+        "postural activation & scapular control"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Strengthen posterior shoulder and thoracic stabilizers.",
+      "defaultSets": "10",
+      "defaultReps": "10",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [
+        "Supine"
+      ],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 2,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Subacute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "49452c23-28f2-4f1d-af99-ed82960cea8d",
+      "name": "Plank with Scapular Retraction",
+      "category": "Functional",
+      "purpose": "Reinforce scapular control under load.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Reinforce scapular control under load."
+        },
+        {
+          "step": 2,
+          "instruction": "Hold 15–30 seconds, 2 reps."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref29_Rehab_Kyphosis_PosturalCorrection.txt",
+      "sourceProtocol": "Thoracic Hyperkyphosis / Postural Correction Rehabilitation",
+      "indicationsKeywords": [
+        "functional strength & postural endurance"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Reinforce scapular control under load.",
+      "defaultSets": "2",
+      "defaultReps": "2",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "15–30 sec",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 2,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Subacute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "ddb040f4-a3c6-4e56-8a45-a12d36888044",
+      "name": "Bridge with Arm Reach",
+      "category": "Functional",
+      "purpose": "Integrate hip and thoracic extension.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Integrate hip and thoracic extension."
+        },
+        {
+          "step": 2,
+          "instruction": "10 reps each arm."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref29_Rehab_Kyphosis_PosturalCorrection.txt",
+      "sourceProtocol": "Thoracic Hyperkyphosis / Postural Correction Rehabilitation",
+      "indicationsKeywords": [
+        "functional strength & postural endurance"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Integrate hip and thoracic extension.",
+      "defaultSets": "10",
+      "defaultReps": "10",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 2,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Subacute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "7bb7c0d4-a3d9-445c-a782-18563e47336d",
+      "name": "Bird-Dog",
+      "category": "Functional",
+      "purpose": "Coordinate posterior chain and spinal stability.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Coordinate posterior chain and spinal stability."
+        },
+        {
+          "step": 2,
+          "instruction": "2 x 10 reps."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref29_Rehab_Kyphosis_PosturalCorrection.txt",
+      "sourceProtocol": "Thoracic Hyperkyphosis / Postural Correction Rehabilitation",
+      "indicationsKeywords": [
+        "functional strength & postural endurance"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Coordinate posterior chain and spinal stability.",
+      "defaultSets": "10",
+      "defaultReps": "10",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 2,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Subacute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "8f981d0b-0a13-41f8-8c24-a907da70381c",
+      "name": "Standing Band Pull-Aparts",
+      "category": "Functional",
+      "purpose": "Strengthen scapular retractors and open chest.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Strengthen scapular retractors and open chest."
+        },
+        {
+          "step": 2,
+          "instruction": "2 x 15 reps."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref29_Rehab_Kyphosis_PosturalCorrection.txt",
+      "sourceProtocol": "Thoracic Hyperkyphosis / Postural Correction Rehabilitation",
+      "indicationsKeywords": [
+        "functional strength & postural endurance"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Strengthen scapular retractors and open chest.",
+      "defaultSets": "15",
+      "defaultReps": "15",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [
+        "Standing"
+      ],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 2,
+      "loadLevel": "Full Weight Bearing",
+      "conditionClassifications": [
+        "Subacute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "3320aa00-e217-4e83-a90d-c3d34a00f08c",
+      "name": "Wall Slide with Chin Tuck",
+      "category": "Functional",
+      "purpose": "Link cervical and thoracic alignment.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Link cervical and thoracic alignment."
+        },
+        {
+          "step": 2,
+          "instruction": "10 slow reps."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref29_Rehab_Kyphosis_PosturalCorrection.txt",
+      "sourceProtocol": "Thoracic Hyperkyphosis / Postural Correction Rehabilitation",
+      "indicationsKeywords": [
+        "functional strength & postural endurance"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Link cervical and thoracic alignment.",
+      "defaultSets": "",
+      "defaultReps": "",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [],
+      "equipmentNeeded": [
+        "Wall"
+      ],
+      "movementPlanes": [],
+      "difficulty": 2,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Subacute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "f39d5224-8126-4ebc-9270-763d56409af0",
+      "name": "Thoracic Extension with Overhead Reach",
+      "category": "Functional",
+      "purpose": "Train full postural extension with breathing control.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Train full postural extension with breathing control."
+        },
+        {
+          "step": 2,
+          "instruction": "2 x 10 reps."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref29_Rehab_Kyphosis_PosturalCorrection.txt",
+      "sourceProtocol": "Thoracic Hyperkyphosis / Postural Correction Rehabilitation",
+      "indicationsKeywords": [
+        "functional strength & postural endurance"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Train full postural extension with breathing control.",
+      "defaultSets": "10",
+      "defaultReps": "10",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 2,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Subacute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "cab176bb-9ac4-4419-903d-8840121be04a",
+      "name": "Postural Endurance Hold (Standing Neutral)",
+      "category": "Functional",
+      "purpose": "Train upright control.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Train upright control."
+        },
+        {
+          "step": 2,
+          "instruction": "Maintain neutral head and shoulders for 30 seconds, repeat hourly."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref29_Rehab_Kyphosis_PosturalCorrection.txt",
+      "sourceProtocol": "Thoracic Hyperkyphosis / Postural Correction Rehabilitation",
+      "indicationsKeywords": [
+        "functional strength & postural endurance"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Train upright control.",
+      "defaultSets": "",
+      "defaultReps": "",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "30 sec",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [
+        "Standing"
+      ],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 2,
+      "loadLevel": "Full Weight Bearing",
+      "conditionClassifications": [
+        "Subacute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "008251ab-f381-44c2-a1cc-3fe2acef9ca7",
+      "name": "Daily Postural Reset Routine",
+      "category": "Functional",
+      "purpose": "",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Chin tuck → scapular set → thoracic extension → deep breath → gentle overhead reach."
+        },
+        {
+          "step": 2,
+          "instruction": "Repeat 3–5x/day."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref29_Rehab_Kyphosis_PosturalCorrection.txt",
+      "sourceProtocol": "Thoracic Hyperkyphosis / Postural Correction Rehabilitation",
+      "indicationsKeywords": [
+        "maintenance & lifestyle integration"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "",
+      "defaultSets": "",
+      "defaultReps": "",
+      "defaultHold": "",
+      "defaultFrequency": "3–5x/day",
+      "defaultDuration": "",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 3,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Chronic"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "e38f5056-71f4-4780-a58d-cb5dd038c7b9",
+      "name": "Seated Micro-Break Drill",
+      "category": "Functional",
+      "purpose": "",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Every 30–45 minutes: stand, extend thoracic spine, shoulder rolls x 5."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref29_Rehab_Kyphosis_PosturalCorrection.txt",
+      "sourceProtocol": "Thoracic Hyperkyphosis / Postural Correction Rehabilitation",
+      "indicationsKeywords": [
+        "maintenance & lifestyle integration"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "",
+      "defaultSets": "",
+      "defaultReps": "",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "30–45 min",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [
+        "Seated",
+        "Standing"
+      ],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 3,
+      "loadLevel": "Non-Weight Bearing",
+      "conditionClassifications": [
+        "Chronic"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "7d5496c9-e0ba-4e75-b63a-f9cd4283a67a",
+      "name": "Breathing into Chest Expansion",
+      "category": "Functional",
+      "purpose": "Reinforce rib mobility during upright posture.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Reinforce rib mobility during upright posture."
+        },
+        {
+          "step": 2,
+          "instruction": "5 deep breaths, 3–4x/day."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref29_Rehab_Kyphosis_PosturalCorrection.txt",
+      "sourceProtocol": "Thoracic Hyperkyphosis / Postural Correction Rehabilitation",
+      "indicationsKeywords": [
+        "maintenance & lifestyle integration"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Reinforce rib mobility during upright posture.",
+      "defaultSets": "",
+      "defaultReps": "",
+      "defaultHold": "",
+      "defaultFrequency": "3–4x/day",
+      "defaultDuration": "",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 3,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Chronic"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "611ffd2a-478d-41ae-8a41-67d35c349991",
+      "name": "Foam Roller Pec Release",
+      "category": "Functional",
+      "purpose": "Maintain soft-tissue mobility.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Maintain soft-tissue mobility."
+        },
+        {
+          "step": 2,
+          "instruction": "30–45 seconds per side."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref29_Rehab_Kyphosis_PosturalCorrection.txt",
+      "sourceProtocol": "Thoracic Hyperkyphosis / Postural Correction Rehabilitation",
+      "indicationsKeywords": [
+        "maintenance & lifestyle integration"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Maintain soft-tissue mobility.",
+      "defaultSets": "",
+      "defaultReps": "",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "30–45 sec",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [],
+      "equipmentNeeded": [
+        "Foam pad"
+      ],
+      "movementPlanes": [],
+      "difficulty": 4,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Chronic"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "fa8e2ff2-e429-4ed0-b936-7bfa1b43e3bc",
+      "name": "Standing “Superman” Stretch",
+      "category": "ROM",
+      "purpose": "Counteract prolonged flexion.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Counteract prolonged flexion."
+        },
+        {
+          "step": 2,
+          "instruction": "Arms out and up, hold 10–15 seconds, 3 reps."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref29_Rehab_Kyphosis_PosturalCorrection.txt",
+      "sourceProtocol": "Thoracic Hyperkyphosis / Postural Correction Rehabilitation",
+      "indicationsKeywords": [
+        "maintenance & lifestyle integration"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Counteract prolonged flexion.",
+      "defaultSets": "3",
+      "defaultReps": "3",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "10–15 sec",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [
+        "Standing"
+      ],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 3,
+      "loadLevel": "Full Weight Bearing",
+      "conditionClassifications": [
+        "Chronic"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "e6728196-c7f9-46aa-bcbf-897a2da75afd",
+      "name": "Strength Maintenance",
+      "category": "Functional",
+      "purpose": "",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Continue wall angels, band pull-aparts, and prone Y/T/Ws 3–4x/week."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref29_Rehab_Kyphosis_PosturalCorrection.txt",
+      "sourceProtocol": "Thoracic Hyperkyphosis / Postural Correction Rehabilitation",
+      "indicationsKeywords": [
+        "maintenance & lifestyle integration"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "",
+      "defaultSets": "",
+      "defaultReps": "",
+      "defaultHold": "",
+      "defaultFrequency": "4x/week",
+      "defaultDuration": "",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [
+        "Supine"
+      ],
+      "equipmentNeeded": [
+        "Wall"
+      ],
+      "movementPlanes": [],
+      "difficulty": 3,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Chronic"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    }
+  ]
+}

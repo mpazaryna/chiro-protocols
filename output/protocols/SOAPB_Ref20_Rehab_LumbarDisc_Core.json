@@ -1,0 +1,1384 @@
+{
+  "protocol_ref": "refunknown",
+  "protocol_name": "Lumbar Disc / Core Stabilization Rehabilitation",
+  "source_file": "SOAPB_Ref20_Rehab_LumbarDisc_Core.txt",
+  "version": "1.0.0",
+  "last_updated": "2025-10-21T16:08:07.571623",
+  "schema_version": "1.0",
+  "phases": 4,
+  "total_exercises": 28,
+  "exercises": [
+    {
+      "exerciseID": "9b68a383-1b6d-4683-a178-e6ae29aa3fd8",
+      "name": "Prone Lying (Extension Bias)",
+      "category": "Functional",
+      "purpose": "Encourage disc centralization and reduce posterior disc pressure.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Encourage disc centralization and reduce posterior disc pressure."
+        },
+        {
+          "step": 2,
+          "instruction": "Lie prone 1–2 min, progress to forearm prop if tolerated."
+        },
+        {
+          "step": 3,
+          "instruction": "Repeat hourly as tolerated."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref20_Rehab_LumbarDisc_Core.txt",
+      "sourceProtocol": "Lumbar Disc / Core Stabilization Rehabilitation",
+      "indicationsKeywords": [
+        "acute"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Encourage disc centralization and reduce posterior disc pressure.",
+      "defaultSets": "",
+      "defaultReps": "",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "1–2 min",
+      "bodyRegions": [
+        "Lumbar"
+      ],
+      "positions": [
+        "Supine"
+      ],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 1,
+      "loadLevel": "Non-Weight Bearing",
+      "conditionClassifications": [
+        "Acute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "d588bfc5-7359-4825-b875-654ebcebee93",
+      "name": "Pelvic Tilts (Supine)",
+      "category": "Functional",
+      "purpose": "Teach controlled lumbar motion.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Teach controlled lumbar motion."
+        },
+        {
+          "step": 2,
+          "instruction": "Flatten and slightly arch low back; 2 x 10 reps."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref20_Rehab_LumbarDisc_Core.txt",
+      "sourceProtocol": "Lumbar Disc / Core Stabilization Rehabilitation",
+      "indicationsKeywords": [
+        "acute"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Teach controlled lumbar motion.",
+      "defaultSets": "10",
+      "defaultReps": "10",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "",
+      "bodyRegions": [
+        "Lumbar"
+      ],
+      "positions": [
+        "Supine"
+      ],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 1,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Acute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "5030e7c5-0639-418d-aa46-8c0c4a9de18c",
+      "name": "Abdominal Bracing (Supine or Standing)",
+      "category": "Functional",
+      "purpose": "Activate deep core stabilizers without spinal movement.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Activate deep core stabilizers without spinal movement."
+        },
+        {
+          "step": 2,
+          "instruction": "Draw navel toward spine, hold 5 seconds; 2 x 10 reps."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref20_Rehab_LumbarDisc_Core.txt",
+      "sourceProtocol": "Lumbar Disc / Core Stabilization Rehabilitation",
+      "indicationsKeywords": [
+        "acute"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Activate deep core stabilizers without spinal movement.",
+      "defaultSets": "10",
+      "defaultReps": "10",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "5 sec",
+      "bodyRegions": [
+        "Lumbar"
+      ],
+      "positions": [
+        "Standing",
+        "Supine"
+      ],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 1,
+      "loadLevel": "Full Weight Bearing",
+      "conditionClassifications": [
+        "Acute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "b0bbf9a2-c235-4c33-85e0-f3dd63f014ae",
+      "name": "Knee-to-Chest (Single Leg)",
+      "category": "Functional",
+      "purpose": "Relieve lumbar tension and maintain flexibility.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Relieve lumbar tension and maintain flexibility."
+        },
+        {
+          "step": 2,
+          "instruction": "Hold 15–20 seconds; 2 reps per side."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref20_Rehab_LumbarDisc_Core.txt",
+      "sourceProtocol": "Lumbar Disc / Core Stabilization Rehabilitation",
+      "indicationsKeywords": [
+        "acute"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Relieve lumbar tension and maintain flexibility.",
+      "defaultSets": "2",
+      "defaultReps": "2",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "15–20 sec",
+      "bodyRegions": [
+        "Lumbar"
+      ],
+      "positions": [
+        "Supine"
+      ],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 2,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Acute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "fc00f25e-8d3a-4759-b6e8-3e2a3f81218b",
+      "name": "Sciatic Nerve Glide (If Needed, Pain-Free)",
+      "category": "Functional",
+      "purpose": "",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Gentle knee extension with ankle movement; 10 slow reps."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref20_Rehab_LumbarDisc_Core.txt",
+      "sourceProtocol": "Lumbar Disc / Core Stabilization Rehabilitation",
+      "indicationsKeywords": [
+        "acute"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "",
+      "defaultSets": "",
+      "defaultReps": "",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "",
+      "bodyRegions": [
+        "Lumbar"
+      ],
+      "positions": [],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 1,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Acute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "444f7696-e17d-4851-97c5-60ed5391bb83",
+      "name": "Walking (Short, Frequent Bouts)",
+      "category": "Functional",
+      "purpose": "Maintain circulation and discourage stiffness.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Maintain circulation and discourage stiffness."
+        },
+        {
+          "step": 2,
+          "instruction": "5–10 minutes several times per day."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref20_Rehab_LumbarDisc_Core.txt",
+      "sourceProtocol": "Lumbar Disc / Core Stabilization Rehabilitation",
+      "indicationsKeywords": [
+        "acute"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Maintain circulation and discourage stiffness.",
+      "defaultSets": "",
+      "defaultReps": "",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "5–10 min",
+      "bodyRegions": [
+        "Lumbar"
+      ],
+      "positions": [],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 1,
+      "loadLevel": "Full Weight Bearing",
+      "conditionClassifications": [
+        "Acute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "78facc82-d295-461c-be96-d0295f436ba2",
+      "name": "Avoid Flexion or Twisting Early",
+      "category": "ROM",
+      "purpose": "",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Sit tall, hinge from hips, use log-roll technique to rise from lying."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref20_Rehab_LumbarDisc_Core.txt",
+      "sourceProtocol": "Lumbar Disc / Core Stabilization Rehabilitation",
+      "indicationsKeywords": [
+        "acute"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "",
+      "defaultSets": "",
+      "defaultReps": "",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "",
+      "bodyRegions": [
+        "Lumbar"
+      ],
+      "positions": [
+        "Seated",
+        "Supine"
+      ],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 1,
+      "loadLevel": "Non-Weight Bearing",
+      "conditionClassifications": [
+        "Acute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "d8999fc7-77eb-4f0a-b612-b99c0216e729",
+      "name": "Glute Bridge",
+      "category": "Functional",
+      "purpose": "Activate posterior chain; support lumbar spine.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Activate posterior chain; support lumbar spine."
+        },
+        {
+          "step": 2,
+          "instruction": "Lift hips to line with knees/shoulders; hold 3–5 sec."
+        },
+        {
+          "step": 3,
+          "instruction": "2 x 10 reps."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref20_Rehab_LumbarDisc_Core.txt",
+      "sourceProtocol": "Lumbar Disc / Core Stabilization Rehabilitation",
+      "indicationsKeywords": [
+        "subacute"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Activate posterior chain; support lumbar spine.",
+      "defaultSets": "10",
+      "defaultReps": "10",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "3–5 sec",
+      "bodyRegions": [
+        "Lumbar"
+      ],
+      "positions": [],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 1,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Acute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "92b340e0-b7c7-4819-b61a-46ac1e23f5e5",
+      "name": "Bird-Dog",
+      "category": "Functional",
+      "purpose": "Integrate cross-pattern core stabilization.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Integrate cross-pattern core stabilization."
+        },
+        {
+          "step": 2,
+          "instruction": "Extend opposite arm and leg; hold 3 sec; 2 x 10 reps."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref20_Rehab_LumbarDisc_Core.txt",
+      "sourceProtocol": "Lumbar Disc / Core Stabilization Rehabilitation",
+      "indicationsKeywords": [
+        "subacute"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Integrate cross-pattern core stabilization.",
+      "defaultSets": "10",
+      "defaultReps": "10",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "3 sec",
+      "bodyRegions": [
+        "Lumbar"
+      ],
+      "positions": [
+        "Seated"
+      ],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 1,
+      "loadLevel": "Non-Weight Bearing",
+      "conditionClassifications": [
+        "Acute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "7ab03574-5a09-45c5-8e6c-d3d25a0ed694",
+      "name": "Side Plank (Knees Bent or Full)",
+      "category": "Functional",
+      "purpose": "Strengthen lateral stabilizers (QL, obliques).",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Strengthen lateral stabilizers (QL, obliques)."
+        },
+        {
+          "step": 2,
+          "instruction": "Hold 10–20 sec; 2 reps per side."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref20_Rehab_LumbarDisc_Core.txt",
+      "sourceProtocol": "Lumbar Disc / Core Stabilization Rehabilitation",
+      "indicationsKeywords": [
+        "subacute"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Strengthen lateral stabilizers (QL, obliques).",
+      "defaultSets": "2",
+      "defaultReps": "2",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "10–20 sec",
+      "bodyRegions": [
+        "Lumbar"
+      ],
+      "positions": [],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 1,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Acute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "a194723d-8d85-49df-823b-acadf456baed",
+      "name": "McGill Curl-Up",
+      "category": "Functional",
+      "purpose": "Strengthen abdominals without lumbar flexion.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Strengthen abdominals without lumbar flexion."
+        },
+        {
+          "step": 2,
+          "instruction": "One knee bent, hands under low back; lift shoulders slightly."
+        },
+        {
+          "step": 3,
+          "instruction": "10 reps, 3–5 sec hold."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref20_Rehab_LumbarDisc_Core.txt",
+      "sourceProtocol": "Lumbar Disc / Core Stabilization Rehabilitation",
+      "indicationsKeywords": [
+        "subacute"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Strengthen abdominals without lumbar flexion.",
+      "defaultSets": "10",
+      "defaultReps": "10",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "3–5 sec hold",
+      "bodyRegions": [
+        "Lumbar"
+      ],
+      "positions": [],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 1,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Acute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "69381c70-2e88-4ab4-b479-193867a86267",
+      "name": "Standing Hip Hinge (Wall Feedback)",
+      "category": "Functional",
+      "purpose": "Teach proper bending mechanics.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Teach proper bending mechanics."
+        },
+        {
+          "step": 2,
+          "instruction": "2 x 10 reps; maintain neutral spine."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref20_Rehab_LumbarDisc_Core.txt",
+      "sourceProtocol": "Lumbar Disc / Core Stabilization Rehabilitation",
+      "indicationsKeywords": [
+        "subacute"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Teach proper bending mechanics.",
+      "defaultSets": "10",
+      "defaultReps": "10",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "",
+      "bodyRegions": [
+        "Lumbar"
+      ],
+      "positions": [
+        "Standing"
+      ],
+      "equipmentNeeded": [
+        "Wall"
+      ],
+      "movementPlanes": [],
+      "difficulty": 1,
+      "loadLevel": "Full Weight Bearing",
+      "conditionClassifications": [
+        "Acute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "c1ae0f33-69da-4b8f-9fe7-5766a6850f64",
+      "name": "Bridge with March",
+      "category": "Functional",
+      "purpose": "Improve lumbopelvic control.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Improve lumbopelvic control."
+        },
+        {
+          "step": 2,
+          "instruction": "Alternate leg lifts, 2 x 10 reps."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref20_Rehab_LumbarDisc_Core.txt",
+      "sourceProtocol": "Lumbar Disc / Core Stabilization Rehabilitation",
+      "indicationsKeywords": [
+        "subacute"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Improve lumbopelvic control.",
+      "defaultSets": "10",
+      "defaultReps": "10",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "",
+      "bodyRegions": [
+        "Lumbar"
+      ],
+      "positions": [],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 1,
+      "loadLevel": "Full Weight Bearing",
+      "conditionClassifications": [
+        "Acute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "537071d8-ae49-4ad1-a180-9568eeae2bc7",
+      "name": "Cat–Cow (Controlled)",
+      "category": "Functional",
+      "purpose": "Restore gentle mobility through pain-free range.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Restore gentle mobility through pain-free range."
+        },
+        {
+          "step": 2,
+          "instruction": "2 x 10 slow cycles."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref20_Rehab_LumbarDisc_Core.txt",
+      "sourceProtocol": "Lumbar Disc / Core Stabilization Rehabilitation",
+      "indicationsKeywords": [
+        "subacute"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Restore gentle mobility through pain-free range.",
+      "defaultSets": "",
+      "defaultReps": "",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "",
+      "bodyRegions": [
+        "Lumbar"
+      ],
+      "positions": [],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 1,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Acute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "256a78d2-b0a7-41c6-9ed8-4df6b5973ce8",
+      "name": "McGill Big 3 Routine",
+      "category": "Functional",
+      "purpose": "",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Curl-Up → Side Plank → Bird-Dog."
+        },
+        {
+          "step": 2,
+          "instruction": "Hold each 10 seconds, 3–5 rounds."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref20_Rehab_LumbarDisc_Core.txt",
+      "sourceProtocol": "Lumbar Disc / Core Stabilization Rehabilitation",
+      "indicationsKeywords": [
+        "core endurance & functional strength"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "",
+      "defaultSets": "",
+      "defaultReps": "",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "10 sec",
+      "bodyRegions": [
+        "Lumbar"
+      ],
+      "positions": [],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 2,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Subacute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "d78343c4-688f-47e8-b0c1-b1b3ead04f6d",
+      "name": "Plank (Modified or Forearm)",
+      "category": "Functional",
+      "purpose": "Develop global core endurance.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Develop global core endurance."
+        },
+        {
+          "step": 2,
+          "instruction": "Hold 15–30 seconds; 2–3 reps."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref20_Rehab_LumbarDisc_Core.txt",
+      "sourceProtocol": "Lumbar Disc / Core Stabilization Rehabilitation",
+      "indicationsKeywords": [
+        "core endurance & functional strength"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Develop global core endurance.",
+      "defaultSets": "2–3",
+      "defaultReps": "2–3",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "15–30 sec",
+      "bodyRegions": [
+        "Lumbar"
+      ],
+      "positions": [],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 2,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Subacute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "ea6df866-7bd2-4667-ac52-cbdd7e54ac7b",
+      "name": "Glute Bridge Progressions (Single-Leg, Band)",
+      "category": "Functional",
+      "purpose": "Reinforce posterior chain stability.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Reinforce posterior chain stability."
+        },
+        {
+          "step": 2,
+          "instruction": "2 x 10 reps per side."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref20_Rehab_LumbarDisc_Core.txt",
+      "sourceProtocol": "Lumbar Disc / Core Stabilization Rehabilitation",
+      "indicationsKeywords": [
+        "core endurance & functional strength"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Reinforce posterior chain stability.",
+      "defaultSets": "10",
+      "defaultReps": "10",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "",
+      "bodyRegions": [
+        "Lumbar"
+      ],
+      "positions": [],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 2,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Subacute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "0df44aea-2e07-4502-a91d-c147c78aa410",
+      "name": "Wall Squats (Neutral Spine)",
+      "category": "Functional",
+      "purpose": "Strengthen lower body while maintaining alignment.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Strengthen lower body while maintaining alignment."
+        },
+        {
+          "step": 2,
+          "instruction": "Hold 10–20 seconds; 2 x 10 reps."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref20_Rehab_LumbarDisc_Core.txt",
+      "sourceProtocol": "Lumbar Disc / Core Stabilization Rehabilitation",
+      "indicationsKeywords": [
+        "core endurance & functional strength"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Strengthen lower body while maintaining alignment.",
+      "defaultSets": "10",
+      "defaultReps": "10",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "10–20 sec",
+      "bodyRegions": [
+        "Lumbar"
+      ],
+      "positions": [],
+      "equipmentNeeded": [
+        "Wall"
+      ],
+      "movementPlanes": [],
+      "difficulty": 2,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Subacute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "14c9f48e-921e-4870-b75a-49f337c0e628",
+      "name": "Lunge Reach (Controlled)",
+      "category": "Functional",
+      "purpose": "Integrate hip and core coordination.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Integrate hip and core coordination."
+        },
+        {
+          "step": 2,
+          "instruction": "2 x 10 slow reps."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref20_Rehab_LumbarDisc_Core.txt",
+      "sourceProtocol": "Lumbar Disc / Core Stabilization Rehabilitation",
+      "indicationsKeywords": [
+        "core endurance & functional strength"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Integrate hip and core coordination.",
+      "defaultSets": "",
+      "defaultReps": "",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "",
+      "bodyRegions": [
+        "Lumbar"
+      ],
+      "positions": [],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 2,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Subacute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "c079fe6f-329c-4755-8368-07169d3295cb",
+      "name": "Standing Pelvic Neutral Drill",
+      "category": "Functional",
+      "purpose": "Reinforce proprioception of spinal alignment.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Reinforce proprioception of spinal alignment."
+        },
+        {
+          "step": 2,
+          "instruction": "Hold 20 seconds, 3 reps."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref20_Rehab_LumbarDisc_Core.txt",
+      "sourceProtocol": "Lumbar Disc / Core Stabilization Rehabilitation",
+      "indicationsKeywords": [
+        "core endurance & functional strength"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Reinforce proprioception of spinal alignment.",
+      "defaultSets": "3",
+      "defaultReps": "3",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "20 sec",
+      "bodyRegions": [
+        "Lumbar"
+      ],
+      "positions": [
+        "Standing"
+      ],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 2,
+      "loadLevel": "Full Weight Bearing",
+      "conditionClassifications": [
+        "Subacute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "3b8f5505-6d18-4951-b59b-a83e2a8b547d",
+      "name": "Dead Bug",
+      "category": "Functional",
+      "purpose": "Improve limb control with stable spine.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Improve limb control with stable spine."
+        },
+        {
+          "step": 2,
+          "instruction": "2 x 10 reps."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref20_Rehab_LumbarDisc_Core.txt",
+      "sourceProtocol": "Lumbar Disc / Core Stabilization Rehabilitation",
+      "indicationsKeywords": [
+        "core endurance & functional strength"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Improve limb control with stable spine.",
+      "defaultSets": "10",
+      "defaultReps": "10",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "",
+      "bodyRegions": [
+        "Lumbar"
+      ],
+      "positions": [],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 2,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Subacute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "24435398-198d-4293-9b0f-abb8331fb4ec",
+      "name": "Bridge–Bird-Dog Circuit",
+      "category": "Functional",
+      "purpose": "Posterior chain integration.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Posterior chain integration."
+        },
+        {
+          "step": 2,
+          "instruction": "10 bridges → 10 bird-dogs; 3 rounds."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref20_Rehab_LumbarDisc_Core.txt",
+      "sourceProtocol": "Lumbar Disc / Core Stabilization Rehabilitation",
+      "indicationsKeywords": [
+        "functional / maintenance"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Posterior chain integration.",
+      "defaultSets": "",
+      "defaultReps": "",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "",
+      "bodyRegions": [
+        "Lumbar"
+      ],
+      "positions": [],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 3,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Chronic"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "289dacb1-9f5d-470d-a533-097d6365031f",
+      "name": "Single-Leg Balance with Hip Hinge",
+      "category": "Balance",
+      "purpose": "Train functional stability.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Train functional stability."
+        },
+        {
+          "step": 2,
+          "instruction": "2 x 10 reps each leg."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref20_Rehab_LumbarDisc_Core.txt",
+      "sourceProtocol": "Lumbar Disc / Core Stabilization Rehabilitation",
+      "indicationsKeywords": [
+        "functional / maintenance",
+        "balance training",
+        "fall prevention"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Train functional stability.",
+      "defaultSets": "10",
+      "defaultReps": "10",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "",
+      "bodyRegions": [
+        "Lumbar"
+      ],
+      "positions": [],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 3,
+      "loadLevel": "Full Weight Bearing",
+      "conditionClassifications": [
+        "Chronic"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "c5e50200-34c4-482d-8661-cd13f0a4f7d4",
+      "name": "Standing Band Anti-Rotation Press (Pallof Press)",
+      "category": "Functional",
+      "purpose": "Strengthen anti-rotational core control.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Strengthen anti-rotational core control."
+        },
+        {
+          "step": 2,
+          "instruction": "Hold 3 seconds; 2 x 10 reps per side."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref20_Rehab_LumbarDisc_Core.txt",
+      "sourceProtocol": "Lumbar Disc / Core Stabilization Rehabilitation",
+      "indicationsKeywords": [
+        "functional / maintenance"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Strengthen anti-rotational core control.",
+      "defaultSets": "10",
+      "defaultReps": "10",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "3 sec",
+      "bodyRegions": [
+        "Lumbar"
+      ],
+      "positions": [
+        "Standing"
+      ],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 3,
+      "loadLevel": "Full Weight Bearing",
+      "conditionClassifications": [
+        "Chronic"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "ab1c3529-a5cb-4b4f-b61d-2297c0dec6a0",
+      "name": "Farmer’s Carry (Neutral Spine)",
+      "category": "Functional",
+      "purpose": "Build static endurance and core integration.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Build static endurance and core integration."
+        },
+        {
+          "step": 2,
+          "instruction": "20–30 ft carry, 2–3 rounds."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref20_Rehab_LumbarDisc_Core.txt",
+      "sourceProtocol": "Lumbar Disc / Core Stabilization Rehabilitation",
+      "indicationsKeywords": [
+        "functional / maintenance"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Build static endurance and core integration.",
+      "defaultSets": "",
+      "defaultReps": "",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "",
+      "bodyRegions": [
+        "Lumbar"
+      ],
+      "positions": [],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 3,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Chronic"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "ab304932-9261-4305-8573-a17211a25f0d",
+      "name": "Walking Program (Posture-Focused)",
+      "category": "Functional",
+      "purpose": "",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Maintain neutral posture, light arm swing; 20–30 min daily."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref20_Rehab_LumbarDisc_Core.txt",
+      "sourceProtocol": "Lumbar Disc / Core Stabilization Rehabilitation",
+      "indicationsKeywords": [
+        "functional / maintenance"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "",
+      "defaultSets": "",
+      "defaultReps": "",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "20–30 min",
+      "bodyRegions": [
+        "Lumbar"
+      ],
+      "positions": [],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 3,
+      "loadLevel": "Full Weight Bearing",
+      "conditionClassifications": [
+        "Chronic"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "c91899eb-2a02-485c-86bb-4f59de52cf93",
+      "name": "Foam Roller Thoracic Extension",
+      "category": "Functional",
+      "purpose": "Improve upper back mobility to reduce lumbar strain.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Improve upper back mobility to reduce lumbar strain."
+        },
+        {
+          "step": 2,
+          "instruction": "10 slow reps."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref20_Rehab_LumbarDisc_Core.txt",
+      "sourceProtocol": "Lumbar Disc / Core Stabilization Rehabilitation",
+      "indicationsKeywords": [
+        "functional / maintenance"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Improve upper back mobility to reduce lumbar strain.",
+      "defaultSets": "",
+      "defaultReps": "",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "",
+      "bodyRegions": [
+        "Lumbar"
+      ],
+      "positions": [],
+      "equipmentNeeded": [
+        "Foam pad"
+      ],
+      "movementPlanes": [],
+      "difficulty": 4,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Chronic"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "0bbd142b-ff07-47a6-b1ff-8fa3375ac029",
+      "name": "Postural Reset Routine",
+      "category": "Functional",
+      "purpose": "",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Chin tuck → scapular set → abdominal brace → hip neutral → deep breath."
+        },
+        {
+          "step": 2,
+          "instruction": "Repeat 3–5x/day."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref20_Rehab_LumbarDisc_Core.txt",
+      "sourceProtocol": "Lumbar Disc / Core Stabilization Rehabilitation",
+      "indicationsKeywords": [
+        "functional / maintenance"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "",
+      "defaultSets": "",
+      "defaultReps": "",
+      "defaultHold": "",
+      "defaultFrequency": "3–5x/day",
+      "defaultDuration": "",
+      "bodyRegions": [
+        "Lumbar"
+      ],
+      "positions": [],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 3,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Chronic"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    }
+  ]
+}

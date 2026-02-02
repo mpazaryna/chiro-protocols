@@ -1,0 +1,1640 @@
+{
+  "protocol_ref": "refunknown",
+  "protocol_name": "Knee Pain / Patellofemoral / Meniscal / Postural Rehabilitation",
+  "source_file": "SOAPB_Ref15_Rehab_KneePain.txt",
+  "version": "1.0.0",
+  "last_updated": "2025-10-21T16:08:07.567868",
+  "schema_version": "1.0",
+  "phases": 4,
+  "total_exercises": 33,
+  "exercises": [
+    {
+      "exerciseID": "ad17849d-9a18-4c33-9c1f-839fc794ab89",
+      "name": "Quad Sets (Isometric)",
+      "category": "Functional",
+      "purpose": "Activate quadriceps without joint motion.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Activate quadriceps without joint motion."
+        },
+        {
+          "step": 2,
+          "instruction": "Tighten thigh, push back of knee toward surface; hold 5 seconds."
+        },
+        {
+          "step": 3,
+          "instruction": "2 x 10–15 reps."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref15_Rehab_KneePain.txt",
+      "sourceProtocol": "Knee Pain / Patellofemoral / Meniscal / Postural Rehabilitation",
+      "indicationsKeywords": [
+        "acute"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Activate quadriceps without joint motion.",
+      "defaultSets": "10–15",
+      "defaultReps": "10–15",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "5 sec",
+      "bodyRegions": [
+        "Knee"
+      ],
+      "positions": [],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 1,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Acute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "67086a63-2156-4917-8ce7-cfe90ae1f84e",
+      "name": "Straight Leg Raise",
+      "category": "Strengthening",
+      "purpose": "Strengthen quads without knee shear.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Strengthen quads without knee shear."
+        },
+        {
+          "step": 2,
+          "instruction": "Keep knee locked, lift 6–8 inches, hold 3 seconds."
+        },
+        {
+          "step": 3,
+          "instruction": "2 x 10 reps."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref15_Rehab_KneePain.txt",
+      "sourceProtocol": "Knee Pain / Patellofemoral / Meniscal / Postural Rehabilitation",
+      "indicationsKeywords": [
+        "acute"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Strengthen quads without knee shear.",
+      "defaultSets": "10",
+      "defaultReps": "10",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "3 sec",
+      "bodyRegions": [
+        "Knee"
+      ],
+      "positions": [],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 1,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Acute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "15079c9b-1bb9-4089-8ecc-25198d553eee",
+      "name": "Heel Slides",
+      "category": "Functional",
+      "purpose": "Maintain knee flexion mobility.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Maintain knee flexion mobility."
+        },
+        {
+          "step": 2,
+          "instruction": "Slide heel toward buttocks, then straighten."
+        },
+        {
+          "step": 3,
+          "instruction": "2 x 10 reps."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref15_Rehab_KneePain.txt",
+      "sourceProtocol": "Knee Pain / Patellofemoral / Meniscal / Postural Rehabilitation",
+      "indicationsKeywords": [
+        "acute"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Maintain knee flexion mobility.",
+      "defaultSets": "10",
+      "defaultReps": "10",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "",
+      "bodyRegions": [
+        "Knee"
+      ],
+      "positions": [],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 1,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Acute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "e6cdcf84-dbbd-4339-9403-bc35e10c3a6a",
+      "name": "Ankle Pumps",
+      "category": "Functional",
+      "purpose": "Improve circulation and reduce swelling.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Improve circulation and reduce swelling."
+        },
+        {
+          "step": 2,
+          "instruction": "Move ankle up/down 20–30 reps several times daily."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref15_Rehab_KneePain.txt",
+      "sourceProtocol": "Knee Pain / Patellofemoral / Meniscal / Postural Rehabilitation",
+      "indicationsKeywords": [
+        "acute"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Improve circulation and reduce swelling.",
+      "defaultSets": "20–30",
+      "defaultReps": "20–30",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "",
+      "bodyRegions": [
+        "Knee"
+      ],
+      "positions": [],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 1,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Acute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "5eba4a29-2673-41c2-890a-f5a4cfb23cc4",
+      "name": "Hamstring Stretch (Supine Strap or Wall)",
+      "category": "ROM",
+      "purpose": "Maintain posterior flexibility.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Maintain posterior flexibility."
+        },
+        {
+          "step": 2,
+          "instruction": "Hold 20 seconds, 2 reps."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref15_Rehab_KneePain.txt",
+      "sourceProtocol": "Knee Pain / Patellofemoral / Meniscal / Postural Rehabilitation",
+      "indicationsKeywords": [
+        "acute"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Maintain posterior flexibility.",
+      "defaultSets": "2",
+      "defaultReps": "2",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "20 sec",
+      "bodyRegions": [
+        "Knee"
+      ],
+      "positions": [
+        "Supine"
+      ],
+      "equipmentNeeded": [
+        "Wall"
+      ],
+      "movementPlanes": [],
+      "difficulty": 1,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Acute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "5701b8ac-f7f5-4d24-8af7-8dbb5975f914",
+      "name": "Gentle Calf Stretch (Wall or Strap)",
+      "category": "ROM",
+      "purpose": "Restore dorsiflexion and gait mechanics.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Restore dorsiflexion and gait mechanics."
+        },
+        {
+          "step": 2,
+          "instruction": "Hold 20 seconds, 2 reps per side."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref15_Rehab_KneePain.txt",
+      "sourceProtocol": "Knee Pain / Patellofemoral / Meniscal / Postural Rehabilitation",
+      "indicationsKeywords": [
+        "acute"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Restore dorsiflexion and gait mechanics.",
+      "defaultSets": "2",
+      "defaultReps": "2",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "20 sec",
+      "bodyRegions": [
+        "Knee"
+      ],
+      "positions": [],
+      "equipmentNeeded": [
+        "Wall"
+      ],
+      "movementPlanes": [],
+      "difficulty": 1,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Acute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "dbbae5ae-98b1-43ce-ac55-b91258585379",
+      "name": "Patellar Mobilization (If Tolerated)",
+      "category": "Functional",
+      "purpose": "Maintain patellar mobility.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Maintain patellar mobility."
+        },
+        {
+          "step": 2,
+          "instruction": "Gently glide kneecap medially/laterally with relaxed quad, 1–2 min/day."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref15_Rehab_KneePain.txt",
+      "sourceProtocol": "Knee Pain / Patellofemoral / Meniscal / Postural Rehabilitation",
+      "indicationsKeywords": [
+        "acute"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Maintain patellar mobility.",
+      "defaultSets": "",
+      "defaultReps": "",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "1–2 min",
+      "bodyRegions": [
+        "Knee"
+      ],
+      "positions": [],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 1,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Acute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "d53711b0-b958-4cf6-aa7c-ef7cc0bd8246",
+      "name": "Terminal Knee Extension (TKE) with Band",
+      "category": "Functional",
+      "purpose": "Strengthen VMO and improve tracking.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Strengthen VMO and improve tracking."
+        },
+        {
+          "step": 2,
+          "instruction": "Band behind knee; straighten against resistance."
+        },
+        {
+          "step": 3,
+          "instruction": "2 x 15 reps."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref15_Rehab_KneePain.txt",
+      "sourceProtocol": "Knee Pain / Patellofemoral / Meniscal / Postural Rehabilitation",
+      "indicationsKeywords": [
+        "subacute"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Strengthen VMO and improve tracking.",
+      "defaultSets": "15",
+      "defaultReps": "15",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "",
+      "bodyRegions": [
+        "Knee"
+      ],
+      "positions": [],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 1,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Acute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "eba7465d-3822-44ce-8958-16fd87ddafb5",
+      "name": "Mini Squats (0–45° Range)",
+      "category": "ROM",
+      "purpose": "Begin closed-chain loading safely.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Begin closed-chain loading safely."
+        },
+        {
+          "step": 2,
+          "instruction": "2 x 10 reps; keep knees tracking over toes."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref15_Rehab_KneePain.txt",
+      "sourceProtocol": "Knee Pain / Patellofemoral / Meniscal / Postural Rehabilitation",
+      "indicationsKeywords": [
+        "subacute"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Begin closed-chain loading safely.",
+      "defaultSets": "10",
+      "defaultReps": "10",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "",
+      "bodyRegions": [
+        "Knee"
+      ],
+      "positions": [],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 1,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Acute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "593567e5-8366-442d-9ebb-a46e6ce772a4",
+      "name": "Step-Ups (Low Step)",
+      "category": "Functional",
+      "purpose": "Train controlled eccentric and concentric motion.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Train controlled eccentric and concentric motion."
+        },
+        {
+          "step": 2,
+          "instruction": "2 x 10 reps per leg."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref15_Rehab_KneePain.txt",
+      "sourceProtocol": "Knee Pain / Patellofemoral / Meniscal / Postural Rehabilitation",
+      "indicationsKeywords": [
+        "subacute"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Train controlled eccentric and concentric motion.",
+      "defaultSets": "10",
+      "defaultReps": "10",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "",
+      "bodyRegions": [
+        "Knee"
+      ],
+      "positions": [],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 1,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Acute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "b24667cb-cddc-4d28-9fe6-b762ba42cdbe",
+      "name": "Wall Sits (Short Duration)",
+      "category": "Functional",
+      "purpose": "Build static quad endurance.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Build static quad endurance."
+        },
+        {
+          "step": 2,
+          "instruction": "Hold 10–15 seconds; 3 reps."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref15_Rehab_KneePain.txt",
+      "sourceProtocol": "Knee Pain / Patellofemoral / Meniscal / Postural Rehabilitation",
+      "indicationsKeywords": [
+        "subacute"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Build static quad endurance.",
+      "defaultSets": "3",
+      "defaultReps": "3",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "10–15 sec",
+      "bodyRegions": [
+        "Knee"
+      ],
+      "positions": [
+        "Seated"
+      ],
+      "equipmentNeeded": [
+        "Wall"
+      ],
+      "movementPlanes": [],
+      "difficulty": 1,
+      "loadLevel": "Non-Weight Bearing",
+      "conditionClassifications": [
+        "Acute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "45a59508-4dfa-4359-96f8-e11797760ae0",
+      "name": "Side-Lying Leg Raises",
+      "category": "Strengthening",
+      "purpose": "Strengthen glute med for knee alignment.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Strengthen glute med for knee alignment."
+        },
+        {
+          "step": 2,
+          "instruction": "2 x 15 reps per side."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref15_Rehab_KneePain.txt",
+      "sourceProtocol": "Knee Pain / Patellofemoral / Meniscal / Postural Rehabilitation",
+      "indicationsKeywords": [
+        "subacute"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Strengthen glute med for knee alignment.",
+      "defaultSets": "15",
+      "defaultReps": "15",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "",
+      "bodyRegions": [
+        "Knee"
+      ],
+      "positions": [
+        "Supine",
+        "Side-lying"
+      ],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 1,
+      "loadLevel": "Non-Weight Bearing",
+      "conditionClassifications": [
+        "Acute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "8b428a53-c29c-4a0e-8cc9-173c8199279f",
+      "name": "Clamshells",
+      "category": "Functional",
+      "purpose": "Activate glute med and reduce valgus stress.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Activate glute med and reduce valgus stress."
+        },
+        {
+          "step": 2,
+          "instruction": "2 x 15 reps."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref15_Rehab_KneePain.txt",
+      "sourceProtocol": "Knee Pain / Patellofemoral / Meniscal / Postural Rehabilitation",
+      "indicationsKeywords": [
+        "subacute"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Activate glute med and reduce valgus stress.",
+      "defaultSets": "15",
+      "defaultReps": "15",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "",
+      "bodyRegions": [
+        "Knee"
+      ],
+      "positions": [],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 1,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Acute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "261c5f1e-9cf2-4a57-82f0-67b0f1d69960",
+      "name": "Hamstring Curls (Seated or Prone, Band-Resisted)",
+      "category": "Functional",
+      "purpose": "Strengthen hamstrings for joint balance.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Strengthen hamstrings for joint balance."
+        },
+        {
+          "step": 2,
+          "instruction": "2 x 15 reps."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref15_Rehab_KneePain.txt",
+      "sourceProtocol": "Knee Pain / Patellofemoral / Meniscal / Postural Rehabilitation",
+      "indicationsKeywords": [
+        "subacute"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Strengthen hamstrings for joint balance.",
+      "defaultSets": "15",
+      "defaultReps": "15",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "",
+      "bodyRegions": [
+        "Knee"
+      ],
+      "positions": [
+        "Seated",
+        "Supine"
+      ],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 1,
+      "loadLevel": "Non-Weight Bearing",
+      "conditionClassifications": [
+        "Acute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "b55d530e-18e3-4d5e-8384-2ecd21baf7a4",
+      "name": "Calf Raises",
+      "category": "Strengthening",
+      "purpose": "Restore calf strength for push-off and balance.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Restore calf strength for push-off and balance."
+        },
+        {
+          "step": 2,
+          "instruction": "2 x 10–15 reps."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref15_Rehab_KneePain.txt",
+      "sourceProtocol": "Knee Pain / Patellofemoral / Meniscal / Postural Rehabilitation",
+      "indicationsKeywords": [
+        "subacute"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Restore calf strength for push-off and balance.",
+      "defaultSets": "10–15",
+      "defaultReps": "10–15",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "",
+      "bodyRegions": [
+        "Knee"
+      ],
+      "positions": [],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 1,
+      "loadLevel": "Full Weight Bearing",
+      "conditionClassifications": [
+        "Acute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "90df09cc-7af1-4bbd-a0e2-e59056f73bd2",
+      "name": "Wall Ball Squats",
+      "category": "Functional",
+      "purpose": "Promote VMO control and glute engagement.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Promote VMO control and glute engagement."
+        },
+        {
+          "step": 2,
+          "instruction": "Perform slow squats to 60°, 2 x 10 reps."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref15_Rehab_KneePain.txt",
+      "sourceProtocol": "Knee Pain / Patellofemoral / Meniscal / Postural Rehabilitation",
+      "indicationsKeywords": [
+        "functional / endurance"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Promote VMO control and glute engagement.",
+      "defaultSets": "10",
+      "defaultReps": "10",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "",
+      "bodyRegions": [
+        "Knee"
+      ],
+      "positions": [],
+      "equipmentNeeded": [
+        "Wall"
+      ],
+      "movementPlanes": [],
+      "difficulty": 2,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Subacute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "8b7258a4-50dd-44b4-b08a-29f03a4bcd35",
+      "name": "Single-Leg Balance",
+      "category": "Balance",
+      "purpose": "Train proprioception and lower-extremity alignment.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Train proprioception and lower-extremity alignment."
+        },
+        {
+          "step": 2,
+          "instruction": "Balance 20–30 seconds, 3 reps per side."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref15_Rehab_KneePain.txt",
+      "sourceProtocol": "Knee Pain / Patellofemoral / Meniscal / Postural Rehabilitation",
+      "indicationsKeywords": [
+        "balance training",
+        "functional / endurance",
+        "fall prevention"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Train proprioception and lower-extremity alignment.",
+      "defaultSets": "3",
+      "defaultReps": "3",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "20–30 sec",
+      "bodyRegions": [
+        "Knee"
+      ],
+      "positions": [],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 2,
+      "loadLevel": "Full Weight Bearing",
+      "conditionClassifications": [
+        "Subacute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "43ef9bed-04c5-4028-a997-05b623557f9a",
+      "name": "Lateral Band Walks",
+      "category": "Functional",
+      "purpose": "Strengthen hip abductors and control valgus knee collapse.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Strengthen hip abductors and control valgus knee collapse."
+        },
+        {
+          "step": 2,
+          "instruction": "10–12 steps each direction, 2 rounds."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref15_Rehab_KneePain.txt",
+      "sourceProtocol": "Knee Pain / Patellofemoral / Meniscal / Postural Rehabilitation",
+      "indicationsKeywords": [
+        "functional / endurance"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Strengthen hip abductors and control valgus knee collapse.",
+      "defaultSets": "",
+      "defaultReps": "",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "",
+      "bodyRegions": [
+        "Knee"
+      ],
+      "positions": [],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 2,
+      "loadLevel": "Full Weight Bearing",
+      "conditionClassifications": [
+        "Subacute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "d81b3c1f-3ff3-4d5c-be10-1c36b4311220",
+      "name": "Step-Downs (4–6 Inch Step)",
+      "category": "Functional",
+      "purpose": "Strengthen quads and improve eccentric control.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Strengthen quads and improve eccentric control."
+        },
+        {
+          "step": 2,
+          "instruction": "2 x 10 reps each leg."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref15_Rehab_KneePain.txt",
+      "sourceProtocol": "Knee Pain / Patellofemoral / Meniscal / Postural Rehabilitation",
+      "indicationsKeywords": [
+        "functional / endurance"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Strengthen quads and improve eccentric control.",
+      "defaultSets": "10",
+      "defaultReps": "10",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "",
+      "bodyRegions": [
+        "Knee"
+      ],
+      "positions": [],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 2,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Subacute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "9a433119-5927-4306-9139-de0a8580b1c0",
+      "name": "Bridge with Band (Glute Activation)",
+      "category": "Functional",
+      "purpose": "Improve hip–knee alignment.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Improve hip–knee alignment."
+        },
+        {
+          "step": 2,
+          "instruction": "2 x 10 reps, hold 3 seconds at top."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref15_Rehab_KneePain.txt",
+      "sourceProtocol": "Knee Pain / Patellofemoral / Meniscal / Postural Rehabilitation",
+      "indicationsKeywords": [
+        "functional / endurance"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Improve hip–knee alignment.",
+      "defaultSets": "10",
+      "defaultReps": "10",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "3 sec",
+      "bodyRegions": [
+        "Knee"
+      ],
+      "positions": [],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 2,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Subacute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "5e08b3c8-1e0b-40bf-b1c0-73d2469ab411",
+      "name": "Romanian Deadlift (Stick or Band Feedback)",
+      "category": "ROM",
+      "purpose": "Teach posterior chain engagement with neutral spine.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Teach posterior chain engagement with neutral spine."
+        },
+        {
+          "step": 2,
+          "instruction": "2 x 10 reps."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref15_Rehab_KneePain.txt",
+      "sourceProtocol": "Knee Pain / Patellofemoral / Meniscal / Postural Rehabilitation",
+      "indicationsKeywords": [
+        "functional / endurance"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Teach posterior chain engagement with neutral spine.",
+      "defaultSets": "10",
+      "defaultReps": "10",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "",
+      "bodyRegions": [
+        "Knee"
+      ],
+      "positions": [],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 2,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Subacute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "0926460e-36ba-41ed-857e-e56848e221d9",
+      "name": "Standing Hip Abduction (Band)",
+      "category": "Functional",
+      "purpose": "Strengthen lateral hip stabilizers.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Strengthen lateral hip stabilizers."
+        },
+        {
+          "step": 2,
+          "instruction": "2 x 15 reps per side."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref15_Rehab_KneePain.txt",
+      "sourceProtocol": "Knee Pain / Patellofemoral / Meniscal / Postural Rehabilitation",
+      "indicationsKeywords": [
+        "functional / endurance"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Strengthen lateral hip stabilizers.",
+      "defaultSets": "15",
+      "defaultReps": "15",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "",
+      "bodyRegions": [
+        "Knee"
+      ],
+      "positions": [
+        "Standing"
+      ],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 2,
+      "loadLevel": "Full Weight Bearing",
+      "conditionClassifications": [
+        "Subacute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "3e0ad7ee-37ac-4abd-9c94-d64cb50293c9",
+      "name": "Lateral Step-Over or Side Step",
+      "category": "Functional",
+      "purpose": "Enhance agility and coordination.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Enhance agility and coordination."
+        },
+        {
+          "step": 2,
+          "instruction": "10–15 steps each direction, 2 rounds."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref15_Rehab_KneePain.txt",
+      "sourceProtocol": "Knee Pain / Patellofemoral / Meniscal / Postural Rehabilitation",
+      "indicationsKeywords": [
+        "return to activity / dynamic control"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Enhance agility and coordination.",
+      "defaultSets": "",
+      "defaultReps": "",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "",
+      "bodyRegions": [
+        "Knee"
+      ],
+      "positions": [],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 2,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Subacute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "c32b40d2-1c06-4ce5-8257-bd62f3bf9c1e",
+      "name": "Split Squat / Lunge",
+      "category": "Functional",
+      "purpose": "Build functional leg strength.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Build functional leg strength."
+        },
+        {
+          "step": 2,
+          "instruction": "2 x 10 reps each leg; keep front knee aligned over ankle."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref15_Rehab_KneePain.txt",
+      "sourceProtocol": "Knee Pain / Patellofemoral / Meniscal / Postural Rehabilitation",
+      "indicationsKeywords": [
+        "return to activity / dynamic control"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Build functional leg strength.",
+      "defaultSets": "10",
+      "defaultReps": "10",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "",
+      "bodyRegions": [
+        "Knee"
+      ],
+      "positions": [],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 2,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Subacute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "e62e93d9-3341-4b48-9718-95e55f4cd3e0",
+      "name": "Clock Reaches",
+      "category": "Functional",
+      "purpose": "Train multi-plane stability.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Train multi-plane stability."
+        },
+        {
+          "step": 2,
+          "instruction": "Stand on one leg, reach other foot like clock points (12–3–6–9); 1–2 rounds."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref15_Rehab_KneePain.txt",
+      "sourceProtocol": "Knee Pain / Patellofemoral / Meniscal / Postural Rehabilitation",
+      "indicationsKeywords": [
+        "return to activity / dynamic control"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Train multi-plane stability.",
+      "defaultSets": "",
+      "defaultReps": "",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "",
+      "bodyRegions": [
+        "Knee"
+      ],
+      "positions": [
+        "Standing"
+      ],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 2,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Subacute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "e5451570-f63f-43a8-be4e-87f6b34a8d3b",
+      "name": "Wall Hops or Line Hops",
+      "category": "Plyometric",
+      "purpose": "Light plyometric return; test readiness.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Light plyometric return; test readiness."
+        },
+        {
+          "step": 2,
+          "instruction": "10–15 seconds, 2–3 rounds, pain-free only."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref15_Rehab_KneePain.txt",
+      "sourceProtocol": "Knee Pain / Patellofemoral / Meniscal / Postural Rehabilitation",
+      "indicationsKeywords": [
+        "return to activity / dynamic control"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Light plyometric return; test readiness.",
+      "defaultSets": "",
+      "defaultReps": "",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "10–15 sec",
+      "bodyRegions": [
+        "Knee"
+      ],
+      "positions": [],
+      "equipmentNeeded": [
+        "Wall"
+      ],
+      "movementPlanes": [],
+      "difficulty": 2,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Subacute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "73697691-6565-40dd-adcf-2fecc4baed54",
+      "name": "Foam Roller Quads / IT Band",
+      "category": "Functional",
+      "purpose": "Maintain tissue mobility and reduce tension.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Maintain tissue mobility and reduce tension."
+        },
+        {
+          "step": 2,
+          "instruction": "30–45 seconds per area."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref15_Rehab_KneePain.txt",
+      "sourceProtocol": "Knee Pain / Patellofemoral / Meniscal / Postural Rehabilitation",
+      "indicationsKeywords": [
+        "return to activity / dynamic control"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Maintain tissue mobility and reduce tension.",
+      "defaultSets": "",
+      "defaultReps": "",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "30–45 sec",
+      "bodyRegions": [
+        "Knee"
+      ],
+      "positions": [],
+      "equipmentNeeded": [
+        "Foam pad"
+      ],
+      "movementPlanes": [],
+      "difficulty": 3,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Subacute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "11cdcdc4-35f7-4dc1-a301-6c1c8b2bd117",
+      "name": "Dynamic Lunge with Rotation",
+      "category": "Functional",
+      "purpose": "Integrate trunk and hip rotation under control.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Integrate trunk and hip rotation under control."
+        },
+        {
+          "step": 2,
+          "instruction": "2 x 10 reps per side."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref15_Rehab_KneePain.txt",
+      "sourceProtocol": "Knee Pain / Patellofemoral / Meniscal / Postural Rehabilitation",
+      "indicationsKeywords": [
+        "return to activity / dynamic control"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Integrate trunk and hip rotation under control.",
+      "defaultSets": "10",
+      "defaultReps": "10",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "",
+      "bodyRegions": [
+        "Knee"
+      ],
+      "positions": [],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 2,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Subacute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "06031257-a590-44a6-bc95-0498d4a92cc0",
+      "name": "Stair Training or Incline Walking",
+      "category": "Functional",
+      "purpose": "Reinforce full gait and concentric control.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Reinforce full gait and concentric control."
+        },
+        {
+          "step": 2,
+          "instruction": "3–5 minutes daily as tolerated."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref15_Rehab_KneePain.txt",
+      "sourceProtocol": "Knee Pain / Patellofemoral / Meniscal / Postural Rehabilitation",
+      "indicationsKeywords": [
+        "return to activity / dynamic control"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Reinforce full gait and concentric control.",
+      "defaultSets": "",
+      "defaultReps": "",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "3–5 min",
+      "bodyRegions": [
+        "Knee"
+      ],
+      "positions": [],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 2,
+      "loadLevel": "Full Weight Bearing",
+      "conditionClassifications": [
+        "Subacute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "c8d3a9ef-c6bc-4321-8308-1ea57162fefc",
+      "name": "Wall Slides with Band",
+      "category": "Functional",
+      "purpose": "Maintain VMO activation and hip control.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Maintain VMO activation and hip control."
+        },
+        {
+          "step": 2,
+          "instruction": "10 slow reps, 2 sets."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref15_Rehab_KneePain.txt",
+      "sourceProtocol": "Knee Pain / Patellofemoral / Meniscal / Postural Rehabilitation",
+      "indicationsKeywords": [
+        "return to activity / dynamic control"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Maintain VMO activation and hip control.",
+      "defaultSets": "2",
+      "defaultReps": "",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "",
+      "bodyRegions": [
+        "Knee"
+      ],
+      "positions": [],
+      "equipmentNeeded": [
+        "Wall"
+      ],
+      "movementPlanes": [],
+      "difficulty": 2,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Subacute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "3ad04d61-be0e-45d1-8fad-fd30900352a0",
+      "name": "Single-Leg Mini Squats",
+      "category": "Functional",
+      "purpose": "Continue dynamic control work.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Continue dynamic control work."
+        },
+        {
+          "step": 2,
+          "instruction": "2 x 10 reps per side."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref15_Rehab_KneePain.txt",
+      "sourceProtocol": "Knee Pain / Patellofemoral / Meniscal / Postural Rehabilitation",
+      "indicationsKeywords": [
+        "return to activity / dynamic control"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Continue dynamic control work.",
+      "defaultSets": "10",
+      "defaultReps": "10",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "",
+      "bodyRegions": [
+        "Knee"
+      ],
+      "positions": [],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 2,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Subacute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "07bd8d31-0a32-491a-83fc-6c060f201211",
+      "name": "Postural Reset (Standing Neutral Check)",
+      "category": "Functional",
+      "purpose": "Maintain lower kinetic chain alignment.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Maintain lower kinetic chain alignment."
+        },
+        {
+          "step": 2,
+          "instruction": "5 deep breaths, re-center pelvis and knees, 2–3x/day."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref15_Rehab_KneePain.txt",
+      "sourceProtocol": "Knee Pain / Patellofemoral / Meniscal / Postural Rehabilitation",
+      "indicationsKeywords": [
+        "return to activity / dynamic control"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Maintain lower kinetic chain alignment.",
+      "defaultSets": "",
+      "defaultReps": "",
+      "defaultHold": "",
+      "defaultFrequency": "2–3x/day",
+      "defaultDuration": "",
+      "bodyRegions": [
+        "Knee"
+      ],
+      "positions": [
+        "Standing"
+      ],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 2,
+      "loadLevel": "Full Weight Bearing",
+      "conditionClassifications": [
+        "Subacute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "1bc9cd43-18ca-40a7-b553-0d8bc8b477f0",
+      "name": "Regular Mobility Routine",
+      "category": "Functional",
+      "purpose": "",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Hamstring, quad, calf, and hip flexor stretches 1–2x/day."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref15_Rehab_KneePain.txt",
+      "sourceProtocol": "Knee Pain / Patellofemoral / Meniscal / Postural Rehabilitation",
+      "indicationsKeywords": [
+        "return to activity / dynamic control"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "",
+      "defaultSets": "",
+      "defaultReps": "",
+      "defaultHold": "",
+      "defaultFrequency": "1–2x/day",
+      "defaultDuration": "",
+      "bodyRegions": [
+        "Knee"
+      ],
+      "positions": [],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 2,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Subacute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    }
+  ]
+}

@@ -1,0 +1,1166 @@
+{
+  "protocol_ref": "refunknown",
+  "protocol_name": "Core Endurance / Functional Return Rehabilitation",
+  "source_file": "SOAPB_Ref32_Rehab_CoreEndurance_FunctionalReturn.txt",
+  "version": "1.0.0",
+  "last_updated": "2025-10-21T16:08:07.580892",
+  "schema_version": "1.0",
+  "phases": 4,
+  "total_exercises": 24,
+  "exercises": [
+    {
+      "exerciseID": "c5c78981-3cf2-4b96-847f-b63193c0dce3",
+      "name": "Abdominal Bracing",
+      "category": "Functional",
+      "purpose": "Activate deep stabilizers (TA, multifidi).",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Activate deep stabilizers (TA, multifidi)."
+        },
+        {
+          "step": 2,
+          "instruction": "Draw navel toward spine; hold 5 seconds, 2 x 10 reps."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref32_Rehab_CoreEndurance_FunctionalReturn.txt",
+      "sourceProtocol": "Core Endurance / Functional Return Rehabilitation",
+      "indicationsKeywords": [
+        "stabilization & motor control"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Activate deep stabilizers (TA, multifidi).",
+      "defaultSets": "10",
+      "defaultReps": "10",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "5 sec",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 2,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Subacute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "be6737cb-63db-4a32-a89c-769450396638",
+      "name": "Pelvic Tilts",
+      "category": "Functional",
+      "purpose": "Improve lumbar control and proprioception.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Improve lumbar control and proprioception."
+        },
+        {
+          "step": 2,
+          "instruction": "2 x 10 slow reps."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref32_Rehab_CoreEndurance_FunctionalReturn.txt",
+      "sourceProtocol": "Core Endurance / Functional Return Rehabilitation",
+      "indicationsKeywords": [
+        "stabilization & motor control"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Improve lumbar control and proprioception.",
+      "defaultSets": "",
+      "defaultReps": "",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 2,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Subacute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "6798714a-f348-49ef-a783-28066a30b726",
+      "name": "Glute Bridge",
+      "category": "Functional",
+      "purpose": "Strengthen posterior chain.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Strengthen posterior chain."
+        },
+        {
+          "step": 2,
+          "instruction": "Lift hips, hold 3–5 seconds; 2 x 10 reps."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref32_Rehab_CoreEndurance_FunctionalReturn.txt",
+      "sourceProtocol": "Core Endurance / Functional Return Rehabilitation",
+      "indicationsKeywords": [
+        "stabilization & motor control"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Strengthen posterior chain.",
+      "defaultSets": "10",
+      "defaultReps": "10",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "3–5 sec",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 2,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Subacute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "7fd90e57-cda2-4334-a042-39e06c90a707",
+      "name": "Bird-Dog",
+      "category": "Functional",
+      "purpose": "Develop cross-pattern control.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Develop cross-pattern control."
+        },
+        {
+          "step": 2,
+          "instruction": "Opposite arm/leg lift; hold 3 seconds; 2 x 10 reps."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref32_Rehab_CoreEndurance_FunctionalReturn.txt",
+      "sourceProtocol": "Core Endurance / Functional Return Rehabilitation",
+      "indicationsKeywords": [
+        "stabilization & motor control"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Develop cross-pattern control.",
+      "defaultSets": "10",
+      "defaultReps": "10",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "3 sec",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [
+        "Seated"
+      ],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 2,
+      "loadLevel": "Non-Weight Bearing",
+      "conditionClassifications": [
+        "Subacute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "dd6aeb80-bdf2-419d-b67d-5dcf725df618",
+      "name": "Side Plank (Modified or Full)",
+      "category": "Functional",
+      "purpose": "Strengthen obliques and lateral stabilizers.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Strengthen obliques and lateral stabilizers."
+        },
+        {
+          "step": 2,
+          "instruction": "Hold 10–20 seconds; 2 reps per side."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref32_Rehab_CoreEndurance_FunctionalReturn.txt",
+      "sourceProtocol": "Core Endurance / Functional Return Rehabilitation",
+      "indicationsKeywords": [
+        "stabilization & motor control"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Strengthen obliques and lateral stabilizers.",
+      "defaultSets": "2",
+      "defaultReps": "2",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "10–20 sec",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 2,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Subacute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "cb6a7a58-c092-4cc9-89b4-019092b411c2",
+      "name": "McGill Curl-Up",
+      "category": "Functional",
+      "purpose": "Safe anterior core activation without lumbar flexion.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Safe anterior core activation without lumbar flexion."
+        },
+        {
+          "step": 2,
+          "instruction": "10 reps, 3–5 sec hold."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref32_Rehab_CoreEndurance_FunctionalReturn.txt",
+      "sourceProtocol": "Core Endurance / Functional Return Rehabilitation",
+      "indicationsKeywords": [
+        "stabilization & motor control"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Safe anterior core activation without lumbar flexion.",
+      "defaultSets": "10",
+      "defaultReps": "10",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "3–5 sec hold",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 2,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Subacute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "5655cc46-02e9-4a6d-b1c1-62091181a10b",
+      "name": "McGill Big 3 Circuit",
+      "category": "Functional",
+      "purpose": "",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Curl-Up → Side Plank → Bird-Dog."
+        },
+        {
+          "step": 2,
+          "instruction": "Hold each 10 seconds, 3–5 rounds."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref32_Rehab_CoreEndurance_FunctionalReturn.txt",
+      "sourceProtocol": "Core Endurance / Functional Return Rehabilitation",
+      "indicationsKeywords": [
+        "endurance & integration"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "",
+      "defaultSets": "",
+      "defaultReps": "",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "10 sec",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 2,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Subacute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "cb20ca27-6c58-4d22-a39c-c8e0c79b4551",
+      "name": "Bridge March",
+      "category": "Functional",
+      "purpose": "Train anti-rotation control.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Train anti-rotation control."
+        },
+        {
+          "step": 2,
+          "instruction": "2 x 10 alternating legs."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref32_Rehab_CoreEndurance_FunctionalReturn.txt",
+      "sourceProtocol": "Core Endurance / Functional Return Rehabilitation",
+      "indicationsKeywords": [
+        "endurance & integration"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Train anti-rotation control.",
+      "defaultSets": "",
+      "defaultReps": "",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 2,
+      "loadLevel": "Full Weight Bearing",
+      "conditionClassifications": [
+        "Subacute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "32f75a29-f44f-48c7-bf5c-515ca58280ca",
+      "name": "Dead Bug",
+      "category": "Functional",
+      "purpose": "Limb control with stable spine.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Limb control with stable spine."
+        },
+        {
+          "step": 2,
+          "instruction": "2 x 10 reps."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref32_Rehab_CoreEndurance_FunctionalReturn.txt",
+      "sourceProtocol": "Core Endurance / Functional Return Rehabilitation",
+      "indicationsKeywords": [
+        "endurance & integration"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Limb control with stable spine.",
+      "defaultSets": "10",
+      "defaultReps": "10",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 2,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Subacute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "27ca0c3f-2d03-4b8f-8bc3-67ee4cf4dc1f",
+      "name": "Plank (Forearm or Full)",
+      "category": "Functional",
+      "purpose": "Endurance-based stability.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Endurance-based stability."
+        },
+        {
+          "step": 2,
+          "instruction": "Hold 15–30 seconds, 2–3 reps."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref32_Rehab_CoreEndurance_FunctionalReturn.txt",
+      "sourceProtocol": "Core Endurance / Functional Return Rehabilitation",
+      "indicationsKeywords": [
+        "endurance & integration"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Endurance-based stability.",
+      "defaultSets": "2–3",
+      "defaultReps": "2–3",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "15–30 sec",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 2,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Subacute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "a1bdb87a-abef-4053-9d1c-8ec2ac54af5f",
+      "name": "Standing Hip Hinge",
+      "category": "Functional",
+      "purpose": "Train proper load transfer and posterior chain activation.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Train proper load transfer and posterior chain activation."
+        },
+        {
+          "step": 2,
+          "instruction": "2 x 10 reps."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref32_Rehab_CoreEndurance_FunctionalReturn.txt",
+      "sourceProtocol": "Core Endurance / Functional Return Rehabilitation",
+      "indicationsKeywords": [
+        "endurance & integration"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Train proper load transfer and posterior chain activation.",
+      "defaultSets": "10",
+      "defaultReps": "10",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [
+        "Standing"
+      ],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 2,
+      "loadLevel": "Full Weight Bearing",
+      "conditionClassifications": [
+        "Subacute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "a1eee0ca-7458-4bfa-bfee-d06ac3e04dcd",
+      "name": "Wall Squats",
+      "category": "Functional",
+      "purpose": "Maintain alignment under compression.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Maintain alignment under compression."
+        },
+        {
+          "step": 2,
+          "instruction": "Hold 10 seconds; 10 reps."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref32_Rehab_CoreEndurance_FunctionalReturn.txt",
+      "sourceProtocol": "Core Endurance / Functional Return Rehabilitation",
+      "indicationsKeywords": [
+        "endurance & integration"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Maintain alignment under compression.",
+      "defaultSets": "10",
+      "defaultReps": "10",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "10 sec",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [],
+      "equipmentNeeded": [
+        "Wall"
+      ],
+      "movementPlanes": [],
+      "difficulty": 2,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Subacute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "0b0deb24-b8e9-4fdf-9278-90a2024f54ac",
+      "name": "Pallof Press (Anti-Rotation)",
+      "category": "Functional",
+      "purpose": "Train rotational stability.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Train rotational stability."
+        },
+        {
+          "step": 2,
+          "instruction": "Hold 3 seconds, 2 x 10 reps per side."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref32_Rehab_CoreEndurance_FunctionalReturn.txt",
+      "sourceProtocol": "Core Endurance / Functional Return Rehabilitation",
+      "indicationsKeywords": [
+        "functional strength & movement control"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Train rotational stability.",
+      "defaultSets": "10",
+      "defaultReps": "10",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "3 sec",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 2,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Subacute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "2dfe1e03-a257-45f4-a984-85642f3471a3",
+      "name": "Farmer’s Carry",
+      "category": "Functional",
+      "purpose": "Reinforce upright trunk endurance.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Reinforce upright trunk endurance."
+        },
+        {
+          "step": 2,
+          "instruction": "20–30 ft carry, 2–3 rounds."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref32_Rehab_CoreEndurance_FunctionalReturn.txt",
+      "sourceProtocol": "Core Endurance / Functional Return Rehabilitation",
+      "indicationsKeywords": [
+        "functional strength & movement control"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Reinforce upright trunk endurance.",
+      "defaultSets": "",
+      "defaultReps": "",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 2,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Subacute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "b68ebcd1-ca06-4f94-8434-0249138f6666",
+      "name": "Single-Leg Balance with Reach",
+      "category": "Balance",
+      "purpose": "Combine hip and core control.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Combine hip and core control."
+        },
+        {
+          "step": 2,
+          "instruction": "10 reps each side."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref32_Rehab_CoreEndurance_FunctionalReturn.txt",
+      "sourceProtocol": "Core Endurance / Functional Return Rehabilitation",
+      "indicationsKeywords": [
+        "functional strength & movement control",
+        "fall prevention",
+        "balance training"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Combine hip and core control.",
+      "defaultSets": "10",
+      "defaultReps": "10",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 2,
+      "loadLevel": "Full Weight Bearing",
+      "conditionClassifications": [
+        "Subacute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "912ab21e-2549-45ad-bd10-d03e75c5574a",
+      "name": "Lunge with Rotation",
+      "category": "Functional",
+      "purpose": "Train controlled trunk rotation and hip mobility.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Train controlled trunk rotation and hip mobility."
+        },
+        {
+          "step": 2,
+          "instruction": "2 x 10 reps."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref32_Rehab_CoreEndurance_FunctionalReturn.txt",
+      "sourceProtocol": "Core Endurance / Functional Return Rehabilitation",
+      "indicationsKeywords": [
+        "functional strength & movement control"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Train controlled trunk rotation and hip mobility.",
+      "defaultSets": "10",
+      "defaultReps": "10",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 2,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Subacute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "eb76ad4b-14f0-4216-8408-2d56eb2f9da7",
+      "name": "Standing Cable Row with Core Brace",
+      "category": "Functional",
+      "purpose": "Integrate scapular and trunk control.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Integrate scapular and trunk control."
+        },
+        {
+          "step": 2,
+          "instruction": "2 x 12 reps."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref32_Rehab_CoreEndurance_FunctionalReturn.txt",
+      "sourceProtocol": "Core Endurance / Functional Return Rehabilitation",
+      "indicationsKeywords": [
+        "functional strength & movement control"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Integrate scapular and trunk control.",
+      "defaultSets": "12",
+      "defaultReps": "12",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [
+        "Standing"
+      ],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 2,
+      "loadLevel": "Full Weight Bearing",
+      "conditionClassifications": [
+        "Subacute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "37401090-1bf2-4809-84cf-86b05abb92f2",
+      "name": "Dynamic Lateral Step with Band Resistance",
+      "category": "Balance",
+      "purpose": "Strengthen glute med and anti-valgus control.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Strengthen glute med and anti-valgus control."
+        },
+        {
+          "step": 2,
+          "instruction": "10–12 steps each way, 2 rounds."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref32_Rehab_CoreEndurance_FunctionalReturn.txt",
+      "sourceProtocol": "Core Endurance / Functional Return Rehabilitation",
+      "indicationsKeywords": [
+        "functional strength & movement control",
+        "fall prevention",
+        "balance training"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Strengthen glute med and anti-valgus control.",
+      "defaultSets": "",
+      "defaultReps": "",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 2,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Subacute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "2676f27d-65c4-43be-b35a-0d2d9483d7f1",
+      "name": "Plank Variations (Shoulder Tap / Knee Drive)",
+      "category": "Functional",
+      "purpose": "Challenge dynamic stability.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Challenge dynamic stability."
+        },
+        {
+          "step": 2,
+          "instruction": "10 reps each variant."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref32_Rehab_CoreEndurance_FunctionalReturn.txt",
+      "sourceProtocol": "Core Endurance / Functional Return Rehabilitation",
+      "indicationsKeywords": [
+        "performance & maintenance"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Challenge dynamic stability.",
+      "defaultSets": "10",
+      "defaultReps": "10",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 3,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Chronic"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "b6b8f08e-a2bc-4923-a5b8-30d069e2fd7a",
+      "name": "Bridge–Bird-Dog Combo",
+      "category": "Functional",
+      "purpose": "Posterior chain integration.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Posterior chain integration."
+        },
+        {
+          "step": 2,
+          "instruction": "10 bridges → 10 bird-dogs → rest → repeat 3 rounds."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref32_Rehab_CoreEndurance_FunctionalReturn.txt",
+      "sourceProtocol": "Core Endurance / Functional Return Rehabilitation",
+      "indicationsKeywords": [
+        "performance & maintenance"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Posterior chain integration.",
+      "defaultSets": "",
+      "defaultReps": "",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 3,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Chronic"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "eb44d270-f4a2-45d5-a2dd-149072ed1b7f",
+      "name": "Functional Lift Practice (Hip Hinge → Squat → Lunge)",
+      "category": "Functional",
+      "purpose": "Teach safe mechanics for lifting and work tasks.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Teach safe mechanics for lifting and work tasks."
+        },
+        {
+          "step": 2,
+          "instruction": "10 controlled reps each pattern."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref32_Rehab_CoreEndurance_FunctionalReturn.txt",
+      "sourceProtocol": "Core Endurance / Functional Return Rehabilitation",
+      "indicationsKeywords": [
+        "performance & maintenance"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Teach safe mechanics for lifting and work tasks.",
+      "defaultSets": "",
+      "defaultReps": "",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 3,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Chronic"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "3b369a70-775b-4ae6-a844-6370f2726f51",
+      "name": "Standing Postural Reset Routine",
+      "category": "Functional",
+      "purpose": "",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Chin tuck → scapular set → abdominal brace → glute engagement → deep breath."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref32_Rehab_CoreEndurance_FunctionalReturn.txt",
+      "sourceProtocol": "Core Endurance / Functional Return Rehabilitation",
+      "indicationsKeywords": [
+        "performance & maintenance"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "",
+      "defaultSets": "",
+      "defaultReps": "",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [
+        "Standing"
+      ],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 3,
+      "loadLevel": "Full Weight Bearing",
+      "conditionClassifications": [
+        "Chronic"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "8b9f7b7b-6859-4970-88ee-eab07d744735",
+      "name": "Walking Program / Step Count Goal",
+      "category": "Functional",
+      "purpose": "",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Gradually increase endurance toward 6–10k steps daily."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref32_Rehab_CoreEndurance_FunctionalReturn.txt",
+      "sourceProtocol": "Core Endurance / Functional Return Rehabilitation",
+      "indicationsKeywords": [
+        "performance & maintenance"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "",
+      "defaultSets": "",
+      "defaultReps": "",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 3,
+      "loadLevel": "Full Weight Bearing",
+      "conditionClassifications": [
+        "Chronic"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "5bd96c83-59b6-4699-8d32-0224ab288416",
+      "name": "Stretch Routine",
+      "category": "ROM",
+      "purpose": "",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Hip flexor, hamstring, thoracic rotation, and lateral stretch daily."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref32_Rehab_CoreEndurance_FunctionalReturn.txt",
+      "sourceProtocol": "Core Endurance / Functional Return Rehabilitation",
+      "indicationsKeywords": [
+        "performance & maintenance"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "",
+      "defaultSets": "",
+      "defaultReps": "",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 3,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Chronic"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    }
+  ]
+}

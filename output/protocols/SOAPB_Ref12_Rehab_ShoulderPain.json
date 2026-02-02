@@ -1,0 +1,1752 @@
+{
+  "protocol_ref": "refunknown",
+  "protocol_name": "Shoulder Pain / Rotator Cuff / Scapular Dysfunction Rehabilitation",
+  "source_file": "SOAPB_Ref12_Rehab_ShoulderPain.txt",
+  "version": "1.0.0",
+  "last_updated": "2025-10-21T16:08:07.565046",
+  "schema_version": "1.0",
+  "phases": 4,
+  "total_exercises": 35,
+  "exercises": [
+    {
+      "exerciseID": "7843a50b-7ba7-4344-8d92-ad6213635b58",
+      "name": "Pendulum Exercises (Codman’s)",
+      "category": "Functional",
+      "purpose": "Passive motion to maintain capsule mobility and circulation.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Passive motion to maintain capsule mobility and circulation."
+        },
+        {
+          "step": 2,
+          "instruction": "Lean forward, let arm dangle, gently swing in small circles or side-to-side."
+        },
+        {
+          "step": 3,
+          "instruction": "1–2 minutes each direction, several times daily."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref12_Rehab_ShoulderPain.txt",
+      "sourceProtocol": "Shoulder Pain / Rotator Cuff / Scapular Dysfunction Rehabilitation",
+      "indicationsKeywords": [
+        "acute"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Passive motion to maintain capsule mobility and circulation.",
+      "defaultSets": "",
+      "defaultReps": "",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "1–2 min",
+      "bodyRegions": [
+        "Shoulder"
+      ],
+      "positions": [],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 1,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Acute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "f5bd5c12-70b8-4889-a698-cac44311e446",
+      "name": "Scapular Retraction (Seated or Standing)",
+      "category": "Functional",
+      "purpose": "Restore postural control and unload the rotator cuff.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Restore postural control and unload the rotator cuff."
+        },
+        {
+          "step": 2,
+          "instruction": "Pull shoulder blades together, hold 5 seconds; 2 x 10 reps."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref12_Rehab_ShoulderPain.txt",
+      "sourceProtocol": "Shoulder Pain / Rotator Cuff / Scapular Dysfunction Rehabilitation",
+      "indicationsKeywords": [
+        "acute"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Restore postural control and unload the rotator cuff.",
+      "defaultSets": "10",
+      "defaultReps": "10",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "5 sec",
+      "bodyRegions": [
+        "Shoulder"
+      ],
+      "positions": [
+        "Seated",
+        "Standing"
+      ],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 1,
+      "loadLevel": "Non-Weight Bearing",
+      "conditionClassifications": [
+        "Acute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "9740e83e-f470-4736-b939-fa325f2f0448",
+      "name": "Wall-Assisted Flexion (Pain-Free Range)",
+      "category": "ROM",
+      "purpose": "Maintain active ROM without impingement.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Maintain active ROM without impingement."
+        },
+        {
+          "step": 2,
+          "instruction": "Use fingers to “walk” arm up wall; stop before pain."
+        },
+        {
+          "step": 3,
+          "instruction": "2 x 10 reps."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref12_Rehab_ShoulderPain.txt",
+      "sourceProtocol": "Shoulder Pain / Rotator Cuff / Scapular Dysfunction Rehabilitation",
+      "indicationsKeywords": [
+        "acute"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Maintain active ROM without impingement.",
+      "defaultSets": "10",
+      "defaultReps": "10",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "",
+      "bodyRegions": [
+        "Shoulder"
+      ],
+      "positions": [],
+      "equipmentNeeded": [
+        "Wall"
+      ],
+      "movementPlanes": [],
+      "difficulty": 1,
+      "loadLevel": "Full Weight Bearing",
+      "conditionClassifications": [
+        "Acute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "2506dec3-787b-4769-a81b-4ae9dab599a6",
+      "name": "External Rotation Isometric (Neutral Position)",
+      "category": "Functional",
+      "purpose": "Activate rotator cuff gently without joint strain.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Activate rotator cuff gently without joint strain."
+        },
+        {
+          "step": 2,
+          "instruction": "Elbow at 90°, press hand into wall or towel outward; hold 5 seconds."
+        },
+        {
+          "step": 3,
+          "instruction": "10 reps, 2 sets."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref12_Rehab_ShoulderPain.txt",
+      "sourceProtocol": "Shoulder Pain / Rotator Cuff / Scapular Dysfunction Rehabilitation",
+      "indicationsKeywords": [
+        "acute"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Activate rotator cuff gently without joint strain.",
+      "defaultSets": "10",
+      "defaultReps": "10",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "5 sec",
+      "bodyRegions": [
+        "Shoulder"
+      ],
+      "positions": [
+        "Seated"
+      ],
+      "equipmentNeeded": [
+        "Wall"
+      ],
+      "movementPlanes": [],
+      "difficulty": 1,
+      "loadLevel": "Non-Weight Bearing",
+      "conditionClassifications": [
+        "Acute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "2440d765-f639-4611-a554-ef1d0444208d",
+      "name": "Internal Rotation Isometric (Neutral)",
+      "category": "Functional",
+      "purpose": "Balanced cuff activation.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Balanced cuff activation."
+        },
+        {
+          "step": 2,
+          "instruction": "Press palm inward into wall; hold 5 seconds."
+        },
+        {
+          "step": 3,
+          "instruction": "10 reps, 2 sets."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref12_Rehab_ShoulderPain.txt",
+      "sourceProtocol": "Shoulder Pain / Rotator Cuff / Scapular Dysfunction Rehabilitation",
+      "indicationsKeywords": [
+        "acute"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Balanced cuff activation.",
+      "defaultSets": "10",
+      "defaultReps": "10",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "5 sec",
+      "bodyRegions": [
+        "Shoulder"
+      ],
+      "positions": [],
+      "equipmentNeeded": [
+        "Wall"
+      ],
+      "movementPlanes": [],
+      "difficulty": 1,
+      "loadLevel": "Full Weight Bearing",
+      "conditionClassifications": [
+        "Acute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "662f601e-78a8-4931-81de-3ff9e28ca708",
+      "name": "Posterior Shoulder Capsule Stretch (Cross-Body Stretch)",
+      "category": "ROM",
+      "purpose": "Reduce posterior tightness contributing to impingement.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Reduce posterior tightness contributing to impingement."
+        },
+        {
+          "step": 2,
+          "instruction": "Hold 20 seconds, 2–3 reps."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref12_Rehab_ShoulderPain.txt",
+      "sourceProtocol": "Shoulder Pain / Rotator Cuff / Scapular Dysfunction Rehabilitation",
+      "indicationsKeywords": [
+        "acute"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Reduce posterior tightness contributing to impingement.",
+      "defaultSets": "2–3",
+      "defaultReps": "2–3",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "20 sec",
+      "bodyRegions": [
+        "Shoulder"
+      ],
+      "positions": [],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 1,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Acute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "986bc3a3-37ad-4ef4-9128-5ba5d3966522",
+      "name": "Upper Trap and Levator Scapulae Stretch",
+      "category": "ROM",
+      "purpose": "Reduce compensatory muscle tension.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Reduce compensatory muscle tension."
+        },
+        {
+          "step": 2,
+          "instruction": "Hold 20 seconds, 2 reps per side."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref12_Rehab_ShoulderPain.txt",
+      "sourceProtocol": "Shoulder Pain / Rotator Cuff / Scapular Dysfunction Rehabilitation",
+      "indicationsKeywords": [
+        "acute"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Reduce compensatory muscle tension.",
+      "defaultSets": "2",
+      "defaultReps": "2",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "20 sec",
+      "bodyRegions": [
+        "Shoulder"
+      ],
+      "positions": [],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 1,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Acute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "3db9298b-5b93-4c55-b314-50c4ceb19fcb",
+      "name": "Theraband External Rotation (Elbow at Side)",
+      "category": "Strengthening",
+      "purpose": "Strengthen infraspinatus/teres minor; core cuff stability.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Strengthen infraspinatus/teres minor; core cuff stability."
+        },
+        {
+          "step": 2,
+          "instruction": "Light resistance band, 2 x 15 reps."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref12_Rehab_ShoulderPain.txt",
+      "sourceProtocol": "Shoulder Pain / Rotator Cuff / Scapular Dysfunction Rehabilitation",
+      "indicationsKeywords": [
+        "subacute"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Strengthen infraspinatus/teres minor; core cuff stability.",
+      "defaultSets": "15",
+      "defaultReps": "15",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "",
+      "bodyRegions": [
+        "Shoulder"
+      ],
+      "positions": [],
+      "equipmentNeeded": [
+        "Resistance band"
+      ],
+      "movementPlanes": [],
+      "difficulty": 1,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Acute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "12e76296-daf5-4671-9446-52053843688f",
+      "name": "Theraband Internal Rotation",
+      "category": "Strengthening",
+      "purpose": "Strengthen subscapularis and anterior cuff.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Strengthen subscapularis and anterior cuff."
+        },
+        {
+          "step": 2,
+          "instruction": "2 x 15 reps, moderate pace."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref12_Rehab_ShoulderPain.txt",
+      "sourceProtocol": "Shoulder Pain / Rotator Cuff / Scapular Dysfunction Rehabilitation",
+      "indicationsKeywords": [
+        "subacute"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Strengthen subscapularis and anterior cuff.",
+      "defaultSets": "15",
+      "defaultReps": "15",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "",
+      "bodyRegions": [
+        "Shoulder"
+      ],
+      "positions": [],
+      "equipmentNeeded": [
+        "Resistance band"
+      ],
+      "movementPlanes": [],
+      "difficulty": 1,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Acute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "0d7753ca-2f1b-420b-8f76-e2640ef4c524",
+      "name": "Scaption with Light Dumbbell (Thumbs Up)",
+      "category": "Functional",
+      "purpose": "Train supraspinatus and deltoid synergy in safe plane.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Train supraspinatus and deltoid synergy in safe plane."
+        },
+        {
+          "step": 2,
+          "instruction": "Lift to shoulder height; 2 x 10 reps."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref12_Rehab_ShoulderPain.txt",
+      "sourceProtocol": "Shoulder Pain / Rotator Cuff / Scapular Dysfunction Rehabilitation",
+      "indicationsKeywords": [
+        "subacute"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Train supraspinatus and deltoid synergy in safe plane.",
+      "defaultSets": "10",
+      "defaultReps": "10",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "",
+      "bodyRegions": [
+        "Shoulder"
+      ],
+      "positions": [],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 1,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Acute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "39726fe9-9568-4e09-a2de-3984d712554d",
+      "name": "Prone Row to External Rotation",
+      "category": "Functional",
+      "purpose": "Build scapular and posterior cuff coordination.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Build scapular and posterior cuff coordination."
+        },
+        {
+          "step": 2,
+          "instruction": "2 x 10 reps with light weights or no resistance."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref12_Rehab_ShoulderPain.txt",
+      "sourceProtocol": "Shoulder Pain / Rotator Cuff / Scapular Dysfunction Rehabilitation",
+      "indicationsKeywords": [
+        "subacute"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Build scapular and posterior cuff coordination.",
+      "defaultSets": "10",
+      "defaultReps": "10",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "",
+      "bodyRegions": [
+        "Shoulder"
+      ],
+      "positions": [
+        "Supine"
+      ],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 1,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Acute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "1ef15cfa-97c7-47b9-b34e-c24fcc8806f6",
+      "name": "Serratus Punches (Supine or Standing)",
+      "category": "Functional",
+      "purpose": "Activate serratus anterior for scapular upward rotation.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Activate serratus anterior for scapular upward rotation."
+        },
+        {
+          "step": 2,
+          "instruction": "2 x 15 reps."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref12_Rehab_ShoulderPain.txt",
+      "sourceProtocol": "Shoulder Pain / Rotator Cuff / Scapular Dysfunction Rehabilitation",
+      "indicationsKeywords": [
+        "subacute"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Activate serratus anterior for scapular upward rotation.",
+      "defaultSets": "15",
+      "defaultReps": "15",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "",
+      "bodyRegions": [
+        "Shoulder"
+      ],
+      "positions": [
+        "Standing",
+        "Supine"
+      ],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 1,
+      "loadLevel": "Full Weight Bearing",
+      "conditionClassifications": [
+        "Acute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "1f9db532-6f57-474b-8bb2-1864cd690c4e",
+      "name": "Wall Slide with Chin Tuck",
+      "category": "Functional",
+      "purpose": "Combine scapular motion and cervical stability.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Combine scapular motion and cervical stability."
+        },
+        {
+          "step": 2,
+          "instruction": "10 slow reps; focus on upward rotation and posture."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref12_Rehab_ShoulderPain.txt",
+      "sourceProtocol": "Shoulder Pain / Rotator Cuff / Scapular Dysfunction Rehabilitation",
+      "indicationsKeywords": [
+        "subacute"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Combine scapular motion and cervical stability.",
+      "defaultSets": "",
+      "defaultReps": "",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "",
+      "bodyRegions": [
+        "Shoulder"
+      ],
+      "positions": [],
+      "equipmentNeeded": [
+        "Wall"
+      ],
+      "movementPlanes": [],
+      "difficulty": 1,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Acute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "edc8f35b-ff19-4dd3-b8d5-86d641e77133",
+      "name": "Scapular Depression with Band",
+      "category": "Functional",
+      "purpose": "Train lower trap and lat for scapular control.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Train lower trap and lat for scapular control."
+        },
+        {
+          "step": 2,
+          "instruction": "Pull shoulders down and back; 2 x 12 reps."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref12_Rehab_ShoulderPain.txt",
+      "sourceProtocol": "Shoulder Pain / Rotator Cuff / Scapular Dysfunction Rehabilitation",
+      "indicationsKeywords": [
+        "subacute"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Train lower trap and lat for scapular control.",
+      "defaultSets": "12",
+      "defaultReps": "12",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "",
+      "bodyRegions": [
+        "Shoulder"
+      ],
+      "positions": [],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 1,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Acute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "efa499a4-696e-40b1-a327-f0b656a422a3",
+      "name": "Sleeper Stretch",
+      "category": "ROM",
+      "purpose": "Improve posterior capsule flexibility.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Improve posterior capsule flexibility."
+        },
+        {
+          "step": 2,
+          "instruction": "Hold 20 seconds, repeat 2–3 times."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref12_Rehab_ShoulderPain.txt",
+      "sourceProtocol": "Shoulder Pain / Rotator Cuff / Scapular Dysfunction Rehabilitation",
+      "indicationsKeywords": [
+        "subacute"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Improve posterior capsule flexibility.",
+      "defaultSets": "",
+      "defaultReps": "",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "20 sec",
+      "bodyRegions": [
+        "Shoulder"
+      ],
+      "positions": [],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 1,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Acute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "518abe41-b183-4272-8ea1-5ba38e38ae58",
+      "name": "Standing Doorway Pec Stretch",
+      "category": "ROM",
+      "purpose": "Counteract forward shoulder posture.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Counteract forward shoulder posture."
+        },
+        {
+          "step": 2,
+          "instruction": "Hold 20 seconds, 2 reps."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref12_Rehab_ShoulderPain.txt",
+      "sourceProtocol": "Shoulder Pain / Rotator Cuff / Scapular Dysfunction Rehabilitation",
+      "indicationsKeywords": [
+        "subacute"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Counteract forward shoulder posture.",
+      "defaultSets": "2",
+      "defaultReps": "2",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "20 sec",
+      "bodyRegions": [
+        "Shoulder"
+      ],
+      "positions": [
+        "Standing"
+      ],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 1,
+      "loadLevel": "Full Weight Bearing",
+      "conditionClassifications": [
+        "Acute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "02a54f6d-09a6-48c5-a893-bc2c4ad6be95",
+      "name": "Y/T/W Series (Prone or Bands)",
+      "category": "Functional",
+      "purpose": "Develop endurance of scapular stabilizers and mid/lower trap.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Develop endurance of scapular stabilizers and mid/lower trap."
+        },
+        {
+          "step": 2,
+          "instruction": "2 sets of 10 each shape."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref12_Rehab_ShoulderPain.txt",
+      "sourceProtocol": "Shoulder Pain / Rotator Cuff / Scapular Dysfunction Rehabilitation",
+      "indicationsKeywords": [
+        "functional / strength phase"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Develop endurance of scapular stabilizers and mid/lower trap.",
+      "defaultSets": "2",
+      "defaultReps": "",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "",
+      "bodyRegions": [
+        "Shoulder"
+      ],
+      "positions": [
+        "Supine"
+      ],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 2,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Subacute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "e565b51e-89e3-43ee-94d3-049bba198edf",
+      "name": "Full Can Raise",
+      "category": "Strengthening",
+      "purpose": "Strengthen supraspinatus while minimizing impingement.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Strengthen supraspinatus while minimizing impingement."
+        },
+        {
+          "step": 2,
+          "instruction": "2 x 10 reps, light weight, thumb up."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref12_Rehab_ShoulderPain.txt",
+      "sourceProtocol": "Shoulder Pain / Rotator Cuff / Scapular Dysfunction Rehabilitation",
+      "indicationsKeywords": [
+        "functional / strength phase"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Strengthen supraspinatus while minimizing impingement.",
+      "defaultSets": "10",
+      "defaultReps": "10",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "",
+      "bodyRegions": [
+        "Shoulder"
+      ],
+      "positions": [],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 2,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Subacute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "c5f80b3c-5e9d-4a03-be01-9b7d05adb155",
+      "name": "Standing External Rotation at 90° Abduction",
+      "category": "Functional",
+      "purpose": "Advanced cuff control for overhead activities.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Advanced cuff control for overhead activities."
+        },
+        {
+          "step": 2,
+          "instruction": "2 x 10 reps, light resistance."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref12_Rehab_ShoulderPain.txt",
+      "sourceProtocol": "Shoulder Pain / Rotator Cuff / Scapular Dysfunction Rehabilitation",
+      "indicationsKeywords": [
+        "functional / strength phase"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Advanced cuff control for overhead activities.",
+      "defaultSets": "10",
+      "defaultReps": "10",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "",
+      "bodyRegions": [
+        "Shoulder"
+      ],
+      "positions": [
+        "Standing"
+      ],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 2,
+      "loadLevel": "Full Weight Bearing",
+      "conditionClassifications": [
+        "Subacute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "2c10c6f1-6688-4ad7-b78b-0c862b4b1f79",
+      "name": "Wall Ball Circles",
+      "category": "ROM",
+      "purpose": "Train closed-chain scapular control.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Train closed-chain scapular control."
+        },
+        {
+          "step": 2,
+          "instruction": "Light pressure of hand against ball on wall; small circles, 1 min each direction."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref12_Rehab_ShoulderPain.txt",
+      "sourceProtocol": "Shoulder Pain / Rotator Cuff / Scapular Dysfunction Rehabilitation",
+      "indicationsKeywords": [
+        "functional / strength phase"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Train closed-chain scapular control.",
+      "defaultSets": "",
+      "defaultReps": "",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "1 min",
+      "bodyRegions": [
+        "Shoulder"
+      ],
+      "positions": [],
+      "equipmentNeeded": [
+        "Wall"
+      ],
+      "movementPlanes": [],
+      "difficulty": 2,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Subacute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "fa11caf9-3aa2-4fe7-bec9-0286deaeb56b",
+      "name": "Push-Up Plus (Knees or Wall if Needed)",
+      "category": "Functional",
+      "purpose": "Reinforce serratus activation and scapular stability.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Reinforce serratus activation and scapular stability."
+        },
+        {
+          "step": 2,
+          "instruction": "2 x 10 reps."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref12_Rehab_ShoulderPain.txt",
+      "sourceProtocol": "Shoulder Pain / Rotator Cuff / Scapular Dysfunction Rehabilitation",
+      "indicationsKeywords": [
+        "functional / strength phase"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Reinforce serratus activation and scapular stability.",
+      "defaultSets": "10",
+      "defaultReps": "10",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "",
+      "bodyRegions": [
+        "Shoulder"
+      ],
+      "positions": [],
+      "equipmentNeeded": [
+        "Wall"
+      ],
+      "movementPlanes": [],
+      "difficulty": 2,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Subacute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "25f69fdf-c63f-439a-8684-bb5cf5ffdaf1",
+      "name": "Dynamic Hug with Band",
+      "category": "Functional",
+      "purpose": "Strengthen anterior stabilizers and serratus.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Strengthen anterior stabilizers and serratus."
+        },
+        {
+          "step": 2,
+          "instruction": "2 x 12 reps."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref12_Rehab_ShoulderPain.txt",
+      "sourceProtocol": "Shoulder Pain / Rotator Cuff / Scapular Dysfunction Rehabilitation",
+      "indicationsKeywords": [
+        "functional / strength phase"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Strengthen anterior stabilizers and serratus.",
+      "defaultSets": "12",
+      "defaultReps": "12",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "",
+      "bodyRegions": [
+        "Shoulder"
+      ],
+      "positions": [],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 2,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Subacute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "ba5fec62-104e-491b-bbfe-8557b8f81b26",
+      "name": "Theraband Diagonals (D2 Flexion Pattern)",
+      "category": "ROM",
+      "purpose": "Restore diagonal functional movement pattern.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Restore diagonal functional movement pattern."
+        },
+        {
+          "step": 2,
+          "instruction": "2 x 10 reps each arm."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref12_Rehab_ShoulderPain.txt",
+      "sourceProtocol": "Shoulder Pain / Rotator Cuff / Scapular Dysfunction Rehabilitation",
+      "indicationsKeywords": [
+        "functional / strength phase"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Restore diagonal functional movement pattern.",
+      "defaultSets": "10",
+      "defaultReps": "10",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "",
+      "bodyRegions": [
+        "Shoulder"
+      ],
+      "positions": [],
+      "equipmentNeeded": [
+        "Resistance band"
+      ],
+      "movementPlanes": [],
+      "difficulty": 2,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Subacute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "2578f13e-2cfd-42de-a869-20167311e0e8",
+      "name": "Plank Shoulder Taps",
+      "category": "Functional",
+      "purpose": "Improve core-shoulder integration.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Improve core-shoulder integration."
+        },
+        {
+          "step": 2,
+          "instruction": "Alternate hand taps; 10 each side."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref12_Rehab_ShoulderPain.txt",
+      "sourceProtocol": "Shoulder Pain / Rotator Cuff / Scapular Dysfunction Rehabilitation",
+      "indicationsKeywords": [
+        "functional / strength phase"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Improve core-shoulder integration.",
+      "defaultSets": "",
+      "defaultReps": "",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "",
+      "bodyRegions": [
+        "Shoulder"
+      ],
+      "positions": [],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 2,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Subacute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "f76257e6-5232-4574-a97f-79f7156fa502",
+      "name": "Farmers Carry (Light Dumbbells)",
+      "category": "Functional",
+      "purpose": "Strengthen shoulder and trunk stabilizers.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Strengthen shoulder and trunk stabilizers."
+        },
+        {
+          "step": 2,
+          "instruction": "Walk 20–30 ft, 2 rounds."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref12_Rehab_ShoulderPain.txt",
+      "sourceProtocol": "Shoulder Pain / Rotator Cuff / Scapular Dysfunction Rehabilitation",
+      "indicationsKeywords": [
+        "functional / strength phase"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Strengthen shoulder and trunk stabilizers.",
+      "defaultSets": "",
+      "defaultReps": "",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "",
+      "bodyRegions": [
+        "Shoulder"
+      ],
+      "positions": [],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 2,
+      "loadLevel": "Full Weight Bearing",
+      "conditionClassifications": [
+        "Subacute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "caff6330-1b33-4c33-a78b-6195ae359831",
+      "name": "Wall or Table Push-Ups (Progress to Floor)",
+      "category": "Functional",
+      "purpose": "Transition from closed-chain stability to full strength.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Transition from closed-chain stability to full strength."
+        },
+        {
+          "step": 2,
+          "instruction": "2 x 10–15 reps."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref12_Rehab_ShoulderPain.txt",
+      "sourceProtocol": "Shoulder Pain / Rotator Cuff / Scapular Dysfunction Rehabilitation",
+      "indicationsKeywords": [
+        "return to sport / work integration"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Transition from closed-chain stability to full strength.",
+      "defaultSets": "10–15",
+      "defaultReps": "10–15",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "",
+      "bodyRegions": [
+        "Shoulder"
+      ],
+      "positions": [
+        "Seated"
+      ],
+      "equipmentNeeded": [
+        "Wall"
+      ],
+      "movementPlanes": [],
+      "difficulty": 2,
+      "loadLevel": "Non-Weight Bearing",
+      "conditionClassifications": [
+        "Subacute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "972335ec-60d3-42a1-b4ba-6b706239bb79",
+      "name": "Overhead Press (Neutral Grip, Light Load)",
+      "category": "Functional",
+      "purpose": "Reintegrate overhead motion under control.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Reintegrate overhead motion under control."
+        },
+        {
+          "step": 2,
+          "instruction": "2 x 10 reps."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref12_Rehab_ShoulderPain.txt",
+      "sourceProtocol": "Shoulder Pain / Rotator Cuff / Scapular Dysfunction Rehabilitation",
+      "indicationsKeywords": [
+        "return to sport / work integration"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Reintegrate overhead motion under control.",
+      "defaultSets": "10",
+      "defaultReps": "10",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "",
+      "bodyRegions": [
+        "Shoulder"
+      ],
+      "positions": [],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 2,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Subacute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "16384c18-c7d8-40d3-aef2-d7e3a0081187",
+      "name": "Ball Toss Against Wall (Light Medicine Ball)",
+      "category": "Functional",
+      "purpose": "Restore reaction and dynamic cuff control.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Restore reaction and dynamic cuff control."
+        },
+        {
+          "step": 2,
+          "instruction": "2 sets of 10–12 tosses."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref12_Rehab_ShoulderPain.txt",
+      "sourceProtocol": "Shoulder Pain / Rotator Cuff / Scapular Dysfunction Rehabilitation",
+      "indicationsKeywords": [
+        "return to sport / work integration"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Restore reaction and dynamic cuff control.",
+      "defaultSets": "2",
+      "defaultReps": "",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "",
+      "bodyRegions": [
+        "Shoulder"
+      ],
+      "positions": [],
+      "equipmentNeeded": [
+        "Wall"
+      ],
+      "movementPlanes": [],
+      "difficulty": 2,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Subacute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "fc7b4fe0-566e-4b25-beb4-98c8a9ea94ae",
+      "name": "Diagonal Reaches (Functional PNF Patterns)",
+      "category": "Functional",
+      "purpose": "Build multi-plane control and strength.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Build multi-plane control and strength."
+        },
+        {
+          "step": 2,
+          "instruction": "2 x 10 reps each arm."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref12_Rehab_ShoulderPain.txt",
+      "sourceProtocol": "Shoulder Pain / Rotator Cuff / Scapular Dysfunction Rehabilitation",
+      "indicationsKeywords": [
+        "return to sport / work integration"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Build multi-plane control and strength.",
+      "defaultSets": "10",
+      "defaultReps": "10",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "",
+      "bodyRegions": [
+        "Shoulder"
+      ],
+      "positions": [],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 2,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Subacute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "e62a83bb-e894-4917-ad7a-f268843b0f97",
+      "name": "Resisted Carry / Overhead Hold",
+      "category": "Functional",
+      "purpose": "Strengthen static endurance and proprioception.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Strengthen static endurance and proprioception."
+        },
+        {
+          "step": 2,
+          "instruction": "Hold lightweight overhead 10–20 seconds; repeat twice."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref12_Rehab_ShoulderPain.txt",
+      "sourceProtocol": "Shoulder Pain / Rotator Cuff / Scapular Dysfunction Rehabilitation",
+      "indicationsKeywords": [
+        "return to sport / work integration"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Strengthen static endurance and proprioception.",
+      "defaultSets": "",
+      "defaultReps": "",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "10–20 sec",
+      "bodyRegions": [
+        "Shoulder"
+      ],
+      "positions": [],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 2,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Subacute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "c54ecee9-2339-4073-a785-452da5111514",
+      "name": "Wall Angels (Back Flat, Arms to Overhead)",
+      "category": "Functional",
+      "purpose": "Maintain scapular mobility and thoracic extension.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Maintain scapular mobility and thoracic extension."
+        },
+        {
+          "step": 2,
+          "instruction": "2 x 10 slow reps."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref12_Rehab_ShoulderPain.txt",
+      "sourceProtocol": "Shoulder Pain / Rotator Cuff / Scapular Dysfunction Rehabilitation",
+      "indicationsKeywords": [
+        "return to sport / work integration"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Maintain scapular mobility and thoracic extension.",
+      "defaultSets": "",
+      "defaultReps": "",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "",
+      "bodyRegions": [
+        "Shoulder"
+      ],
+      "positions": [],
+      "equipmentNeeded": [
+        "Wall"
+      ],
+      "movementPlanes": [],
+      "difficulty": 2,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Subacute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "d9e79d73-fee8-4593-9810-c87cc7c7360a",
+      "name": "Thoracic Extension over Foam Roller",
+      "category": "Functional",
+      "purpose": "Restore thoracic motion supporting scapular rhythm.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Restore thoracic motion supporting scapular rhythm."
+        },
+        {
+          "step": 2,
+          "instruction": "10 slow repetitions."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref12_Rehab_ShoulderPain.txt",
+      "sourceProtocol": "Shoulder Pain / Rotator Cuff / Scapular Dysfunction Rehabilitation",
+      "indicationsKeywords": [
+        "return to sport / work integration"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Restore thoracic motion supporting scapular rhythm.",
+      "defaultSets": "",
+      "defaultReps": "",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "",
+      "bodyRegions": [
+        "Shoulder"
+      ],
+      "positions": [],
+      "equipmentNeeded": [
+        "Foam pad"
+      ],
+      "movementPlanes": [],
+      "difficulty": 3,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Subacute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "105b5942-bd25-4340-9a31-2951f1ad1b46",
+      "name": "Band Pull-Aparts",
+      "category": "Functional",
+      "purpose": "Maintain scapular strength and postural endurance.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Maintain scapular strength and postural endurance."
+        },
+        {
+          "step": 2,
+          "instruction": "2 x 15 reps."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref12_Rehab_ShoulderPain.txt",
+      "sourceProtocol": "Shoulder Pain / Rotator Cuff / Scapular Dysfunction Rehabilitation",
+      "indicationsKeywords": [
+        "return to sport / work integration"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Maintain scapular strength and postural endurance.",
+      "defaultSets": "15",
+      "defaultReps": "15",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "",
+      "bodyRegions": [
+        "Shoulder"
+      ],
+      "positions": [],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 2,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Subacute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "dbf84329-cb38-4c79-972e-d0e7c397eaa2",
+      "name": "Doorway Pec Stretch",
+      "category": "ROM",
+      "purpose": "Prevent anterior shoulder tightness.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Prevent anterior shoulder tightness."
+        },
+        {
+          "step": 2,
+          "instruction": "Hold 20 seconds, 2–3x/day."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref12_Rehab_ShoulderPain.txt",
+      "sourceProtocol": "Shoulder Pain / Rotator Cuff / Scapular Dysfunction Rehabilitation",
+      "indicationsKeywords": [
+        "return to sport / work integration"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Prevent anterior shoulder tightness.",
+      "defaultSets": "",
+      "defaultReps": "",
+      "defaultHold": "",
+      "defaultFrequency": "2–3x/day",
+      "defaultDuration": "20 sec",
+      "bodyRegions": [
+        "Shoulder"
+      ],
+      "positions": [],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 2,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Subacute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "b60a9657-b3c2-418c-a563-f3c90b9f8a92",
+      "name": "Postural Reset Routine",
+      "category": "Functional",
+      "purpose": "",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Chin tuck → scapular set → shoulder roll back → deep breath x 5."
+        },
+        {
+          "step": 2,
+          "instruction": "Repeat several times daily."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref12_Rehab_ShoulderPain.txt",
+      "sourceProtocol": "Shoulder Pain / Rotator Cuff / Scapular Dysfunction Rehabilitation",
+      "indicationsKeywords": [
+        "return to sport / work integration"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "",
+      "defaultSets": "",
+      "defaultReps": "",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "",
+      "bodyRegions": [
+        "Shoulder"
+      ],
+      "positions": [],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 2,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Subacute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    }
+  ]
+}

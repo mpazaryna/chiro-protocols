@@ -1,0 +1,1381 @@
+{
+  "protocol_ref": "refunknown",
+  "protocol_name": "Hip Flexor / Rectus Femoris / Iliopsoas Strain Rehabilitation",
+  "source_file": "SOAPB_Ref24_Rehab_HipFlexor_Strains.txt",
+  "version": "1.0.0",
+  "last_updated": "2025-10-21T16:08:07.574663",
+  "schema_version": "1.0",
+  "phases": 4,
+  "total_exercises": 28,
+  "exercises": [
+    {
+      "exerciseID": "f10cf758-4fca-4465-8faa-27ea1b6bb8ae",
+      "name": "Modified Thomas Stretch (Edge of Bed)",
+      "category": "ROM",
+      "purpose": "Gently lengthen rectus femoris and iliopsoas.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Gently lengthen rectus femoris and iliopsoas."
+        },
+        {
+          "step": 2,
+          "instruction": "Sit on edge, hold one knee to chest, let opposite leg hang; hold 20–30 sec."
+        },
+        {
+          "step": 3,
+          "instruction": "2–3 reps per side."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref24_Rehab_HipFlexor_Strains.txt",
+      "sourceProtocol": "Hip Flexor / Rectus Femoris / Iliopsoas Strain Rehabilitation",
+      "indicationsKeywords": [
+        "acute"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Gently lengthen rectus femoris and iliopsoas.",
+      "defaultSets": "2–3",
+      "defaultReps": "2–3",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "20–30 sec",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [
+        "Seated"
+      ],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 1,
+      "loadLevel": "Non-Weight Bearing",
+      "conditionClassifications": [
+        "Acute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "14bd25c1-276f-4827-9027-4b1202e2c78e",
+      "name": "Supine Heel Slides",
+      "category": "Functional",
+      "purpose": "Maintain hip mobility without strain.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Maintain hip mobility without strain."
+        },
+        {
+          "step": 2,
+          "instruction": "Slowly slide heel along floor, bend knee, then extend."
+        },
+        {
+          "step": 3,
+          "instruction": "2 x 10 reps."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref24_Rehab_HipFlexor_Strains.txt",
+      "sourceProtocol": "Hip Flexor / Rectus Femoris / Iliopsoas Strain Rehabilitation",
+      "indicationsKeywords": [
+        "acute"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Maintain hip mobility without strain.",
+      "defaultSets": "10",
+      "defaultReps": "10",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [
+        "Supine"
+      ],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 1,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Acute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "7404106d-9a19-4030-9a02-893b8139f173",
+      "name": "Isometric Hip Flexion (Pain-Free)",
+      "category": "ROM",
+      "purpose": "Reintroduce muscle activation safely.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Reintroduce muscle activation safely."
+        },
+        {
+          "step": 2,
+          "instruction": "Press thigh lightly into hands without movement; hold 5 sec, 10 reps."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref24_Rehab_HipFlexor_Strains.txt",
+      "sourceProtocol": "Hip Flexor / Rectus Femoris / Iliopsoas Strain Rehabilitation",
+      "indicationsKeywords": [
+        "acute"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Reintroduce muscle activation safely.",
+      "defaultSets": "10",
+      "defaultReps": "10",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "5 sec",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 1,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Acute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "907ce31b-a583-43da-a0ee-de307742f18d",
+      "name": "Abdominal Bracing",
+      "category": "Functional",
+      "purpose": "Prevent anterior pelvic tilt during motion.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Prevent anterior pelvic tilt during motion."
+        },
+        {
+          "step": 2,
+          "instruction": "Draw navel inward gently; hold 5 sec, 2 x 10 reps."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref24_Rehab_HipFlexor_Strains.txt",
+      "sourceProtocol": "Hip Flexor / Rectus Femoris / Iliopsoas Strain Rehabilitation",
+      "indicationsKeywords": [
+        "acute"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Prevent anterior pelvic tilt during motion.",
+      "defaultSets": "10",
+      "defaultReps": "10",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "5 sec",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 1,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Acute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "20521672-3b1a-4113-8a3a-9cb9e9ee48c8",
+      "name": "Glute Squeeze",
+      "category": "Functional",
+      "purpose": "Counteract anterior hip dominance.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Counteract anterior hip dominance."
+        },
+        {
+          "step": 2,
+          "instruction": "Squeeze glutes firmly, hold 5 sec, 10 reps."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref24_Rehab_HipFlexor_Strains.txt",
+      "sourceProtocol": "Hip Flexor / Rectus Femoris / Iliopsoas Strain Rehabilitation",
+      "indicationsKeywords": [
+        "acute"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Counteract anterior hip dominance.",
+      "defaultSets": "10",
+      "defaultReps": "10",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "5 sec",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 1,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Acute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "da33878e-f764-4046-9894-e54e2737be4d",
+      "name": "Hip Circles (Pain-Free)",
+      "category": "ROM",
+      "purpose": "Maintain gentle range of motion.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Maintain gentle range of motion."
+        },
+        {
+          "step": 2,
+          "instruction": "10 slow circles each direction, 2 sets."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref24_Rehab_HipFlexor_Strains.txt",
+      "sourceProtocol": "Hip Flexor / Rectus Femoris / Iliopsoas Strain Rehabilitation",
+      "indicationsKeywords": [
+        "acute"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Maintain gentle range of motion.",
+      "defaultSets": "2",
+      "defaultReps": "",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 1,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Acute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "a9f4c7d5-4ccb-4ff4-93d9-ee2df608860e",
+      "name": "Moist Heat or Gentle Massage",
+      "category": "Functional",
+      "purpose": "Reduce tension and facilitate healing.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Reduce tension and facilitate healing."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref24_Rehab_HipFlexor_Strains.txt",
+      "sourceProtocol": "Hip Flexor / Rectus Femoris / Iliopsoas Strain Rehabilitation",
+      "indicationsKeywords": [
+        "acute"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Reduce tension and facilitate healing.",
+      "defaultSets": "",
+      "defaultReps": "",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 1,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Acute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "6aa7b1b9-cfc2-4414-872e-6a2f6f6d7448",
+      "name": "Half-Kneeling Hip Flexor Stretch",
+      "category": "ROM",
+      "purpose": "Restore hip extension and reduce anterior pelvic tilt.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Restore hip extension and reduce anterior pelvic tilt."
+        },
+        {
+          "step": 2,
+          "instruction": "Tuck pelvis under (posterior tilt), shift hips forward slightly."
+        },
+        {
+          "step": 3,
+          "instruction": "Hold 20–30 sec, 2–3 reps per side."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref24_Rehab_HipFlexor_Strains.txt",
+      "sourceProtocol": "Hip Flexor / Rectus Femoris / Iliopsoas Strain Rehabilitation",
+      "indicationsKeywords": [
+        "subacute"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Restore hip extension and reduce anterior pelvic tilt.",
+      "defaultSets": "2–3",
+      "defaultReps": "2–3",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "20–30 sec",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 1,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Acute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "c8eb0fe0-45e9-452e-ae84-386d53c9286e",
+      "name": "Bridge",
+      "category": "Functional",
+      "purpose": "Strengthen glutes and core to balance hip flexors.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Strengthen glutes and core to balance hip flexors."
+        },
+        {
+          "step": 2,
+          "instruction": "Lift hips, hold 3–5 sec; 2 x 10 reps."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref24_Rehab_HipFlexor_Strains.txt",
+      "sourceProtocol": "Hip Flexor / Rectus Femoris / Iliopsoas Strain Rehabilitation",
+      "indicationsKeywords": [
+        "subacute"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Strengthen glutes and core to balance hip flexors.",
+      "defaultSets": "10",
+      "defaultReps": "10",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "3–5 sec",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 1,
+      "loadLevel": "Full Weight Bearing",
+      "conditionClassifications": [
+        "Acute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "e178e221-65c8-4c61-a5e5-7bacb2ba4b47",
+      "name": "Clamshells",
+      "category": "Functional",
+      "purpose": "Activate glute med to stabilize pelvis.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Activate glute med to stabilize pelvis."
+        },
+        {
+          "step": 2,
+          "instruction": "2 x 15 reps per side."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref24_Rehab_HipFlexor_Strains.txt",
+      "sourceProtocol": "Hip Flexor / Rectus Femoris / Iliopsoas Strain Rehabilitation",
+      "indicationsKeywords": [
+        "subacute"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Activate glute med to stabilize pelvis.",
+      "defaultSets": "15",
+      "defaultReps": "15",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 1,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Acute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "ea21a6fc-2913-4d58-937c-2aadb0d4d728",
+      "name": "Side-Lying Hip Abduction",
+      "category": "Functional",
+      "purpose": "Strengthen lateral hip control.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Strengthen lateral hip control."
+        },
+        {
+          "step": 2,
+          "instruction": "2 x 10–15 reps."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref24_Rehab_HipFlexor_Strains.txt",
+      "sourceProtocol": "Hip Flexor / Rectus Femoris / Iliopsoas Strain Rehabilitation",
+      "indicationsKeywords": [
+        "subacute"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Strengthen lateral hip control.",
+      "defaultSets": "10–15",
+      "defaultReps": "10–15",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [
+        "Supine",
+        "Side-lying"
+      ],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 1,
+      "loadLevel": "Non-Weight Bearing",
+      "conditionClassifications": [
+        "Acute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "79dc9ee6-d502-40a6-bfbc-0c19cb3f05ac",
+      "name": "Kneeling Hip Flexor Stretch with Overhead Reach",
+      "category": "ROM",
+      "purpose": "Add functional lengthening to iliopsoas and rectus femoris.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Add functional lengthening to iliopsoas and rectus femoris."
+        },
+        {
+          "step": 2,
+          "instruction": "Hold 20 sec, 2 reps per side."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref24_Rehab_HipFlexor_Strains.txt",
+      "sourceProtocol": "Hip Flexor / Rectus Femoris / Iliopsoas Strain Rehabilitation",
+      "indicationsKeywords": [
+        "subacute"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Add functional lengthening to iliopsoas and rectus femoris.",
+      "defaultSets": "2",
+      "defaultReps": "2",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "20 sec",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 1,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Acute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "05a3b962-f1d0-4abc-a01f-f7545ee1a497",
+      "name": "Standing Hip Extension (Band or Cable)",
+      "category": "Functional",
+      "purpose": "Re-engage posterior chain for hip balance.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Re-engage posterior chain for hip balance."
+        },
+        {
+          "step": 2,
+          "instruction": "2 x 10–12 reps each leg."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref24_Rehab_HipFlexor_Strains.txt",
+      "sourceProtocol": "Hip Flexor / Rectus Femoris / Iliopsoas Strain Rehabilitation",
+      "indicationsKeywords": [
+        "subacute"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Re-engage posterior chain for hip balance.",
+      "defaultSets": "10–12",
+      "defaultReps": "10–12",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [
+        "Standing"
+      ],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 1,
+      "loadLevel": "Full Weight Bearing",
+      "conditionClassifications": [
+        "Acute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "99501014-9a93-403e-8c93-498a698720c5",
+      "name": "Standing Hip Flexion (Light Resistance)",
+      "category": "Balance",
+      "purpose": "Rebuild endurance of hip flexors.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Rebuild endurance of hip flexors."
+        },
+        {
+          "step": 2,
+          "instruction": "2 x 10–12 reps."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref24_Rehab_HipFlexor_Strains.txt",
+      "sourceProtocol": "Hip Flexor / Rectus Femoris / Iliopsoas Strain Rehabilitation",
+      "indicationsKeywords": [
+        "balance training",
+        "subacute",
+        "fall prevention"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Rebuild endurance of hip flexors.",
+      "defaultSets": "10–12",
+      "defaultReps": "10–12",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [
+        "Standing"
+      ],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 1,
+      "loadLevel": "Full Weight Bearing",
+      "conditionClassifications": [
+        "Acute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "4afb2b71-963d-4fb5-b68f-e70059795f2a",
+      "name": "Pelvic Tilts",
+      "category": "Functional",
+      "purpose": "Reinforce control between anterior/posterior tilt.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Reinforce control between anterior/posterior tilt."
+        },
+        {
+          "step": 2,
+          "instruction": "2 x 10 slow reps."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref24_Rehab_HipFlexor_Strains.txt",
+      "sourceProtocol": "Hip Flexor / Rectus Femoris / Iliopsoas Strain Rehabilitation",
+      "indicationsKeywords": [
+        "subacute"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Reinforce control between anterior/posterior tilt.",
+      "defaultSets": "",
+      "defaultReps": "",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 1,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Acute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "be7192ca-d5a3-4d89-94ec-476525ba91d2",
+      "name": "Lunges (Short Step)",
+      "category": "Functional",
+      "purpose": "Strengthen hip flexors/hamstrings in reciprocal motion.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Strengthen hip flexors/hamstrings in reciprocal motion."
+        },
+        {
+          "step": 2,
+          "instruction": "2 x 10 reps each leg."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref24_Rehab_HipFlexor_Strains.txt",
+      "sourceProtocol": "Hip Flexor / Rectus Femoris / Iliopsoas Strain Rehabilitation",
+      "indicationsKeywords": [
+        "functional strength & postural integration"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Strengthen hip flexors/hamstrings in reciprocal motion.",
+      "defaultSets": "10",
+      "defaultReps": "10",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 2,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Subacute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "de0ccae7-0e2b-4b13-8dfa-ca2e900aed81",
+      "name": "Standing Hip Hinge",
+      "category": "Functional",
+      "purpose": "Teach hip movement without lumbar compensation.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Teach hip movement without lumbar compensation."
+        },
+        {
+          "step": 2,
+          "instruction": "2 x 10 reps."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref24_Rehab_HipFlexor_Strains.txt",
+      "sourceProtocol": "Hip Flexor / Rectus Femoris / Iliopsoas Strain Rehabilitation",
+      "indicationsKeywords": [
+        "functional strength & postural integration"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Teach hip movement without lumbar compensation.",
+      "defaultSets": "10",
+      "defaultReps": "10",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [
+        "Standing"
+      ],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 2,
+      "loadLevel": "Full Weight Bearing",
+      "conditionClassifications": [
+        "Subacute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "ec70a841-ff19-4cca-bae7-180fd449665f",
+      "name": "Bridge March",
+      "category": "Functional",
+      "purpose": "Strengthen glutes while controlling pelvic rotation.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Strengthen glutes while controlling pelvic rotation."
+        },
+        {
+          "step": 2,
+          "instruction": "2 x 10 reps each side."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref24_Rehab_HipFlexor_Strains.txt",
+      "sourceProtocol": "Hip Flexor / Rectus Femoris / Iliopsoas Strain Rehabilitation",
+      "indicationsKeywords": [
+        "functional strength & postural integration"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Strengthen glutes while controlling pelvic rotation.",
+      "defaultSets": "10",
+      "defaultReps": "10",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 2,
+      "loadLevel": "Full Weight Bearing",
+      "conditionClassifications": [
+        "Subacute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "b685e9f6-a34d-456d-bcc7-e991aba78263",
+      "name": "Side Plank with Hip Abduction",
+      "category": "Functional",
+      "purpose": "Strengthen obliques and lateral hip for pelvic stability.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Strengthen obliques and lateral hip for pelvic stability."
+        },
+        {
+          "step": 2,
+          "instruction": "Hold 10–15 sec, 2 reps each side."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref24_Rehab_HipFlexor_Strains.txt",
+      "sourceProtocol": "Hip Flexor / Rectus Femoris / Iliopsoas Strain Rehabilitation",
+      "indicationsKeywords": [
+        "functional strength & postural integration"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Strengthen obliques and lateral hip for pelvic stability.",
+      "defaultSets": "2",
+      "defaultReps": "2",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "10–15 sec",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 2,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Subacute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "590d8897-c3e4-413c-ae08-04e2a0dd6b8c",
+      "name": "Quadruped Hip Extension (“Donkey Kick”)",
+      "category": "Functional",
+      "purpose": "Strengthen glute max; control lumbar extension.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Strengthen glute max; control lumbar extension."
+        },
+        {
+          "step": 2,
+          "instruction": "2 x 10 reps per side."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref24_Rehab_HipFlexor_Strains.txt",
+      "sourceProtocol": "Hip Flexor / Rectus Femoris / Iliopsoas Strain Rehabilitation",
+      "indicationsKeywords": [
+        "functional strength & postural integration"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Strengthen glute max; control lumbar extension.",
+      "defaultSets": "10",
+      "defaultReps": "10",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 2,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Subacute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "45c45b0c-7e0a-4f5f-8de4-60398e9993f8",
+      "name": "Wall March (Postural Control)",
+      "category": "Functional",
+      "purpose": "Integrate hip flexion with neutral pelvis.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Integrate hip flexion with neutral pelvis."
+        },
+        {
+          "step": 2,
+          "instruction": "10 slow marches per side, maintain abdominal brace."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref24_Rehab_HipFlexor_Strains.txt",
+      "sourceProtocol": "Hip Flexor / Rectus Femoris / Iliopsoas Strain Rehabilitation",
+      "indicationsKeywords": [
+        "functional strength & postural integration"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Integrate hip flexion with neutral pelvis.",
+      "defaultSets": "",
+      "defaultReps": "",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [],
+      "equipmentNeeded": [
+        "Wall"
+      ],
+      "movementPlanes": [],
+      "difficulty": 2,
+      "loadLevel": "Full Weight Bearing",
+      "conditionClassifications": [
+        "Subacute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "0f34d90b-66a1-41c5-a159-a04e50933b9a",
+      "name": "Dynamic Lunge with Reach",
+      "category": "Functional",
+      "purpose": "Reinforce core–hip coordination.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Reinforce core–hip coordination."
+        },
+        {
+          "step": 2,
+          "instruction": "2 x 10 reps per side."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref24_Rehab_HipFlexor_Strains.txt",
+      "sourceProtocol": "Hip Flexor / Rectus Femoris / Iliopsoas Strain Rehabilitation",
+      "indicationsKeywords": [
+        "functional strength & postural integration"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Reinforce core–hip coordination.",
+      "defaultSets": "10",
+      "defaultReps": "10",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 2,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Subacute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "8af68260-9708-4c2c-99da-1ab5e9c4db10",
+      "name": "Step-Ups",
+      "category": "Functional",
+      "purpose": "Strengthen hip flexion and control through gait range.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Strengthen hip flexion and control through gait range."
+        },
+        {
+          "step": 2,
+          "instruction": "2 x 10 reps each leg."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref24_Rehab_HipFlexor_Strains.txt",
+      "sourceProtocol": "Hip Flexor / Rectus Femoris / Iliopsoas Strain Rehabilitation",
+      "indicationsKeywords": [
+        "functional / maintenance"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Strengthen hip flexion and control through gait range.",
+      "defaultSets": "10",
+      "defaultReps": "10",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 3,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Chronic"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "bcc6793b-575e-4902-b04c-8637cb10638a",
+      "name": "Single-Leg Balance with Reach",
+      "category": "Balance",
+      "purpose": "Improve proprioception and dynamic stability.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Improve proprioception and dynamic stability."
+        },
+        {
+          "step": 2,
+          "instruction": "20–30 sec holds, 2 sets each side."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref24_Rehab_HipFlexor_Strains.txt",
+      "sourceProtocol": "Hip Flexor / Rectus Femoris / Iliopsoas Strain Rehabilitation",
+      "indicationsKeywords": [
+        "functional / maintenance",
+        "balance training",
+        "fall prevention"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Improve proprioception and dynamic stability.",
+      "defaultSets": "2",
+      "defaultReps": "",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "20–30 sec hold",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 3,
+      "loadLevel": "Full Weight Bearing",
+      "conditionClassifications": [
+        "Chronic"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "1dfaffe2-f670-4403-a7e7-9b813965b10f",
+      "name": "Foam Roller or Ball Release (TFL / Rectus Femoris)",
+      "category": "Functional",
+      "purpose": "Maintain soft-tissue mobility.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Maintain soft-tissue mobility."
+        },
+        {
+          "step": 2,
+          "instruction": "30–45 seconds per side."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref24_Rehab_HipFlexor_Strains.txt",
+      "sourceProtocol": "Hip Flexor / Rectus Femoris / Iliopsoas Strain Rehabilitation",
+      "indicationsKeywords": [
+        "functional / maintenance"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Maintain soft-tissue mobility.",
+      "defaultSets": "",
+      "defaultReps": "",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "30–45 sec",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [],
+      "equipmentNeeded": [
+        "Foam pad"
+      ],
+      "movementPlanes": [],
+      "difficulty": 4,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Chronic"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "5ffd87c0-a6c0-4441-af42-f729e83d3d82",
+      "name": "Walking Lunges",
+      "category": "Functional",
+      "purpose": "Integrate strength and flexibility.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Integrate strength and flexibility."
+        },
+        {
+          "step": 2,
+          "instruction": "2 x 10 steps per side."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref24_Rehab_HipFlexor_Strains.txt",
+      "sourceProtocol": "Hip Flexor / Rectus Femoris / Iliopsoas Strain Rehabilitation",
+      "indicationsKeywords": [
+        "functional / maintenance"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Integrate strength and flexibility.",
+      "defaultSets": "",
+      "defaultReps": "",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 3,
+      "loadLevel": "Full Weight Bearing",
+      "conditionClassifications": [
+        "Chronic"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "3fd1056a-20ff-4f23-a3aa-d2e6366f0170",
+      "name": "Postural Reset Routine",
+      "category": "Functional",
+      "purpose": "",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Chin tuck → scapular set → abdominal brace → glute activation."
+        },
+        {
+          "step": 2,
+          "instruction": "Repeat 3–5x/day."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref24_Rehab_HipFlexor_Strains.txt",
+      "sourceProtocol": "Hip Flexor / Rectus Femoris / Iliopsoas Strain Rehabilitation",
+      "indicationsKeywords": [
+        "functional / maintenance"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "",
+      "defaultSets": "",
+      "defaultReps": "",
+      "defaultHold": "",
+      "defaultFrequency": "3–5x/day",
+      "defaultDuration": "",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 3,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Chronic"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "f8da369a-6bdf-4355-bf88-0a427840efb2",
+      "name": "Stretch Routine",
+      "category": "ROM",
+      "purpose": "",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Include half-kneeling hip flexor, hamstring, and glute stretches 1–2x/day."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref24_Rehab_HipFlexor_Strains.txt",
+      "sourceProtocol": "Hip Flexor / Rectus Femoris / Iliopsoas Strain Rehabilitation",
+      "indicationsKeywords": [
+        "functional / maintenance"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "",
+      "defaultSets": "",
+      "defaultReps": "",
+      "defaultHold": "",
+      "defaultFrequency": "1–2x/day",
+      "defaultDuration": "",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 3,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Chronic"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    }
+  ]
+}

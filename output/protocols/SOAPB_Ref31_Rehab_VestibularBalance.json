@@ -1,0 +1,1221 @@
+{
+  "protocol_ref": "refunknown",
+  "protocol_name": "Vestibular / Balance / Positional Vertigo Rehabilitation",
+  "source_file": "SOAPB_Ref31_Rehab_VestibularBalance.txt",
+  "version": "1.0.0",
+  "last_updated": "2025-10-21T16:08:07.580220",
+  "schema_version": "1.0",
+  "phases": 4,
+  "total_exercises": 20,
+  "exercises": [
+    {
+      "exerciseID": "e1aac4e5-7e81-48b4-acbc-da6948e678f5",
+      "name": "Epley Maneuver (Posterior Canal BPPV)",
+      "category": "Vestibular",
+      "purpose": "Reposition displaced otoliths from posterior canal.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Sit upright; turn head 45° toward affected ear."
+        },
+        {
+          "step": 2,
+          "instruction": "Lie back quickly with head still turned; hold 30–60 sec."
+        },
+        {
+          "step": 3,
+          "instruction": "Turn head 90° to opposite side; hold 30–60 sec."
+        },
+        {
+          "step": 4,
+          "instruction": "Roll body onto side (nose angled toward floor); hold 30 sec."
+        },
+        {
+          "step": 5,
+          "instruction": "Sit up slowly; rest 1–2 min."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref31_Rehab_VestibularBalance.txt",
+      "sourceProtocol": "Vestibular / Balance / Positional Vertigo Rehabilitation",
+      "indicationsKeywords": [
+        "postural instability",
+        "dizziness",
+        "posterior canal bppv",
+        "canalith repositioning",
+        "vestibular dysfunction",
+        "acute",
+        "vertigo",
+        "balance disorder"
+      ],
+      "contraindicationsKeywords": [
+        "severe active vertigo",
+        "double vision",
+        "severe nausea"
+      ],
+      "clinicalReasoningNotes": "Reposition displaced otoliths from posterior canal.",
+      "defaultSets": "",
+      "defaultReps": "",
+      "defaultHold": "",
+      "defaultFrequency": "once or twice daily",
+      "defaultDuration": "30–60 sec",
+      "bodyRegions": [
+        "Head/Neck"
+      ],
+      "positions": [
+        "Seated",
+        "Supine"
+      ],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 1,
+      "loadLevel": "Non-Weight Bearing",
+      "conditionClassifications": [
+        "Acute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Dizziness reduction",
+        "Gaze stability improvement",
+        "Balance improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "60ff0e90-a75c-4020-ab94-c8d16440a22b",
+      "name": "Brandt–Daroff Exercises",
+      "category": "Vestibular",
+      "purpose": "Habituate and reposition remaining otoliths.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Habituate and reposition remaining otoliths."
+        },
+        {
+          "step": 2,
+          "instruction": "Sit upright, turn head 45° to one side, quickly lie on opposite side; hold 30 sec or until dizziness stops; sit up, repeat other side."
+        },
+        {
+          "step": 3,
+          "instruction": "5 repetitions each side, 2–3x/day."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref31_Rehab_VestibularBalance.txt",
+      "sourceProtocol": "Vestibular / Balance / Positional Vertigo Rehabilitation",
+      "indicationsKeywords": [
+        "postural instability",
+        "dizziness",
+        "vestibular dysfunction",
+        "acute",
+        "vertigo",
+        "balance disorder"
+      ],
+      "contraindicationsKeywords": [
+        "severe active vertigo",
+        "double vision",
+        "severe nausea"
+      ],
+      "clinicalReasoningNotes": "Habituate and reposition remaining otoliths.",
+      "defaultSets": "",
+      "defaultReps": "5",
+      "defaultHold": "",
+      "defaultFrequency": "2–3x/day",
+      "defaultDuration": "30 sec",
+      "bodyRegions": [
+        "Head/Neck"
+      ],
+      "positions": [
+        "Seated",
+        "Supine"
+      ],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 1,
+      "loadLevel": "Non-Weight Bearing",
+      "conditionClassifications": [
+        "Acute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Dizziness reduction",
+        "Gaze stability improvement",
+        "Balance improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "0b3abe30-c520-48d3-bdef-4b075d1af745",
+      "name": "Cervical Range Awareness",
+      "category": "Vestibular",
+      "purpose": "",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Avoid rapid or jerky head movements for first 24 hrs after repositioning."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref31_Rehab_VestibularBalance.txt",
+      "sourceProtocol": "Vestibular / Balance / Positional Vertigo Rehabilitation",
+      "indicationsKeywords": [
+        "postural instability",
+        "dizziness",
+        "vestibular dysfunction",
+        "acute",
+        "vertigo",
+        "balance disorder"
+      ],
+      "contraindicationsKeywords": [
+        "severe active vertigo",
+        "double vision",
+        "severe nausea"
+      ],
+      "clinicalReasoningNotes": "",
+      "defaultSets": "",
+      "defaultReps": "",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "",
+      "bodyRegions": [
+        "Head/Neck"
+      ],
+      "positions": [
+        "Seated"
+      ],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 1,
+      "loadLevel": "Non-Weight Bearing",
+      "conditionClassifications": [
+        "Acute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Dizziness reduction",
+        "Gaze stability improvement",
+        "Balance improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "e0418fb5-4157-4ac0-b0a5-236b32cbd700",
+      "name": "Breathing & Relaxation",
+      "category": "Vestibular",
+      "purpose": "Reduce autonomic symptoms during vertigo.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Reduce autonomic symptoms during vertigo."
+        },
+        {
+          "step": 2,
+          "instruction": "Slow diaphragmatic breathing, 5 breaths during dizzy spells."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref31_Rehab_VestibularBalance.txt",
+      "sourceProtocol": "Vestibular / Balance / Positional Vertigo Rehabilitation",
+      "indicationsKeywords": [
+        "postural instability",
+        "dizziness",
+        "vestibular dysfunction",
+        "acute",
+        "vertigo",
+        "balance disorder"
+      ],
+      "contraindicationsKeywords": [
+        "severe active vertigo",
+        "double vision",
+        "severe nausea"
+      ],
+      "clinicalReasoningNotes": "Reduce autonomic symptoms during vertigo.",
+      "defaultSets": "",
+      "defaultReps": "",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "",
+      "bodyRegions": [
+        "Head/Neck"
+      ],
+      "positions": [],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 1,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Acute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Dizziness reduction",
+        "Gaze stability improvement",
+        "Balance improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "66d1e143-2907-42da-a78d-324b50f6a359",
+      "name": "VOR x1 Gaze Stabilization",
+      "category": "Balance",
+      "purpose": "",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Focus eyes on a stationary target; rotate head side-to-side ~30°."
+        },
+        {
+          "step": 2,
+          "instruction": "Keep target clear; 1 min per direction, 2–3x/day."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref31_Rehab_VestibularBalance.txt",
+      "sourceProtocol": "Vestibular / Balance / Positional Vertigo Rehabilitation",
+      "indicationsKeywords": [
+        "postural instability",
+        "dizziness",
+        "visual vestibular mismatch",
+        "subacute",
+        "vestibular dysfunction",
+        "gaze instability",
+        "vertigo",
+        "balance disorder"
+      ],
+      "contraindicationsKeywords": [
+        "severe active vertigo",
+        "double vision",
+        "severe nausea"
+      ],
+      "clinicalReasoningNotes": "",
+      "defaultSets": "",
+      "defaultReps": "",
+      "defaultHold": "",
+      "defaultFrequency": "2–3x/day",
+      "defaultDuration": "1 min",
+      "bodyRegions": [
+        "Head/Neck"
+      ],
+      "positions": [],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 1,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Acute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Dizziness reduction",
+        "Gaze stability improvement",
+        "Balance improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "3c7c35f5-5b68-4d6b-9b59-da9e2a6b36bb",
+      "name": "VOR x2 (Advanced)",
+      "category": "Balance",
+      "purpose": "",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Move head and target in opposite directions."
+        },
+        {
+          "step": 2,
+          "instruction": "30–60 sec sessions, 1–2x/day."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref31_Rehab_VestibularBalance.txt",
+      "sourceProtocol": "Vestibular / Balance / Positional Vertigo Rehabilitation",
+      "indicationsKeywords": [
+        "postural instability",
+        "dizziness",
+        "visual vestibular mismatch",
+        "subacute",
+        "vestibular dysfunction",
+        "gaze instability",
+        "vertigo",
+        "balance disorder"
+      ],
+      "contraindicationsKeywords": [
+        "severe active vertigo",
+        "double vision",
+        "severe nausea"
+      ],
+      "clinicalReasoningNotes": "",
+      "defaultSets": "",
+      "defaultReps": "",
+      "defaultHold": "",
+      "defaultFrequency": "1–2x/day",
+      "defaultDuration": "30–60 sec",
+      "bodyRegions": [
+        "Head/Neck"
+      ],
+      "positions": [
+        "Seated"
+      ],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 3,
+      "loadLevel": "Non-Weight Bearing",
+      "conditionClassifications": [
+        "Acute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Dizziness reduction",
+        "Gaze stability improvement",
+        "Balance improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "5c28cf70-afce-42d3-984d-4a3ce7243318",
+      "name": "Visual Tracking (Smooth Pursuit)",
+      "category": "Balance",
+      "purpose": "",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Follow a moving target (pen or finger) with eyes while head still."
+        },
+        {
+          "step": 2,
+          "instruction": "10 slow passes left-right, up-down."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref31_Rehab_VestibularBalance.txt",
+      "sourceProtocol": "Vestibular / Balance / Positional Vertigo Rehabilitation",
+      "indicationsKeywords": [
+        "postural instability",
+        "dizziness",
+        "subacute",
+        "vestibular dysfunction",
+        "vertigo",
+        "balance disorder"
+      ],
+      "contraindicationsKeywords": [
+        "severe active vertigo",
+        "double vision",
+        "severe nausea"
+      ],
+      "clinicalReasoningNotes": "",
+      "defaultSets": "",
+      "defaultReps": "",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "",
+      "bodyRegions": [
+        "Head/Neck"
+      ],
+      "positions": [],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 1,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Acute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Dizziness reduction",
+        "Gaze stability improvement",
+        "Balance improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "d8babc33-c6f6-4039-a883-f38c9f041cc6",
+      "name": "Saccades",
+      "category": "Balance",
+      "purpose": "",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Quickly shift gaze between two fixed points."
+        },
+        {
+          "step": 2,
+          "instruction": "10 reps each direction, 2–3 sets."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref31_Rehab_VestibularBalance.txt",
+      "sourceProtocol": "Vestibular / Balance / Positional Vertigo Rehabilitation",
+      "indicationsKeywords": [
+        "postural instability",
+        "dizziness",
+        "subacute",
+        "vestibular dysfunction",
+        "vertigo",
+        "balance disorder"
+      ],
+      "contraindicationsKeywords": [
+        "severe active vertigo",
+        "double vision",
+        "severe nausea"
+      ],
+      "clinicalReasoningNotes": "",
+      "defaultSets": "10",
+      "defaultReps": "10",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "",
+      "bodyRegions": [
+        "Head/Neck"
+      ],
+      "positions": [],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 1,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Acute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Dizziness reduction",
+        "Gaze stability improvement",
+        "Balance improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "9ab2bb7b-0b5d-4bbb-b161-7f876449e1dc",
+      "name": "Eye–Head Coordination Drills",
+      "category": "Vestibular",
+      "purpose": "",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Move eyes and head together, then separate timing."
+        },
+        {
+          "step": 2,
+          "instruction": "10 reps, 1–2 sets."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref31_Rehab_VestibularBalance.txt",
+      "sourceProtocol": "Vestibular / Balance / Positional Vertigo Rehabilitation",
+      "indicationsKeywords": [
+        "postural instability",
+        "dizziness",
+        "subacute",
+        "vestibular dysfunction",
+        "vertigo",
+        "balance disorder"
+      ],
+      "contraindicationsKeywords": [
+        "severe active vertigo",
+        "double vision",
+        "severe nausea"
+      ],
+      "clinicalReasoningNotes": "",
+      "defaultSets": "10",
+      "defaultReps": "10",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "",
+      "bodyRegions": [
+        "Head/Neck"
+      ],
+      "positions": [],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 1,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Acute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Dizziness reduction",
+        "Gaze stability improvement",
+        "Balance improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "719b8a9e-514d-45ac-8a3e-12bf910ad59e",
+      "name": "Romberg Stance",
+      "category": "Balance",
+      "purpose": "",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Feet together, eyes open → eyes closed."
+        },
+        {
+          "step": 2,
+          "instruction": "Hold 20–30 sec, 2 reps."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref31_Rehab_VestibularBalance.txt",
+      "sourceProtocol": "Vestibular / Balance / Positional Vertigo Rehabilitation",
+      "indicationsKeywords": [
+        "postural instability",
+        "dizziness",
+        "fall prevention",
+        "balance training",
+        "vestibular dysfunction",
+        "balance & postural integration",
+        "vertigo",
+        "balance disorder"
+      ],
+      "contraindicationsKeywords": [
+        "severe active vertigo",
+        "double vision",
+        "severe nausea"
+      ],
+      "clinicalReasoningNotes": "",
+      "defaultSets": "2",
+      "defaultReps": "2",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "20–30 sec",
+      "bodyRegions": [
+        "Head/Neck"
+      ],
+      "positions": [],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 2,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Subacute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Dizziness reduction",
+        "Gaze stability improvement",
+        "Balance improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "09941d9b-53ba-4ac8-b4cb-f95661ec0406",
+      "name": "Tandem Stance (Heel-to-Toe)",
+      "category": "Balance",
+      "purpose": "Narrow base balance control.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Narrow base balance control."
+        },
+        {
+          "step": 2,
+          "instruction": "Hold 20 sec, 2 reps each direction."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref31_Rehab_VestibularBalance.txt",
+      "sourceProtocol": "Vestibular / Balance / Positional Vertigo Rehabilitation",
+      "indicationsKeywords": [
+        "postural instability",
+        "dizziness",
+        "fall prevention",
+        "balance training",
+        "vestibular dysfunction",
+        "balance & postural integration",
+        "vertigo",
+        "balance disorder"
+      ],
+      "contraindicationsKeywords": [
+        "severe active vertigo",
+        "double vision",
+        "severe nausea"
+      ],
+      "clinicalReasoningNotes": "Narrow base balance control.",
+      "defaultSets": "2",
+      "defaultReps": "2",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "20 sec",
+      "bodyRegions": [
+        "Head/Neck"
+      ],
+      "positions": [],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 2,
+      "loadLevel": "Full Weight Bearing",
+      "conditionClassifications": [
+        "Subacute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Dizziness reduction",
+        "Gaze stability improvement",
+        "Balance improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "ec1483ad-5694-4161-9a50-3578baad4bbb",
+      "name": "Single-Leg Balance",
+      "category": "Balance",
+      "purpose": "",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "15–30 sec each leg; progress to eyes closed."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref31_Rehab_VestibularBalance.txt",
+      "sourceProtocol": "Vestibular / Balance / Positional Vertigo Rehabilitation",
+      "indicationsKeywords": [
+        "postural instability",
+        "dizziness",
+        "fall prevention",
+        "balance training",
+        "vestibular dysfunction",
+        "balance & postural integration",
+        "vertigo",
+        "balance disorder"
+      ],
+      "contraindicationsKeywords": [
+        "severe active vertigo",
+        "double vision",
+        "severe nausea"
+      ],
+      "clinicalReasoningNotes": "",
+      "defaultSets": "",
+      "defaultReps": "",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "15–30 sec",
+      "bodyRegions": [
+        "Head/Neck"
+      ],
+      "positions": [],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 2,
+      "loadLevel": "Full Weight Bearing",
+      "conditionClassifications": [
+        "Subacute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Dizziness reduction",
+        "Gaze stability improvement",
+        "Balance improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "11669730-241b-4706-9c48-40053e20108b",
+      "name": "Head Movements During Balance",
+      "category": "Balance",
+      "purpose": "",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Perform small horizontal/vertical head turns while maintaining balance."
+        },
+        {
+          "step": 2,
+          "instruction": "10–15 sec, 2 reps."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref31_Rehab_VestibularBalance.txt",
+      "sourceProtocol": "Vestibular / Balance / Positional Vertigo Rehabilitation",
+      "indicationsKeywords": [
+        "postural instability",
+        "dizziness",
+        "fall prevention",
+        "balance training",
+        "vestibular dysfunction",
+        "balance & postural integration",
+        "vertigo",
+        "balance disorder"
+      ],
+      "contraindicationsKeywords": [
+        "severe active vertigo",
+        "double vision",
+        "severe nausea"
+      ],
+      "clinicalReasoningNotes": "",
+      "defaultSets": "2",
+      "defaultReps": "2",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "10–15 sec",
+      "bodyRegions": [
+        "Head/Neck"
+      ],
+      "positions": [],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 2,
+      "loadLevel": "Full Weight Bearing",
+      "conditionClassifications": [
+        "Subacute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Dizziness reduction",
+        "Gaze stability improvement",
+        "Balance improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "3db173d0-df4d-46d4-881e-4e11d9d7907e",
+      "name": "Foam Surface Balance (Advanced)",
+      "category": "Balance",
+      "purpose": "",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Stand on foam pad or pillow, eyes open/closed, 20 sec hold."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref31_Rehab_VestibularBalance.txt",
+      "sourceProtocol": "Vestibular / Balance / Positional Vertigo Rehabilitation",
+      "indicationsKeywords": [
+        "postural instability",
+        "dizziness",
+        "fall prevention",
+        "balance training",
+        "vestibular dysfunction",
+        "balance & postural integration",
+        "vertigo",
+        "balance disorder"
+      ],
+      "contraindicationsKeywords": [
+        "severe active vertigo",
+        "double vision",
+        "severe nausea"
+      ],
+      "clinicalReasoningNotes": "",
+      "defaultSets": "",
+      "defaultReps": "",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "20 sec hold",
+      "bodyRegions": [
+        "Head/Neck"
+      ],
+      "positions": [
+        "Standing"
+      ],
+      "equipmentNeeded": [
+        "Foam pad",
+        "Pillow"
+      ],
+      "movementPlanes": [],
+      "difficulty": 4,
+      "loadLevel": "Full Weight Bearing",
+      "conditionClassifications": [
+        "Subacute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Dizziness reduction",
+        "Gaze stability improvement",
+        "Balance improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "2681b9a7-af66-4592-ba18-e4ef6aa7bf42",
+      "name": "March in Place with Head Turns",
+      "category": "Vestibular",
+      "purpose": "",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "10–15 steps with gentle head motion."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref31_Rehab_VestibularBalance.txt",
+      "sourceProtocol": "Vestibular / Balance / Positional Vertigo Rehabilitation",
+      "indicationsKeywords": [
+        "postural instability",
+        "dizziness",
+        "vestibular dysfunction",
+        "balance & postural integration",
+        "vertigo",
+        "balance disorder"
+      ],
+      "contraindicationsKeywords": [
+        "severe active vertigo",
+        "double vision",
+        "severe nausea"
+      ],
+      "clinicalReasoningNotes": "",
+      "defaultSets": "",
+      "defaultReps": "",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "",
+      "bodyRegions": [
+        "Head/Neck"
+      ],
+      "positions": [],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 2,
+      "loadLevel": "Full Weight Bearing",
+      "conditionClassifications": [
+        "Subacute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Dizziness reduction",
+        "Gaze stability improvement",
+        "Balance improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "3c428c4b-342a-40c2-88ef-17b040d472be",
+      "name": "Functional Walking Drills",
+      "category": "Vestibular",
+      "purpose": "",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Walk straight line, turn head side to side every 3 steps."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref31_Rehab_VestibularBalance.txt",
+      "sourceProtocol": "Vestibular / Balance / Positional Vertigo Rehabilitation",
+      "indicationsKeywords": [
+        "postural instability",
+        "dizziness",
+        "vestibular dysfunction",
+        "balance & postural integration",
+        "vertigo",
+        "balance disorder"
+      ],
+      "contraindicationsKeywords": [
+        "severe active vertigo",
+        "double vision",
+        "severe nausea"
+      ],
+      "clinicalReasoningNotes": "",
+      "defaultSets": "",
+      "defaultReps": "",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "",
+      "bodyRegions": [
+        "Head/Neck"
+      ],
+      "positions": [],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 2,
+      "loadLevel": "Full Weight Bearing",
+      "conditionClassifications": [
+        "Subacute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Dizziness reduction",
+        "Gaze stability improvement",
+        "Balance improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "36138331-02d5-4f9a-87b6-31d610471068",
+      "name": "Daily Balance Circuit",
+      "category": "Balance",
+      "purpose": "",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Romberg → Tandem → Single-Leg → Head Turn Series."
+        },
+        {
+          "step": 2,
+          "instruction": "3–5 minutes daily."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref31_Rehab_VestibularBalance.txt",
+      "sourceProtocol": "Vestibular / Balance / Positional Vertigo Rehabilitation",
+      "indicationsKeywords": [
+        "postural instability",
+        "dizziness",
+        "maintenance / adaptation",
+        "fall prevention",
+        "balance training",
+        "vestibular dysfunction",
+        "vertigo",
+        "balance disorder"
+      ],
+      "contraindicationsKeywords": [
+        "severe active vertigo",
+        "double vision",
+        "severe nausea"
+      ],
+      "clinicalReasoningNotes": "",
+      "defaultSets": "",
+      "defaultReps": "",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "3–5 min",
+      "bodyRegions": [
+        "Head/Neck"
+      ],
+      "positions": [],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 3,
+      "loadLevel": "Full Weight Bearing",
+      "conditionClassifications": [
+        "Chronic"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Dizziness reduction",
+        "Gaze stability improvement",
+        "Balance improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "5a18418c-53d2-448a-ac8f-d6b741ae2051",
+      "name": "Walking Program",
+      "category": "Vestibular",
+      "purpose": "",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Gradual increase in duration and environmental challenge."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref31_Rehab_VestibularBalance.txt",
+      "sourceProtocol": "Vestibular / Balance / Positional Vertigo Rehabilitation",
+      "indicationsKeywords": [
+        "postural instability",
+        "dizziness",
+        "maintenance / adaptation",
+        "vestibular dysfunction",
+        "vertigo",
+        "balance disorder"
+      ],
+      "contraindicationsKeywords": [
+        "severe active vertigo",
+        "double vision",
+        "severe nausea"
+      ],
+      "clinicalReasoningNotes": "",
+      "defaultSets": "",
+      "defaultReps": "",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "",
+      "bodyRegions": [
+        "Head/Neck"
+      ],
+      "positions": [],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 3,
+      "loadLevel": "Full Weight Bearing",
+      "conditionClassifications": [
+        "Chronic"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Dizziness reduction",
+        "Gaze stability improvement",
+        "Balance improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "4067d0e3-6e60-4821-8008-ae15daab37bf",
+      "name": "Postural Reset",
+      "category": "Vestibular",
+      "purpose": "",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Chin tuck → scapular set → upright thoracic → slow breathing."
+        },
+        {
+          "step": 2,
+          "instruction": "Repeat 3–5x/day."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref31_Rehab_VestibularBalance.txt",
+      "sourceProtocol": "Vestibular / Balance / Positional Vertigo Rehabilitation",
+      "indicationsKeywords": [
+        "postural instability",
+        "dizziness",
+        "maintenance / adaptation",
+        "vestibular dysfunction",
+        "vertigo",
+        "balance disorder"
+      ],
+      "contraindicationsKeywords": [
+        "severe active vertigo",
+        "double vision",
+        "severe nausea"
+      ],
+      "clinicalReasoningNotes": "",
+      "defaultSets": "",
+      "defaultReps": "",
+      "defaultHold": "",
+      "defaultFrequency": "3–5x/day",
+      "defaultDuration": "",
+      "bodyRegions": [
+        "Head/Neck"
+      ],
+      "positions": [],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 3,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Chronic"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Dizziness reduction",
+        "Gaze stability improvement",
+        "Balance improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "4ea6e457-4529-461a-a7b1-73b8b5d08551",
+      "name": "Lifestyle & Safety",
+      "category": "Vestibular",
+      "purpose": "",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Avoid lying on affected side for 24 hours post-Epley."
+        },
+        {
+          "step": 2,
+          "instruction": "Gradually expose to positional triggers to build tolerance."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref31_Rehab_VestibularBalance.txt",
+      "sourceProtocol": "Vestibular / Balance / Positional Vertigo Rehabilitation",
+      "indicationsKeywords": [
+        "postural instability",
+        "dizziness",
+        "maintenance / adaptation",
+        "vestibular dysfunction",
+        "vertigo",
+        "balance disorder"
+      ],
+      "contraindicationsKeywords": [
+        "severe active vertigo",
+        "double vision",
+        "severe nausea"
+      ],
+      "clinicalReasoningNotes": "",
+      "defaultSets": "",
+      "defaultReps": "",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "",
+      "bodyRegions": [
+        "Head/Neck"
+      ],
+      "positions": [
+        "Seated",
+        "Supine",
+        "Side-lying"
+      ],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 3,
+      "loadLevel": "Non-Weight Bearing",
+      "conditionClassifications": [
+        "Chronic"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Dizziness reduction",
+        "Gaze stability improvement",
+        "Balance improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    }
+  ]
+}

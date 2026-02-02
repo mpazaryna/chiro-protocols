@@ -1,0 +1,1767 @@
+{
+  "version": "1.0.0",
+  "last_updated": "2025-10-21T11:15:01.940372",
+  "schema_version": "1.0",
+  "total_exercises": 35,
+  "exercises": [
+    {
+      "exerciseID": "ref31_ex001",
+      "name": "Epley Maneuver (Posterior Canal BPPV)",
+      "category": "Vestibular",
+      "purpose": "Reposition displaced otoliths from posterior canal.",
+      "instructions": [
+        "Sit upright; turn head 45° toward affected ear.",
+        "Lie back quickly with head still turned; hold 30–60 sec.",
+        "Turn head 90° to opposite side; hold 30–60 sec.",
+        "Roll body onto side (nose angled toward floor); hold 30 sec.",
+        "Sit up slowly; rest 1–2 min."
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "ref31-rehab-vestibular-balance.txt",
+      "sourceProtocol": "Vestibular / Balance / Positional Vertigo Rehabilitation",
+      "indicationsKeywords": [
+        "postural instability",
+        "canalith repositioning",
+        "vestibular dysfunction",
+        "balance disorder",
+        "dizziness",
+        "posterior canal bppv",
+        "vertigo",
+        "acute"
+      ],
+      "contraindicationsKeywords": [
+        "severe active vertigo",
+        "double vision",
+        "severe nausea"
+      ],
+      "clinicalReasoningNotes": "Reposition displaced otoliths from posterior canal.",
+      "defaultSets": "",
+      "defaultReps": "",
+      "defaultHold": "",
+      "defaultFrequency": "once or twice daily",
+      "defaultDuration": "30–60 sec",
+      "bodyRegions": [
+        "Head/Neck"
+      ],
+      "positions": [
+        "Seated",
+        "Supine"
+      ],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 1,
+      "loadLevel": "Non-Weight Bearing",
+      "conditionClassifications": [
+        "Acute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Dizziness reduction",
+        "Gaze stability improvement",
+        "Balance improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "ref31_ex002",
+      "name": "Brandt–Daroff Exercises",
+      "category": "Vestibular",
+      "purpose": "Habituate and reposition remaining otoliths.",
+      "instructions": [
+        "Purpose: Habituate and reposition remaining otoliths.",
+        "Sit upright, turn head 45° to one side, quickly lie on opposite side; hold 30 sec or until dizziness stops; sit up, repeat other side.",
+        "5 repetitions each side, 2–3x/day."
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "ref31-rehab-vestibular-balance.txt",
+      "sourceProtocol": "Vestibular / Balance / Positional Vertigo Rehabilitation",
+      "indicationsKeywords": [
+        "postural instability",
+        "vestibular dysfunction",
+        "balance disorder",
+        "dizziness",
+        "vertigo",
+        "acute"
+      ],
+      "contraindicationsKeywords": [
+        "severe active vertigo",
+        "double vision",
+        "severe nausea"
+      ],
+      "clinicalReasoningNotes": "Habituate and reposition remaining otoliths.",
+      "defaultSets": "",
+      "defaultReps": "5",
+      "defaultHold": "",
+      "defaultFrequency": "2–3x/day",
+      "defaultDuration": "30 sec",
+      "bodyRegions": [
+        "Head/Neck"
+      ],
+      "positions": [
+        "Seated",
+        "Supine"
+      ],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 1,
+      "loadLevel": "Non-Weight Bearing",
+      "conditionClassifications": [
+        "Acute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Dizziness reduction",
+        "Gaze stability improvement",
+        "Balance improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "ref31_ex003",
+      "name": "Cervical Range Awareness",
+      "category": "Vestibular",
+      "purpose": "",
+      "instructions": [
+        "Avoid rapid or jerky head movements for first 24 hrs after repositioning."
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "ref31-rehab-vestibular-balance.txt",
+      "sourceProtocol": "Vestibular / Balance / Positional Vertigo Rehabilitation",
+      "indicationsKeywords": [
+        "postural instability",
+        "vestibular dysfunction",
+        "balance disorder",
+        "dizziness",
+        "vertigo",
+        "acute"
+      ],
+      "contraindicationsKeywords": [
+        "severe active vertigo",
+        "double vision",
+        "severe nausea"
+      ],
+      "clinicalReasoningNotes": "",
+      "defaultSets": "",
+      "defaultReps": "",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "",
+      "bodyRegions": [
+        "Head/Neck"
+      ],
+      "positions": [
+        "Seated"
+      ],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 1,
+      "loadLevel": "Non-Weight Bearing",
+      "conditionClassifications": [
+        "Acute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Dizziness reduction",
+        "Gaze stability improvement",
+        "Balance improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "ref31_ex004",
+      "name": "Breathing & Relaxation",
+      "category": "Vestibular",
+      "purpose": "Reduce autonomic symptoms during vertigo.",
+      "instructions": [
+        "Purpose: Reduce autonomic symptoms during vertigo.",
+        "Slow diaphragmatic breathing, 5 breaths during dizzy spells."
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "ref31-rehab-vestibular-balance.txt",
+      "sourceProtocol": "Vestibular / Balance / Positional Vertigo Rehabilitation",
+      "indicationsKeywords": [
+        "postural instability",
+        "vestibular dysfunction",
+        "balance disorder",
+        "dizziness",
+        "vertigo",
+        "acute"
+      ],
+      "contraindicationsKeywords": [
+        "severe active vertigo",
+        "double vision",
+        "severe nausea"
+      ],
+      "clinicalReasoningNotes": "Reduce autonomic symptoms during vertigo.",
+      "defaultSets": "",
+      "defaultReps": "",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "",
+      "bodyRegions": [
+        "Head/Neck"
+      ],
+      "positions": [],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 1,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Acute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Dizziness reduction",
+        "Gaze stability improvement",
+        "Balance improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "ref31_ex005",
+      "name": "VOR x1 Gaze Stabilization",
+      "category": "Balance",
+      "purpose": "",
+      "instructions": [
+        "Focus eyes on a stationary target; rotate head side-to-side ~30°.",
+        "Keep target clear; 1 min per direction, 2–3x/day."
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "ref31-rehab-vestibular-balance.txt",
+      "sourceProtocol": "Vestibular / Balance / Positional Vertigo Rehabilitation",
+      "indicationsKeywords": [
+        "postural instability",
+        "vestibular dysfunction",
+        "balance disorder",
+        "dizziness",
+        "visual vestibular mismatch",
+        "subacute",
+        "vertigo",
+        "gaze instability"
+      ],
+      "contraindicationsKeywords": [
+        "severe active vertigo",
+        "double vision",
+        "severe nausea"
+      ],
+      "clinicalReasoningNotes": "",
+      "defaultSets": "",
+      "defaultReps": "",
+      "defaultHold": "",
+      "defaultFrequency": "2–3x/day",
+      "defaultDuration": "1 min",
+      "bodyRegions": [
+        "Head/Neck"
+      ],
+      "positions": [],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 1,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Acute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Dizziness reduction",
+        "Gaze stability improvement",
+        "Balance improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "ref31_ex006",
+      "name": "VOR x2 (Advanced)",
+      "category": "Balance",
+      "purpose": "",
+      "instructions": [
+        "Move head and target in opposite directions.",
+        "30–60 sec sessions, 1–2x/day."
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "ref31-rehab-vestibular-balance.txt",
+      "sourceProtocol": "Vestibular / Balance / Positional Vertigo Rehabilitation",
+      "indicationsKeywords": [
+        "postural instability",
+        "vestibular dysfunction",
+        "balance disorder",
+        "dizziness",
+        "visual vestibular mismatch",
+        "subacute",
+        "vertigo",
+        "gaze instability"
+      ],
+      "contraindicationsKeywords": [
+        "severe active vertigo",
+        "double vision",
+        "severe nausea"
+      ],
+      "clinicalReasoningNotes": "",
+      "defaultSets": "",
+      "defaultReps": "",
+      "defaultHold": "",
+      "defaultFrequency": "1–2x/day",
+      "defaultDuration": "30–60 sec",
+      "bodyRegions": [
+        "Head/Neck"
+      ],
+      "positions": [
+        "Seated"
+      ],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 3,
+      "loadLevel": "Non-Weight Bearing",
+      "conditionClassifications": [
+        "Acute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Dizziness reduction",
+        "Gaze stability improvement",
+        "Balance improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "ref31_ex007",
+      "name": "Visual Tracking (Smooth Pursuit)",
+      "category": "Balance",
+      "purpose": "",
+      "instructions": [
+        "Follow a moving target (pen or finger) with eyes while head still.",
+        "10 slow passes left-right, up-down."
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "ref31-rehab-vestibular-balance.txt",
+      "sourceProtocol": "Vestibular / Balance / Positional Vertigo Rehabilitation",
+      "indicationsKeywords": [
+        "postural instability",
+        "vestibular dysfunction",
+        "balance disorder",
+        "dizziness",
+        "subacute",
+        "vertigo"
+      ],
+      "contraindicationsKeywords": [
+        "severe active vertigo",
+        "double vision",
+        "severe nausea"
+      ],
+      "clinicalReasoningNotes": "",
+      "defaultSets": "",
+      "defaultReps": "",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "",
+      "bodyRegions": [
+        "Head/Neck"
+      ],
+      "positions": [],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 1,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Acute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Dizziness reduction",
+        "Gaze stability improvement",
+        "Balance improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "ref31_ex008",
+      "name": "Saccades",
+      "category": "Balance",
+      "purpose": "",
+      "instructions": [
+        "Quickly shift gaze between two fixed points.",
+        "10 reps each direction, 2–3 sets."
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "ref31-rehab-vestibular-balance.txt",
+      "sourceProtocol": "Vestibular / Balance / Positional Vertigo Rehabilitation",
+      "indicationsKeywords": [
+        "postural instability",
+        "vestibular dysfunction",
+        "balance disorder",
+        "dizziness",
+        "subacute",
+        "vertigo"
+      ],
+      "contraindicationsKeywords": [
+        "severe active vertigo",
+        "double vision",
+        "severe nausea"
+      ],
+      "clinicalReasoningNotes": "",
+      "defaultSets": "10",
+      "defaultReps": "10",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "",
+      "bodyRegions": [
+        "Head/Neck"
+      ],
+      "positions": [],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 1,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Acute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Dizziness reduction",
+        "Gaze stability improvement",
+        "Balance improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "ref31_ex009",
+      "name": "Eye–Head Coordination Drills",
+      "category": "Vestibular",
+      "purpose": "",
+      "instructions": [
+        "Move eyes and head together, then separate timing.",
+        "10 reps, 1–2 sets."
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "ref31-rehab-vestibular-balance.txt",
+      "sourceProtocol": "Vestibular / Balance / Positional Vertigo Rehabilitation",
+      "indicationsKeywords": [
+        "postural instability",
+        "vestibular dysfunction",
+        "balance disorder",
+        "dizziness",
+        "subacute",
+        "vertigo"
+      ],
+      "contraindicationsKeywords": [
+        "severe active vertigo",
+        "double vision",
+        "severe nausea"
+      ],
+      "clinicalReasoningNotes": "",
+      "defaultSets": "10",
+      "defaultReps": "10",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "",
+      "bodyRegions": [
+        "Head/Neck"
+      ],
+      "positions": [],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 1,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Acute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Dizziness reduction",
+        "Gaze stability improvement",
+        "Balance improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "ref31_ex010",
+      "name": "Romberg Stance",
+      "category": "Balance",
+      "purpose": "",
+      "instructions": [
+        "Feet together, eyes open → eyes closed.",
+        "Hold 20–30 sec, 2 reps."
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "ref31-rehab-vestibular-balance.txt",
+      "sourceProtocol": "Vestibular / Balance / Positional Vertigo Rehabilitation",
+      "indicationsKeywords": [
+        "balance & postural integration",
+        "postural instability",
+        "fall prevention",
+        "vestibular dysfunction",
+        "balance training",
+        "balance disorder",
+        "dizziness",
+        "vertigo"
+      ],
+      "contraindicationsKeywords": [
+        "severe active vertigo",
+        "double vision",
+        "severe nausea"
+      ],
+      "clinicalReasoningNotes": "",
+      "defaultSets": "2",
+      "defaultReps": "2",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "20–30 sec",
+      "bodyRegions": [
+        "Head/Neck"
+      ],
+      "positions": [],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 2,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Subacute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Dizziness reduction",
+        "Gaze stability improvement",
+        "Balance improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "ref31_ex011",
+      "name": "Tandem Stance (Heel-to-Toe)",
+      "category": "Balance",
+      "purpose": "Narrow base balance control.",
+      "instructions": [
+        "Purpose: Narrow base balance control.",
+        "Hold 20 sec, 2 reps each direction."
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "ref31-rehab-vestibular-balance.txt",
+      "sourceProtocol": "Vestibular / Balance / Positional Vertigo Rehabilitation",
+      "indicationsKeywords": [
+        "balance & postural integration",
+        "postural instability",
+        "fall prevention",
+        "vestibular dysfunction",
+        "balance training",
+        "balance disorder",
+        "dizziness",
+        "vertigo"
+      ],
+      "contraindicationsKeywords": [
+        "severe active vertigo",
+        "double vision",
+        "severe nausea"
+      ],
+      "clinicalReasoningNotes": "Narrow base balance control.",
+      "defaultSets": "2",
+      "defaultReps": "2",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "20 sec",
+      "bodyRegions": [
+        "Head/Neck"
+      ],
+      "positions": [],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 2,
+      "loadLevel": "Full Weight Bearing",
+      "conditionClassifications": [
+        "Subacute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Dizziness reduction",
+        "Gaze stability improvement",
+        "Balance improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "ref31_ex012",
+      "name": "Single-Leg Balance",
+      "category": "Balance",
+      "purpose": "",
+      "instructions": [
+        "15–30 sec each leg; progress to eyes closed."
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "ref31-rehab-vestibular-balance.txt",
+      "sourceProtocol": "Vestibular / Balance / Positional Vertigo Rehabilitation",
+      "indicationsKeywords": [
+        "balance & postural integration",
+        "postural instability",
+        "fall prevention",
+        "vestibular dysfunction",
+        "balance training",
+        "balance disorder",
+        "dizziness",
+        "vertigo"
+      ],
+      "contraindicationsKeywords": [
+        "severe active vertigo",
+        "double vision",
+        "severe nausea"
+      ],
+      "clinicalReasoningNotes": "",
+      "defaultSets": "",
+      "defaultReps": "",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "15–30 sec",
+      "bodyRegions": [
+        "Head/Neck"
+      ],
+      "positions": [],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 2,
+      "loadLevel": "Full Weight Bearing",
+      "conditionClassifications": [
+        "Subacute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Dizziness reduction",
+        "Gaze stability improvement",
+        "Balance improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "ref31_ex013",
+      "name": "Head Movements During Balance",
+      "category": "Balance",
+      "purpose": "",
+      "instructions": [
+        "Perform small horizontal/vertical head turns while maintaining balance.",
+        "10–15 sec, 2 reps."
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "ref31-rehab-vestibular-balance.txt",
+      "sourceProtocol": "Vestibular / Balance / Positional Vertigo Rehabilitation",
+      "indicationsKeywords": [
+        "balance & postural integration",
+        "postural instability",
+        "fall prevention",
+        "vestibular dysfunction",
+        "balance training",
+        "balance disorder",
+        "dizziness",
+        "vertigo"
+      ],
+      "contraindicationsKeywords": [
+        "severe active vertigo",
+        "double vision",
+        "severe nausea"
+      ],
+      "clinicalReasoningNotes": "",
+      "defaultSets": "2",
+      "defaultReps": "2",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "10–15 sec",
+      "bodyRegions": [
+        "Head/Neck"
+      ],
+      "positions": [],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 2,
+      "loadLevel": "Full Weight Bearing",
+      "conditionClassifications": [
+        "Subacute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Dizziness reduction",
+        "Gaze stability improvement",
+        "Balance improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "ref31_ex014",
+      "name": "Foam Surface Balance (Advanced)",
+      "category": "Balance",
+      "purpose": "",
+      "instructions": [
+        "Stand on foam pad or pillow, eyes open/closed, 20 sec hold."
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "ref31-rehab-vestibular-balance.txt",
+      "sourceProtocol": "Vestibular / Balance / Positional Vertigo Rehabilitation",
+      "indicationsKeywords": [
+        "balance & postural integration",
+        "postural instability",
+        "fall prevention",
+        "vestibular dysfunction",
+        "balance training",
+        "balance disorder",
+        "dizziness",
+        "vertigo"
+      ],
+      "contraindicationsKeywords": [
+        "severe active vertigo",
+        "double vision",
+        "severe nausea"
+      ],
+      "clinicalReasoningNotes": "",
+      "defaultSets": "",
+      "defaultReps": "",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "20 sec hold",
+      "bodyRegions": [
+        "Head/Neck"
+      ],
+      "positions": [
+        "Standing"
+      ],
+      "equipmentNeeded": [
+        "Foam pad",
+        "Pillow"
+      ],
+      "movementPlanes": [],
+      "difficulty": 4,
+      "loadLevel": "Full Weight Bearing",
+      "conditionClassifications": [
+        "Subacute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Dizziness reduction",
+        "Gaze stability improvement",
+        "Balance improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "ref31_ex015",
+      "name": "March in Place with Head Turns",
+      "category": "Vestibular",
+      "purpose": "",
+      "instructions": [
+        "10–15 steps with gentle head motion."
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "ref31-rehab-vestibular-balance.txt",
+      "sourceProtocol": "Vestibular / Balance / Positional Vertigo Rehabilitation",
+      "indicationsKeywords": [
+        "balance & postural integration",
+        "postural instability",
+        "vestibular dysfunction",
+        "balance disorder",
+        "dizziness",
+        "vertigo"
+      ],
+      "contraindicationsKeywords": [
+        "severe active vertigo",
+        "double vision",
+        "severe nausea"
+      ],
+      "clinicalReasoningNotes": "",
+      "defaultSets": "",
+      "defaultReps": "",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "",
+      "bodyRegions": [
+        "Head/Neck"
+      ],
+      "positions": [],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 2,
+      "loadLevel": "Full Weight Bearing",
+      "conditionClassifications": [
+        "Subacute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Dizziness reduction",
+        "Gaze stability improvement",
+        "Balance improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "ref31_ex016",
+      "name": "Functional Walking Drills",
+      "category": "Vestibular",
+      "purpose": "",
+      "instructions": [
+        "Walk straight line, turn head side to side every 3 steps."
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "ref31-rehab-vestibular-balance.txt",
+      "sourceProtocol": "Vestibular / Balance / Positional Vertigo Rehabilitation",
+      "indicationsKeywords": [
+        "balance & postural integration",
+        "postural instability",
+        "vestibular dysfunction",
+        "balance disorder",
+        "dizziness",
+        "vertigo"
+      ],
+      "contraindicationsKeywords": [
+        "severe active vertigo",
+        "double vision",
+        "severe nausea"
+      ],
+      "clinicalReasoningNotes": "",
+      "defaultSets": "",
+      "defaultReps": "",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "",
+      "bodyRegions": [
+        "Head/Neck"
+      ],
+      "positions": [],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 2,
+      "loadLevel": "Full Weight Bearing",
+      "conditionClassifications": [
+        "Subacute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Dizziness reduction",
+        "Gaze stability improvement",
+        "Balance improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "ref31_ex017",
+      "name": "Daily Balance Circuit",
+      "category": "Balance",
+      "purpose": "",
+      "instructions": [
+        "Romberg → Tandem → Single-Leg → Head Turn Series.",
+        "3–5 minutes daily."
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "ref31-rehab-vestibular-balance.txt",
+      "sourceProtocol": "Vestibular / Balance / Positional Vertigo Rehabilitation",
+      "indicationsKeywords": [
+        "maintenance / adaptation",
+        "postural instability",
+        "fall prevention",
+        "vestibular dysfunction",
+        "balance training",
+        "balance disorder",
+        "dizziness",
+        "vertigo"
+      ],
+      "contraindicationsKeywords": [
+        "severe active vertigo",
+        "double vision",
+        "severe nausea"
+      ],
+      "clinicalReasoningNotes": "",
+      "defaultSets": "",
+      "defaultReps": "",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "3–5 min",
+      "bodyRegions": [
+        "Head/Neck"
+      ],
+      "positions": [],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 3,
+      "loadLevel": "Full Weight Bearing",
+      "conditionClassifications": [
+        "Chronic"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Dizziness reduction",
+        "Gaze stability improvement",
+        "Balance improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "ref31_ex018",
+      "name": "Walking Program",
+      "category": "Vestibular",
+      "purpose": "",
+      "instructions": [
+        "Gradual increase in duration and environmental challenge."
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "ref31-rehab-vestibular-balance.txt",
+      "sourceProtocol": "Vestibular / Balance / Positional Vertigo Rehabilitation",
+      "indicationsKeywords": [
+        "maintenance / adaptation",
+        "postural instability",
+        "vestibular dysfunction",
+        "balance disorder",
+        "dizziness",
+        "vertigo"
+      ],
+      "contraindicationsKeywords": [
+        "severe active vertigo",
+        "double vision",
+        "severe nausea"
+      ],
+      "clinicalReasoningNotes": "",
+      "defaultSets": "",
+      "defaultReps": "",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "",
+      "bodyRegions": [
+        "Head/Neck"
+      ],
+      "positions": [],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 3,
+      "loadLevel": "Full Weight Bearing",
+      "conditionClassifications": [
+        "Chronic"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Dizziness reduction",
+        "Gaze stability improvement",
+        "Balance improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "ref31_ex019",
+      "name": "Postural Reset",
+      "category": "Vestibular",
+      "purpose": "",
+      "instructions": [
+        "Chin tuck → scapular set → upright thoracic → slow breathing.",
+        "Repeat 3–5x/day."
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "ref31-rehab-vestibular-balance.txt",
+      "sourceProtocol": "Vestibular / Balance / Positional Vertigo Rehabilitation",
+      "indicationsKeywords": [
+        "maintenance / adaptation",
+        "postural instability",
+        "vestibular dysfunction",
+        "balance disorder",
+        "dizziness",
+        "vertigo"
+      ],
+      "contraindicationsKeywords": [
+        "severe active vertigo",
+        "double vision",
+        "severe nausea"
+      ],
+      "clinicalReasoningNotes": "",
+      "defaultSets": "",
+      "defaultReps": "",
+      "defaultHold": "",
+      "defaultFrequency": "3–5x/day",
+      "defaultDuration": "",
+      "bodyRegions": [
+        "Head/Neck"
+      ],
+      "positions": [],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 3,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Chronic"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Dizziness reduction",
+        "Gaze stability improvement",
+        "Balance improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "ref31_ex020",
+      "name": "Lifestyle & Safety",
+      "category": "Vestibular",
+      "purpose": "",
+      "instructions": [
+        "Avoid lying on affected side for 24 hours post-Epley.",
+        "Gradually expose to positional triggers to build tolerance."
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "ref31-rehab-vestibular-balance.txt",
+      "sourceProtocol": "Vestibular / Balance / Positional Vertigo Rehabilitation",
+      "indicationsKeywords": [
+        "maintenance / adaptation",
+        "postural instability",
+        "vestibular dysfunction",
+        "balance disorder",
+        "dizziness",
+        "vertigo"
+      ],
+      "contraindicationsKeywords": [
+        "severe active vertigo",
+        "double vision",
+        "severe nausea"
+      ],
+      "clinicalReasoningNotes": "",
+      "defaultSets": "",
+      "defaultReps": "",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "",
+      "bodyRegions": [
+        "Head/Neck"
+      ],
+      "positions": [
+        "Seated",
+        "Supine",
+        "Side-lying"
+      ],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 3,
+      "loadLevel": "Non-Weight Bearing",
+      "conditionClassifications": [
+        "Chronic"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Dizziness reduction",
+        "Gaze stability improvement",
+        "Balance improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "ref8_ex001",
+      "name": "Chin Tucks (Supine or Seated)",
+      "category": "Functional",
+      "purpose": "Activate deep cervical flexors and correct forward head posture.",
+      "instructions": [
+        "Purpose: Activate deep cervical flexors and correct forward head posture.",
+        "10 reps x 2 sets; hold 3–5 seconds each."
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "ref8-rehab-neck-pain.txt",
+      "sourceProtocol": "Cervical / Neck Pain Rehabilitation",
+      "indicationsKeywords": [
+        "acute"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Activate deep cervical flexors and correct forward head posture.",
+      "defaultSets": "10",
+      "defaultReps": "10",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "3–5 sec",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [
+        "Seated",
+        "Supine"
+      ],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 1,
+      "loadLevel": "Non-Weight Bearing",
+      "conditionClassifications": [
+        "Acute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "ref8_ex002",
+      "name": "Isometric Neck Holds (All Directions)",
+      "category": "Functional",
+      "purpose": "Build early stability without movement.",
+      "instructions": [
+        "Purpose: Build early stability without movement.",
+        "Apply gentle pressure into hand (flexion, extension, lateral flexion).",
+        "5-second holds, 5 reps each direction."
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "ref8-rehab-neck-pain.txt",
+      "sourceProtocol": "Cervical / Neck Pain Rehabilitation",
+      "indicationsKeywords": [
+        "acute"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Build early stability without movement.",
+      "defaultSets": "5",
+      "defaultReps": "5",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 1,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Acute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "ref8_ex003",
+      "name": "Scapular Retraction (Seated or Standing)",
+      "category": "Functional",
+      "purpose": "Reinforce postural control and unload cervical extensors.",
+      "instructions": [
+        "Purpose: Reinforce postural control and unload cervical extensors.",
+        "2 x 10 reps, focusing on controlled squeeze."
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "ref8-rehab-neck-pain.txt",
+      "sourceProtocol": "Cervical / Neck Pain Rehabilitation",
+      "indicationsKeywords": [
+        "acute"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Reinforce postural control and unload cervical extensors.",
+      "defaultSets": "10",
+      "defaultReps": "10",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [
+        "Seated",
+        "Standing"
+      ],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 1,
+      "loadLevel": "Non-Weight Bearing",
+      "conditionClassifications": [
+        "Acute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "ref8_ex004",
+      "name": "Upper Trapezius & Levator Scapulae Stretch",
+      "category": "ROM",
+      "purpose": "Decrease muscular tension contributing to pain.",
+      "instructions": [
+        "Purpose: Decrease muscular tension contributing to pain.",
+        "Hold 20 seconds each side, repeat 2–3 times daily."
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "ref8-rehab-neck-pain.txt",
+      "sourceProtocol": "Cervical / Neck Pain Rehabilitation",
+      "indicationsKeywords": [
+        "acute"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Decrease muscular tension contributing to pain.",
+      "defaultSets": "",
+      "defaultReps": "",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "20 sec",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 1,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Acute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "ref8_ex005",
+      "name": "Cervical AROM (Pain-Free Range)",
+      "category": "ROM",
+      "purpose": "Maintain joint mobility and reduce stiffness.",
+      "instructions": [
+        "Purpose: Maintain joint mobility and reduce stiffness.",
+        "Slow rotation, flexion/extension, side-bending — 5 reps each."
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "ref8-rehab-neck-pain.txt",
+      "sourceProtocol": "Cervical / Neck Pain Rehabilitation",
+      "indicationsKeywords": [
+        "acute"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Maintain joint mobility and reduce stiffness.",
+      "defaultSets": "5",
+      "defaultReps": "5",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 1,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Acute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "ref8_ex006",
+      "name": "Wall Posture Drill",
+      "category": "Functional",
+      "purpose": "Reinforce neutral cervical alignment.",
+      "instructions": [
+        "Purpose: Reinforce neutral cervical alignment.",
+        "Stand with head, shoulders, and hips against wall; retract chin gently.",
+        "Hold 10 seconds, 10 reps."
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "ref8-rehab-neck-pain.txt",
+      "sourceProtocol": "Cervical / Neck Pain Rehabilitation",
+      "indicationsKeywords": [
+        "subacute"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Reinforce neutral cervical alignment.",
+      "defaultSets": "10",
+      "defaultReps": "10",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "10 sec",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [
+        "Standing"
+      ],
+      "equipmentNeeded": [
+        "Wall"
+      ],
+      "movementPlanes": [],
+      "difficulty": 1,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Acute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "ref8_ex007",
+      "name": "Shoulder Blade Squeezes (Scapular Setting)",
+      "category": "Functional",
+      "purpose": "Integrate scapular control with cervical posture.",
+      "instructions": [
+        "Purpose: Integrate scapular control with cervical posture.",
+        "Hold 5 seconds, 2 x 10 reps."
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "ref8-rehab-neck-pain.txt",
+      "sourceProtocol": "Cervical / Neck Pain Rehabilitation",
+      "indicationsKeywords": [
+        "subacute"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Integrate scapular control with cervical posture.",
+      "defaultSets": "10",
+      "defaultReps": "10",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "5 sec",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 1,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Acute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "ref8_ex008",
+      "name": "Theraband Rows (Light Resistance)",
+      "category": "Balance",
+      "purpose": "Strengthen mid and lower trapezius to support cervical posture.",
+      "instructions": [
+        "Purpose: Strengthen mid and lower trapezius to support cervical posture.",
+        "2 x 15 reps; focus on squeezing shoulder blades together."
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "ref8-rehab-neck-pain.txt",
+      "sourceProtocol": "Cervical / Neck Pain Rehabilitation",
+      "indicationsKeywords": [
+        "balance training",
+        "subacute",
+        "fall prevention"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Strengthen mid and lower trapezius to support cervical posture.",
+      "defaultSets": "15",
+      "defaultReps": "15",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [],
+      "equipmentNeeded": [
+        "Resistance band"
+      ],
+      "movementPlanes": [],
+      "difficulty": 1,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Acute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "ref8_ex009",
+      "name": "Prone Cervical Retraction (“Chin Lift Off Table”)",
+      "category": "Functional",
+      "purpose": "Strengthen deep neck extensors.",
+      "instructions": [
+        "Purpose: Strengthen deep neck extensors.",
+        "2 x 10 reps, slow controlled movement."
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "ref8-rehab-neck-pain.txt",
+      "sourceProtocol": "Cervical / Neck Pain Rehabilitation",
+      "indicationsKeywords": [
+        "subacute"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Strengthen deep neck extensors.",
+      "defaultSets": "10",
+      "defaultReps": "10",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [
+        "Supine"
+      ],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 1,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Acute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "ref8_ex010",
+      "name": "Y/T/W Scapular Exercises (Prone or with Bands)",
+      "category": "Functional",
+      "purpose": "Strengthen postural stabilizers and endurance of cervical support muscles.",
+      "instructions": [
+        "Purpose: Strengthen postural stabilizers and endurance of cervical support muscles.",
+        "Perform 2 x 10 reps each shape, maintain chin tuck throughout."
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "ref8-rehab-neck-pain.txt",
+      "sourceProtocol": "Cervical / Neck Pain Rehabilitation",
+      "indicationsKeywords": [
+        "functional"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Strengthen postural stabilizers and endurance of cervical support muscles.",
+      "defaultSets": "10",
+      "defaultReps": "10",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [
+        "Supine"
+      ],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 2,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Subacute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "ref8_ex011",
+      "name": "Resistance Band Chin Retractions",
+      "category": "Balance",
+      "purpose": "Progress deep neck flexor activation against load.",
+      "instructions": [
+        "Purpose: Progress deep neck flexor activation against load.",
+        "Light band, 2 x 10 reps."
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "ref8-rehab-neck-pain.txt",
+      "sourceProtocol": "Cervical / Neck Pain Rehabilitation",
+      "indicationsKeywords": [
+        "functional",
+        "balance training",
+        "fall prevention"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Progress deep neck flexor activation against load.",
+      "defaultSets": "10",
+      "defaultReps": "10",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [],
+      "equipmentNeeded": [
+        "Resistance band"
+      ],
+      "movementPlanes": [],
+      "difficulty": 2,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Subacute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "ref8_ex012",
+      "name": "Postural Endurance Holds (Wall or Ball)",
+      "category": "Functional",
+      "purpose": "Train long-term stability under light load.",
+      "instructions": [
+        "Purpose: Train long-term stability under light load.",
+        "Maintain retracted chin + scapular control 30 seconds x 3."
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "ref8-rehab-neck-pain.txt",
+      "sourceProtocol": "Cervical / Neck Pain Rehabilitation",
+      "indicationsKeywords": [
+        "functional"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Train long-term stability under light load.",
+      "defaultSets": "",
+      "defaultReps": "",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "30 sec",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [],
+      "equipmentNeeded": [
+        "Wall"
+      ],
+      "movementPlanes": [],
+      "difficulty": 2,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Subacute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "ref8_ex013",
+      "name": "Cervical Balance & Proprioception with Laser or Dowel",
+      "category": "Balance",
+      "purpose": "Re-establish neck position awareness.",
+      "instructions": [
+        "Purpose: Re-establish neck position awareness.",
+        "Use a small laser/dowel to trace target on wall; 2 min total practice."
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "ref8-rehab-neck-pain.txt",
+      "sourceProtocol": "Cervical / Neck Pain Rehabilitation",
+      "indicationsKeywords": [
+        "functional",
+        "balance training",
+        "fall prevention"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Re-establish neck position awareness.",
+      "defaultSets": "",
+      "defaultReps": "",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "2 min",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [
+        "Seated"
+      ],
+      "equipmentNeeded": [
+        "Wall"
+      ],
+      "movementPlanes": [],
+      "difficulty": 2,
+      "loadLevel": "Non-Weight Bearing",
+      "conditionClassifications": [
+        "Subacute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "ref8_ex014",
+      "name": "Dynamic Scapular Mobility (Wall Slides / Angel on Wall)",
+      "category": "Functional",
+      "purpose": "Improve shoulder mobility while maintaining cervical neutrality.",
+      "instructions": [
+        "Purpose: Improve shoulder mobility while maintaining cervical neutrality.",
+        "2 x 10 slow reps."
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "ref8-rehab-neck-pain.txt",
+      "sourceProtocol": "Cervical / Neck Pain Rehabilitation",
+      "indicationsKeywords": [
+        "functional"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Improve shoulder mobility while maintaining cervical neutrality.",
+      "defaultSets": "",
+      "defaultReps": "",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [],
+      "equipmentNeeded": [
+        "Wall"
+      ],
+      "movementPlanes": [],
+      "difficulty": 2,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Subacute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "ref8_ex015",
+      "name": "Ergonomic Breaks / Micro-Movement Routine",
+      "category": "Functional",
+      "purpose": "Prevent recurrence during desk work.",
+      "instructions": [
+        "Purpose: Prevent recurrence during desk work.",
+        "Every 30–45 minutes: chin tuck + scapular squeeze x 10."
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "ref8-rehab-neck-pain.txt",
+      "sourceProtocol": "Cervical / Neck Pain Rehabilitation",
+      "indicationsKeywords": [
+        "functional"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Prevent recurrence during desk work.",
+      "defaultSets": "",
+      "defaultReps": "",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "30–45 min",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 2,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Subacute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    }
+  ]
+}

@@ -1,0 +1,141 @@
+﻿# SOAPB Reference: Vestibular / Balance / Positional Vertigo Rehabilitation
+Focus: Home exercise and stretching progression to reduce dizziness, improve gaze stability, and retrain balance following BPPV or vestibular hypofunction.
+
+
+---
+
+
+## Phase 1: Acute (Symptom Control & Repositioning)
+Goal: Reposition canaliths, reduce dizziness, and maintain cervical safety.
+
+
+1. **Epley Maneuver (Posterior Canal BPPV)**
+   - Purpose: Reposition displaced otoliths from posterior canal.
+   - Step sequence:
+     1. Sit upright; turn head 45° toward affected ear.
+     2. Lie back quickly with head still turned; hold 30–60 sec.
+     3. Turn head 90° to opposite side; hold 30–60 sec.
+     4. Roll body onto side (nose angled toward floor); hold 30 sec.
+     5. Sit up slowly; rest 1–2 min.
+   - Perform once or twice daily for 3–5 days.
+
+
+2. **Brandt–Daroff Exercises**
+   - Purpose: Habituate and reposition remaining otoliths.
+   - Sit upright, turn head 45° to one side, quickly lie on opposite side; hold 30 sec or until dizziness stops; sit up, repeat other side.
+   - 5 repetitions each side, 2–3x/day.
+
+
+3. **Cervical Range Awareness**
+   - Avoid rapid or jerky head movements for first 24 hrs after repositioning.
+
+
+4. **Breathing & Relaxation**
+   - Purpose: Reduce autonomic symptoms during vertigo.
+   - Slow diaphragmatic breathing, 5 breaths during dizzy spells.
+
+
+---
+
+
+## Phase 2: Subacute (Gaze Stabilization & Vestibulo-Ocular Control)
+Goal: Improve visual–vestibular reflex (VOR) and eye–head coordination.
+
+
+5. **VOR x1 Gaze Stabilization**
+   - Focus eyes on a stationary target; rotate head side-to-side ~30°.
+   - Keep target clear; 1 min per direction, 2–3x/day.
+
+
+6. **VOR x2 (Advanced)**
+   - Move head and target in opposite directions.
+   - 30–60 sec sessions, 1–2x/day.
+
+
+7. **Visual Tracking (Smooth Pursuit)**
+   - Follow a moving target (pen or finger) with eyes while head still.
+   - 10 slow passes left-right, up-down.
+
+
+8. **Saccades**
+   - Quickly shift gaze between two fixed points.
+   - 10 reps each direction, 2–3 sets.
+
+
+9. **Eye–Head Coordination Drills**
+   - Move eyes and head together, then separate timing.
+   - 10 reps, 1–2 sets.
+
+
+---
+
+
+## Phase 3: Balance & Postural Integration
+Goal: Retrain proprioception, dynamic balance, and vestibular adaptation.
+
+
+10. **Romberg Stance**
+    - Feet together, eyes open → eyes closed.
+    - Hold 20–30 sec, 2 reps.
+
+
+11. **Tandem Stance (Heel-to-Toe)**
+    - Purpose: Narrow base balance control.
+    - Hold 20 sec, 2 reps each direction.
+
+
+12. **Single-Leg Balance**
+    - 15–30 sec each leg; progress to eyes closed.
+
+
+13. **Head Movements During Balance**
+    - Perform small horizontal/vertical head turns while maintaining balance.
+    - 10–15 sec, 2 reps.
+
+
+14. **Foam Surface Balance (Advanced)**
+    - Stand on foam pad or pillow, eyes open/closed, 20 sec hold.
+
+
+15. **March in Place with Head Turns**
+    - 10–15 steps with gentle head motion.
+
+
+16. **Functional Walking Drills**
+    - Walk straight line, turn head side to side every 3 steps.
+
+
+---
+
+
+## Phase 4: Maintenance / Adaptation
+Goal: Maintain vestibular function, prevent recurrence, and reinforce balance strategies.
+
+
+17. **Daily Balance Circuit**
+    - Romberg → Tandem → Single-Leg → Head Turn Series.
+    - 3–5 minutes daily.
+
+
+18. **Walking Program**
+    - Gradual increase in duration and environmental challenge.
+
+
+19. **Postural Reset**
+    - Chin tuck → scapular set → upright thoracic → slow breathing.
+    - Repeat 3–5x/day.
+
+
+20. **Lifestyle & Safety**
+    - Avoid lying on affected side for 24 hours post-Epley.
+    - Gradually expose to positional triggers to build tolerance.
+
+
+---
+
+
+### Notes:
+- Stop exercise if severe vertigo, double vision, or nausea occurs.  
+- Re-test positional nystagmus before repeating Epley sequence.  
+- CPT: **97112 Neuromuscular Re-education** (15 min = 1 unit).  
+- Frequency: 1–2x/day early → 3–4x/week maintenance.

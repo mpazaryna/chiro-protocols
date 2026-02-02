@@ -1,0 +1,1289 @@
+{
+  "protocol_ref": "refunknown",
+  "protocol_name": "Thoracic Outlet Syndrome (TOS) / Neurovascular Entrapment Rehabilitation",
+  "source_file": "SOAPB_Ref23_Rehab_ThoracicOutlet.txt",
+  "version": "1.0.0",
+  "last_updated": "2025-10-21T16:08:07.573884",
+  "schema_version": "1.0",
+  "phases": 4,
+  "total_exercises": 26,
+  "exercises": [
+    {
+      "exerciseID": "d23ba716-6a55-4f1c-8272-8338068a55d8",
+      "name": "Postural Awareness & Reset",
+      "category": "Functional",
+      "purpose": "Reduce clavicular depression and scalene tension.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Reduce clavicular depression and scalene tension."
+        },
+        {
+          "step": 2,
+          "instruction": "Sit tall; retract chin, open chest, relax shoulders down/back."
+        },
+        {
+          "step": 3,
+          "instruction": "Hold 20 seconds, repeat hourly."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref23_Rehab_ThoracicOutlet.txt",
+      "sourceProtocol": "Thoracic Outlet Syndrome (TOS) / Neurovascular Entrapment Rehabilitation",
+      "indicationsKeywords": [
+        "acute"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Reduce clavicular depression and scalene tension.",
+      "defaultSets": "",
+      "defaultReps": "",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "20 sec",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [
+        "Seated"
+      ],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 1,
+      "loadLevel": "Non-Weight Bearing",
+      "conditionClassifications": [
+        "Acute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "25af8095-dd36-4f48-90bc-22feed0ff37a",
+      "name": "Diaphragmatic Breathing",
+      "category": "Functional",
+      "purpose": "Decrease accessory muscle overuse.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Decrease accessory muscle overuse."
+        },
+        {
+          "step": 2,
+          "instruction": "Inhale into abdomen, exhale slowly; 5 deep breaths, 3–4x/day."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref23_Rehab_ThoracicOutlet.txt",
+      "sourceProtocol": "Thoracic Outlet Syndrome (TOS) / Neurovascular Entrapment Rehabilitation",
+      "indicationsKeywords": [
+        "acute"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Decrease accessory muscle overuse.",
+      "defaultSets": "",
+      "defaultReps": "",
+      "defaultHold": "",
+      "defaultFrequency": "3–4x/day",
+      "defaultDuration": "",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 1,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Acute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "a2782d82-2149-4a18-9355-897671177c83",
+      "name": "Scalene Stretch",
+      "category": "ROM",
+      "purpose": "Decrease anterior neck compression on brachial plexus.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Decrease anterior neck compression on brachial plexus."
+        },
+        {
+          "step": 2,
+          "instruction": "Hold chair with one hand, tilt head to opposite side and slightly back."
+        },
+        {
+          "step": 3,
+          "instruction": "Hold 20 seconds; 2–3 reps each side."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref23_Rehab_ThoracicOutlet.txt",
+      "sourceProtocol": "Thoracic Outlet Syndrome (TOS) / Neurovascular Entrapment Rehabilitation",
+      "indicationsKeywords": [
+        "acute"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Decrease anterior neck compression on brachial plexus.",
+      "defaultSets": "2–3",
+      "defaultReps": "2–3",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "20 sec",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [
+        "Seated"
+      ],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 1,
+      "loadLevel": "Non-Weight Bearing",
+      "conditionClassifications": [
+        "Acute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "9eca0a4c-cd8e-4ede-9147-31e716c79079",
+      "name": "Upper Trapezius Stretch",
+      "category": "ROM",
+      "purpose": "Reduce cervical–shoulder girdle tension.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Reduce cervical–shoulder girdle tension."
+        },
+        {
+          "step": 2,
+          "instruction": "Gently bring ear to shoulder; hold 20 seconds, 2 reps."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref23_Rehab_ThoracicOutlet.txt",
+      "sourceProtocol": "Thoracic Outlet Syndrome (TOS) / Neurovascular Entrapment Rehabilitation",
+      "indicationsKeywords": [
+        "acute"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Reduce cervical–shoulder girdle tension.",
+      "defaultSets": "2",
+      "defaultReps": "2",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "20 sec",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 1,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Acute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "b8b9aefc-92d3-4857-ba29-d5f9626d52c7",
+      "name": "Pectoralis Minor Stretch (Doorway / Corner)",
+      "category": "ROM",
+      "purpose": "Open anterior shoulder and chest.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Open anterior shoulder and chest."
+        },
+        {
+          "step": 2,
+          "instruction": "Arm bent 90°, forearm on wall, lean forward."
+        },
+        {
+          "step": 3,
+          "instruction": "Hold 20 seconds, 2–3 reps per side."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref23_Rehab_ThoracicOutlet.txt",
+      "sourceProtocol": "Thoracic Outlet Syndrome (TOS) / Neurovascular Entrapment Rehabilitation",
+      "indicationsKeywords": [
+        "acute"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Open anterior shoulder and chest.",
+      "defaultSets": "2–3",
+      "defaultReps": "2–3",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "20 sec",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [],
+      "equipmentNeeded": [
+        "Wall"
+      ],
+      "movementPlanes": [],
+      "difficulty": 1,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Acute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "dd2efe03-8e03-40c3-aa3c-4ce5041f6afe",
+      "name": "Gentle Shoulder Rolls",
+      "category": "Functional",
+      "purpose": "Promote circulation and postural reset.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Promote circulation and postural reset."
+        },
+        {
+          "step": 2,
+          "instruction": "10 slow forward/backward rolls."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref23_Rehab_ThoracicOutlet.txt",
+      "sourceProtocol": "Thoracic Outlet Syndrome (TOS) / Neurovascular Entrapment Rehabilitation",
+      "indicationsKeywords": [
+        "acute"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Promote circulation and postural reset.",
+      "defaultSets": "",
+      "defaultReps": "",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 1,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Acute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "10b105c3-b3ba-4e5a-8222-55b50ab0d420",
+      "name": "Neural Glide (Median Nerve Bias)",
+      "category": "Functional",
+      "purpose": "Restore nerve mobility without overstretching.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Restore nerve mobility without overstretching."
+        },
+        {
+          "step": 2,
+          "instruction": "Arm abducted ~90°, extend wrist/fingers, tilt head opposite side."
+        },
+        {
+          "step": 3,
+          "instruction": "10 gentle reps, 1–2x/day, stop if tingling increases."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref23_Rehab_ThoracicOutlet.txt",
+      "sourceProtocol": "Thoracic Outlet Syndrome (TOS) / Neurovascular Entrapment Rehabilitation",
+      "indicationsKeywords": [
+        "acute"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Restore nerve mobility without overstretching.",
+      "defaultSets": "",
+      "defaultReps": "",
+      "defaultHold": "",
+      "defaultFrequency": "1–2x/day",
+      "defaultDuration": "",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [
+        "Seated"
+      ],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 1,
+      "loadLevel": "Non-Weight Bearing",
+      "conditionClassifications": [
+        "Acute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "0bdc5bed-1793-4ebc-be46-33a112833db5",
+      "name": "Wall Angels",
+      "category": "Functional",
+      "purpose": "Re-establish scapulothoracic rhythm.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Re-establish scapulothoracic rhythm."
+        },
+        {
+          "step": 2,
+          "instruction": "Back, head, and wrists against wall; slide arms overhead."
+        },
+        {
+          "step": 3,
+          "instruction": "2 x 10 reps."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref23_Rehab_ThoracicOutlet.txt",
+      "sourceProtocol": "Thoracic Outlet Syndrome (TOS) / Neurovascular Entrapment Rehabilitation",
+      "indicationsKeywords": [
+        "subacute"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Re-establish scapulothoracic rhythm.",
+      "defaultSets": "10",
+      "defaultReps": "10",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [],
+      "equipmentNeeded": [
+        "Wall"
+      ],
+      "movementPlanes": [],
+      "difficulty": 1,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Acute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "a368063f-69bc-40dd-b8be-5263a98a0337",
+      "name": "Scapular Retraction",
+      "category": "Functional",
+      "purpose": "Strengthen mid-traps/rhomboids to reduce anterior shoulder load.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Strengthen mid-traps/rhomboids to reduce anterior shoulder load."
+        },
+        {
+          "step": 2,
+          "instruction": "Hold 5 seconds, 2 x 10 reps."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref23_Rehab_ThoracicOutlet.txt",
+      "sourceProtocol": "Thoracic Outlet Syndrome (TOS) / Neurovascular Entrapment Rehabilitation",
+      "indicationsKeywords": [
+        "subacute"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Strengthen mid-traps/rhomboids to reduce anterior shoulder load.",
+      "defaultSets": "10",
+      "defaultReps": "10",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "5 sec",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 1,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Acute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "8abc4b29-cb79-4cdb-9392-c8a22710043a",
+      "name": "Serratus Wall Slides",
+      "category": "Functional",
+      "purpose": "Train upward rotation and scapular stability.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Train upward rotation and scapular stability."
+        },
+        {
+          "step": 2,
+          "instruction": "2 x 10 reps; maintain neutral neck posture."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref23_Rehab_ThoracicOutlet.txt",
+      "sourceProtocol": "Thoracic Outlet Syndrome (TOS) / Neurovascular Entrapment Rehabilitation",
+      "indicationsKeywords": [
+        "subacute"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Train upward rotation and scapular stability.",
+      "defaultSets": "10",
+      "defaultReps": "10",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [],
+      "equipmentNeeded": [
+        "Wall"
+      ],
+      "movementPlanes": [],
+      "difficulty": 1,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Acute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "c819d668-b60f-4d5c-8c3f-94e3b8c8ffa1",
+      "name": "Thoracic Extension over Chair or Foam Roller",
+      "category": "Functional",
+      "purpose": "Improve mid-back mobility to unload neurovascular bundle.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Improve mid-back mobility to unload neurovascular bundle."
+        },
+        {
+          "step": 2,
+          "instruction": "10 slow repetitions."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref23_Rehab_ThoracicOutlet.txt",
+      "sourceProtocol": "Thoracic Outlet Syndrome (TOS) / Neurovascular Entrapment Rehabilitation",
+      "indicationsKeywords": [
+        "subacute"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Improve mid-back mobility to unload neurovascular bundle.",
+      "defaultSets": "",
+      "defaultReps": "",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [],
+      "equipmentNeeded": [
+        "Foam pad"
+      ],
+      "movementPlanes": [],
+      "difficulty": 2,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Acute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "391ac5f3-26a5-41fa-9ece-d7bd3e45b373",
+      "name": "Shoulder Blade Depression (Band or Bodyweight)",
+      "category": "Strengthening",
+      "purpose": "Strengthen lower traps and lats for decompression.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Strengthen lower traps and lats for decompression."
+        },
+        {
+          "step": 2,
+          "instruction": "2 x 10 reps; avoid shoulder shrugging."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref23_Rehab_ThoracicOutlet.txt",
+      "sourceProtocol": "Thoracic Outlet Syndrome (TOS) / Neurovascular Entrapment Rehabilitation",
+      "indicationsKeywords": [
+        "subacute"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Strengthen lower traps and lats for decompression.",
+      "defaultSets": "10",
+      "defaultReps": "10",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 1,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Acute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "03c5a489-e104-44c4-b512-927142de6a66",
+      "name": "Prone Y/T/W Series",
+      "category": "Functional",
+      "purpose": "Postural endurance of scapular stabilizers.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Postural endurance of scapular stabilizers."
+        },
+        {
+          "step": 2,
+          "instruction": "2 x 10 each pattern; maintain chin tuck."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref23_Rehab_ThoracicOutlet.txt",
+      "sourceProtocol": "Thoracic Outlet Syndrome (TOS) / Neurovascular Entrapment Rehabilitation",
+      "indicationsKeywords": [
+        "subacute"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Postural endurance of scapular stabilizers.",
+      "defaultSets": "",
+      "defaultReps": "",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [
+        "Supine"
+      ],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 1,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Acute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "85e6c56a-dea8-4868-adea-4df12e9331ab",
+      "name": "Doorway Chest Opener",
+      "category": "Functional",
+      "purpose": "Maintain pectoral flexibility.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Maintain pectoral flexibility."
+        },
+        {
+          "step": 2,
+          "instruction": "Hold 20 seconds, 2 reps per side."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref23_Rehab_ThoracicOutlet.txt",
+      "sourceProtocol": "Thoracic Outlet Syndrome (TOS) / Neurovascular Entrapment Rehabilitation",
+      "indicationsKeywords": [
+        "subacute"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Maintain pectoral flexibility.",
+      "defaultSets": "2",
+      "defaultReps": "2",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "20 sec",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 1,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Acute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "f2b08867-6741-4748-a9a1-f2f8ca5d3ff9",
+      "name": "Band Rows with Chin Tuck",
+      "category": "Functional",
+      "purpose": "Strengthen scapular retractors and deep cervical stabilizers.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Strengthen scapular retractors and deep cervical stabilizers."
+        },
+        {
+          "step": 2,
+          "instruction": "2 x 12 reps."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref23_Rehab_ThoracicOutlet.txt",
+      "sourceProtocol": "Thoracic Outlet Syndrome (TOS) / Neurovascular Entrapment Rehabilitation",
+      "indicationsKeywords": [
+        "functional strength & nerve mobility"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Strengthen scapular retractors and deep cervical stabilizers.",
+      "defaultSets": "12",
+      "defaultReps": "12",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 2,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Subacute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "b41c1786-8106-4f40-9771-35b12cbc79ab",
+      "name": "Resisted Scapular Depression",
+      "category": "Functional",
+      "purpose": "Activate lower traps and relieve upper shoulder tension.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Activate lower traps and relieve upper shoulder tension."
+        },
+        {
+          "step": 2,
+          "instruction": "Use resistance band, press shoulders downward; hold 5 seconds, 10 reps."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref23_Rehab_ThoracicOutlet.txt",
+      "sourceProtocol": "Thoracic Outlet Syndrome (TOS) / Neurovascular Entrapment Rehabilitation",
+      "indicationsKeywords": [
+        "functional strength & nerve mobility"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Activate lower traps and relieve upper shoulder tension.",
+      "defaultSets": "10",
+      "defaultReps": "10",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "5 sec",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [
+        "Supine"
+      ],
+      "equipmentNeeded": [
+        "Resistance band"
+      ],
+      "movementPlanes": [],
+      "difficulty": 2,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Subacute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "f1187a85-0919-4254-9804-58f06104b61b",
+      "name": "Nerve Glide Sequence (Median / Ulnar / Radial)",
+      "category": "Functional",
+      "purpose": "Mobilize neural tissue through arm’s range.",
+      "instructions": "5–10 gentle reps for each; avoid pain or paresthesia",
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref23_Rehab_ThoracicOutlet.txt",
+      "sourceProtocol": "Thoracic Outlet Syndrome (TOS) / Neurovascular Entrapment Rehabilitation",
+      "indicationsKeywords": [
+        "functional strength & nerve mobility"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Mobilize neural tissue through arm’s range.",
+      "defaultSets": "",
+      "defaultReps": "",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 2,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Subacute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "afaf000a-9079-45a5-ac4c-0caabd898b47",
+      "name": "Standing Wall Slide + Lift-Off",
+      "category": "Functional",
+      "purpose": "Encourage scapular upward rotation and lower trap activation.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Encourage scapular upward rotation and lower trap activation."
+        },
+        {
+          "step": 2,
+          "instruction": "10 slow reps."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref23_Rehab_ThoracicOutlet.txt",
+      "sourceProtocol": "Thoracic Outlet Syndrome (TOS) / Neurovascular Entrapment Rehabilitation",
+      "indicationsKeywords": [
+        "functional strength & nerve mobility"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Encourage scapular upward rotation and lower trap activation.",
+      "defaultSets": "",
+      "defaultReps": "",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [
+        "Standing"
+      ],
+      "equipmentNeeded": [
+        "Wall"
+      ],
+      "movementPlanes": [],
+      "difficulty": 2,
+      "loadLevel": "Full Weight Bearing",
+      "conditionClassifications": [
+        "Subacute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "94fa13a2-1d96-46f9-b819-6354a786e5d0",
+      "name": "Thoracic Rotation Stretch (Open Book)",
+      "category": "ROM",
+      "purpose": "Maintain rotation mobility for rib and shoulder motion.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Maintain rotation mobility for rib and shoulder motion."
+        },
+        {
+          "step": 2,
+          "instruction": "10 reps each side."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref23_Rehab_ThoracicOutlet.txt",
+      "sourceProtocol": "Thoracic Outlet Syndrome (TOS) / Neurovascular Entrapment Rehabilitation",
+      "indicationsKeywords": [
+        "functional strength & nerve mobility"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Maintain rotation mobility for rib and shoulder motion.",
+      "defaultSets": "10",
+      "defaultReps": "10",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 2,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Subacute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "8a7baacc-bbed-4643-a064-1f3d5c555d28",
+      "name": "Diagonal Band Pull (D2 Pattern)",
+      "category": "Functional",
+      "purpose": "Strengthen scapular and shoulder integration.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Strengthen scapular and shoulder integration."
+        },
+        {
+          "step": 2,
+          "instruction": "2 x 10 reps each arm."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref23_Rehab_ThoracicOutlet.txt",
+      "sourceProtocol": "Thoracic Outlet Syndrome (TOS) / Neurovascular Entrapment Rehabilitation",
+      "indicationsKeywords": [
+        "functional strength & nerve mobility"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Strengthen scapular and shoulder integration.",
+      "defaultSets": "10",
+      "defaultReps": "10",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 2,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Subacute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "6e21d6a7-81ad-4f78-a866-9cb4da9d428e",
+      "name": "Wall Posture Drill",
+      "category": "Functional",
+      "purpose": "Reinforce ideal alignment.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Reinforce ideal alignment."
+        },
+        {
+          "step": 2,
+          "instruction": "Head, shoulders, hips against wall; hold 20 seconds, 3 reps."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref23_Rehab_ThoracicOutlet.txt",
+      "sourceProtocol": "Thoracic Outlet Syndrome (TOS) / Neurovascular Entrapment Rehabilitation",
+      "indicationsKeywords": [
+        "maintenance & prevention"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Reinforce ideal alignment.",
+      "defaultSets": "3",
+      "defaultReps": "3",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "20 sec",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [],
+      "equipmentNeeded": [
+        "Wall"
+      ],
+      "movementPlanes": [],
+      "difficulty": 3,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Chronic"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "c2365a2b-a286-4e65-b9e2-51ce1445bf7f",
+      "name": "Thoracic Mobility Circuit",
+      "category": "Functional",
+      "purpose": "",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Cat–Cow → Thoracic Extension → Wall Angel → Deep Breath x 3 cycles."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref23_Rehab_ThoracicOutlet.txt",
+      "sourceProtocol": "Thoracic Outlet Syndrome (TOS) / Neurovascular Entrapment Rehabilitation",
+      "indicationsKeywords": [
+        "maintenance & prevention"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "",
+      "defaultSets": "",
+      "defaultReps": "",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [],
+      "equipmentNeeded": [
+        "Wall"
+      ],
+      "movementPlanes": [],
+      "difficulty": 3,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Chronic"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "1f44853e-19b0-477c-8719-2250f5998af6",
+      "name": "Ergonomic Reset Routine",
+      "category": "Functional",
+      "purpose": "",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Every 30–45 minutes: chin tuck + scapular set + deep breath."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref23_Rehab_ThoracicOutlet.txt",
+      "sourceProtocol": "Thoracic Outlet Syndrome (TOS) / Neurovascular Entrapment Rehabilitation",
+      "indicationsKeywords": [
+        "maintenance & prevention"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "",
+      "defaultSets": "",
+      "defaultReps": "",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "30–45 min",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 3,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Chronic"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "972f7165-99cf-4c56-a86b-a7ca702143b5",
+      "name": "Foam Roller Pec Release",
+      "category": "Functional",
+      "purpose": "Maintain anterior chest flexibility.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Maintain anterior chest flexibility."
+        },
+        {
+          "step": 2,
+          "instruction": "1–2 minutes gentle rolling each side."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref23_Rehab_ThoracicOutlet.txt",
+      "sourceProtocol": "Thoracic Outlet Syndrome (TOS) / Neurovascular Entrapment Rehabilitation",
+      "indicationsKeywords": [
+        "maintenance & prevention"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Maintain anterior chest flexibility.",
+      "defaultSets": "",
+      "defaultReps": "",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "1–2 min",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [],
+      "equipmentNeeded": [
+        "Foam pad"
+      ],
+      "movementPlanes": [],
+      "difficulty": 4,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Chronic"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "837116b8-1ee3-4a38-ad65-b3debc5a0112",
+      "name": "Farmer’s Carry (Light to Moderate Weight)",
+      "category": "Strengthening",
+      "purpose": "Strengthen postural stabilizers and core endurance.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Strengthen postural stabilizers and core endurance."
+        },
+        {
+          "step": 2,
+          "instruction": "20–30 ft, 2–3 rounds, maintain neutral neck."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref23_Rehab_ThoracicOutlet.txt",
+      "sourceProtocol": "Thoracic Outlet Syndrome (TOS) / Neurovascular Entrapment Rehabilitation",
+      "indicationsKeywords": [
+        "maintenance & prevention"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Strengthen postural stabilizers and core endurance.",
+      "defaultSets": "",
+      "defaultReps": "",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 3,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Chronic"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "c217800e-fa26-4110-a69e-e7c54f2329f4",
+      "name": "Breathing and Relaxation Drills",
+      "category": "Functional",
+      "purpose": "",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Practice slow nasal breathing and shoulder relaxation 2–3x/day."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref23_Rehab_ThoracicOutlet.txt",
+      "sourceProtocol": "Thoracic Outlet Syndrome (TOS) / Neurovascular Entrapment Rehabilitation",
+      "indicationsKeywords": [
+        "maintenance & prevention"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "",
+      "defaultSets": "",
+      "defaultReps": "",
+      "defaultHold": "",
+      "defaultFrequency": "2–3x/day",
+      "defaultDuration": "",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 3,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Chronic"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    }
+  ]
+}

@@ -1,0 +1,1347 @@
+{
+  "protocol_ref": "refunknown",
+  "protocol_name": "Scoliosis / Postural Control Rehabilitation",
+  "source_file": "SOAPB_Ref27_Rehab_Scoliosis_PosturalControl.txt",
+  "version": "1.0.0",
+  "last_updated": "2025-10-21T16:08:07.577080",
+  "schema_version": "1.0",
+  "phases": 4,
+  "total_exercises": 27,
+  "exercises": [
+    {
+      "exerciseID": "7725cfeb-8d80-4471-a4ec-5f89ac2aff2a",
+      "name": "Postural Mirror Training",
+      "category": "Functional",
+      "purpose": "Build awareness of spinal asymmetry and correctable posture.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Build awareness of spinal asymmetry and correctable posture."
+        },
+        {
+          "step": 2,
+          "instruction": "Stand facing mirror; gently elongate spine (“grow tall”) and align shoulders."
+        },
+        {
+          "step": 3,
+          "instruction": "Hold 10–15 seconds, repeat frequently."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref27_Rehab_Scoliosis_PosturalControl.txt",
+      "sourceProtocol": "Scoliosis / Postural Control Rehabilitation",
+      "indicationsKeywords": [
+        "awareness & mobility"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Build awareness of spinal asymmetry and correctable posture.",
+      "defaultSets": "",
+      "defaultReps": "",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "10–15 sec",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [
+        "Standing"
+      ],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 2,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Subacute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "1b10e327-a35e-40ba-b087-d91f3670a48a",
+      "name": "Seated Cat–Cow",
+      "category": "Functional",
+      "purpose": "Mobilize thoracic and lumbar segments safely.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Mobilize thoracic and lumbar segments safely."
+        },
+        {
+          "step": 2,
+          "instruction": "10 slow reps, coordinated with breathing."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref27_Rehab_Scoliosis_PosturalControl.txt",
+      "sourceProtocol": "Scoliosis / Postural Control Rehabilitation",
+      "indicationsKeywords": [
+        "awareness & mobility"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Mobilize thoracic and lumbar segments safely.",
+      "defaultSets": "",
+      "defaultReps": "",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [
+        "Seated"
+      ],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 2,
+      "loadLevel": "Non-Weight Bearing",
+      "conditionClassifications": [
+        "Subacute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "a8a2703a-63c3-4ca4-94fc-86ac538f5567",
+      "name": "Child’s Pose with Side Reach",
+      "category": "Functional",
+      "purpose": "Stretch concave side of curve and elongate thoracolumbar fascia.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Stretch concave side of curve and elongate thoracolumbar fascia."
+        },
+        {
+          "step": 2,
+          "instruction": "Hold 20 seconds each side, 2 reps."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref27_Rehab_Scoliosis_PosturalControl.txt",
+      "sourceProtocol": "Scoliosis / Postural Control Rehabilitation",
+      "indicationsKeywords": [
+        "awareness & mobility"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Stretch concave side of curve and elongate thoracolumbar fascia.",
+      "defaultSets": "2",
+      "defaultReps": "2",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "20 sec",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 2,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Subacute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "6d6f5166-4a38-4a1a-9cd5-52f7aca718fb",
+      "name": "Wall Supported Spinal Elongation",
+      "category": "Functional",
+      "purpose": "Decompress spine in neutral posture.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Decompress spine in neutral posture."
+        },
+        {
+          "step": 2,
+          "instruction": "Stand tall, back and head against wall, arms overhead; inhale deeply."
+        },
+        {
+          "step": 3,
+          "instruction": "Hold 10 seconds, 3–5 reps."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref27_Rehab_Scoliosis_PosturalControl.txt",
+      "sourceProtocol": "Scoliosis / Postural Control Rehabilitation",
+      "indicationsKeywords": [
+        "awareness & mobility"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Decompress spine in neutral posture.",
+      "defaultSets": "3–5",
+      "defaultReps": "3–5",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "10 sec",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [
+        "Standing"
+      ],
+      "equipmentNeeded": [
+        "Wall"
+      ],
+      "movementPlanes": [],
+      "difficulty": 2,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Subacute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "a5ad9649-a55c-4989-b87a-b80703db2584",
+      "name": "Thoracic Rotation Stretch (Open Book)",
+      "category": "ROM",
+      "purpose": "Maintain rotation mobility through mid-back.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Maintain rotation mobility through mid-back."
+        },
+        {
+          "step": 2,
+          "instruction": "10 reps each side."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref27_Rehab_Scoliosis_PosturalControl.txt",
+      "sourceProtocol": "Scoliosis / Postural Control Rehabilitation",
+      "indicationsKeywords": [
+        "awareness & mobility"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Maintain rotation mobility through mid-back.",
+      "defaultSets": "10",
+      "defaultReps": "10",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 2,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Subacute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "5698edf1-90df-4ccf-a02f-73be461d3962",
+      "name": "Side-Bend Stretch (Convex Side Elongation)",
+      "category": "ROM",
+      "purpose": "Lengthen shortened musculature on convex side.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Lengthen shortened musculature on convex side."
+        },
+        {
+          "step": 2,
+          "instruction": "Hold 20 seconds, 2 reps per side."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref27_Rehab_Scoliosis_PosturalControl.txt",
+      "sourceProtocol": "Scoliosis / Postural Control Rehabilitation",
+      "indicationsKeywords": [
+        "awareness & mobility"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Lengthen shortened musculature on convex side.",
+      "defaultSets": "2",
+      "defaultReps": "2",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "20 sec",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 2,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Subacute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "b35e2a5b-b25b-4274-a566-909f2d750916",
+      "name": "Diaphragmatic Breathing",
+      "category": "Functional",
+      "purpose": "Improve ribcage expansion and reduce rotational stiffness.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Improve ribcage expansion and reduce rotational stiffness."
+        },
+        {
+          "step": 2,
+          "instruction": "5–10 slow breaths emphasizing concave side expansion."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref27_Rehab_Scoliosis_PosturalControl.txt",
+      "sourceProtocol": "Scoliosis / Postural Control Rehabilitation",
+      "indicationsKeywords": [
+        "awareness & mobility"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Improve ribcage expansion and reduce rotational stiffness.",
+      "defaultSets": "",
+      "defaultReps": "",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 2,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Subacute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "c2e5817e-038a-494b-a45f-a6f19122fb7f",
+      "name": "Pelvic Tilts",
+      "category": "Functional",
+      "purpose": "Improve control and awareness of neutral spine.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Improve control and awareness of neutral spine."
+        },
+        {
+          "step": 2,
+          "instruction": "2 x 10 slow reps."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref27_Rehab_Scoliosis_PosturalControl.txt",
+      "sourceProtocol": "Scoliosis / Postural Control Rehabilitation",
+      "indicationsKeywords": [
+        "activation & core control"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Improve control and awareness of neutral spine.",
+      "defaultSets": "",
+      "defaultReps": "",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 2,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Subacute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "39026d03-48dd-4d3b-83bc-125b10eeef65",
+      "name": "Abdominal Bracing",
+      "category": "Functional",
+      "purpose": "Strengthen transversus abdominis for spinal stabilization.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Strengthen transversus abdominis for spinal stabilization."
+        },
+        {
+          "step": 2,
+          "instruction": "Draw navel inward gently; hold 5 seconds; 2 x 10 reps."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref27_Rehab_Scoliosis_PosturalControl.txt",
+      "sourceProtocol": "Scoliosis / Postural Control Rehabilitation",
+      "indicationsKeywords": [
+        "activation & core control"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Strengthen transversus abdominis for spinal stabilization.",
+      "defaultSets": "10",
+      "defaultReps": "10",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "5 sec",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 2,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Subacute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "8f320e2e-97c4-4da6-907d-c0da7b3b7e3e",
+      "name": "Bridge",
+      "category": "Functional",
+      "purpose": "Strengthen posterior chain and equalize hip support.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Strengthen posterior chain and equalize hip support."
+        },
+        {
+          "step": 2,
+          "instruction": "Lift hips to line with knees/shoulders; hold 3–5 sec, 2 x 10 reps."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref27_Rehab_Scoliosis_PosturalControl.txt",
+      "sourceProtocol": "Scoliosis / Postural Control Rehabilitation",
+      "indicationsKeywords": [
+        "activation & core control"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Strengthen posterior chain and equalize hip support.",
+      "defaultSets": "10",
+      "defaultReps": "10",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "3–5 sec",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 2,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Subacute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "d28a509e-4641-4efb-90d2-16c096bb4bba",
+      "name": "Bird-Dog",
+      "category": "Functional",
+      "purpose": "Build symmetrical trunk and hip control.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Build symmetrical trunk and hip control."
+        },
+        {
+          "step": 2,
+          "instruction": "Opposite arm and leg lift; hold 3 seconds; 2 x 10 reps."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref27_Rehab_Scoliosis_PosturalControl.txt",
+      "sourceProtocol": "Scoliosis / Postural Control Rehabilitation",
+      "indicationsKeywords": [
+        "activation & core control"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Build symmetrical trunk and hip control.",
+      "defaultSets": "10",
+      "defaultReps": "10",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "3 sec",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [
+        "Seated"
+      ],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 2,
+      "loadLevel": "Non-Weight Bearing",
+      "conditionClassifications": [
+        "Subacute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "387496fc-ad9e-4869-856d-b609e1682596",
+      "name": "Side Plank (Modified or Full)",
+      "category": "Functional",
+      "purpose": "Strengthen lateral stabilizers on convex side.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Strengthen lateral stabilizers on convex side."
+        },
+        {
+          "step": 2,
+          "instruction": "Hold 10–20 seconds per side; 2 sets."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref27_Rehab_Scoliosis_PosturalControl.txt",
+      "sourceProtocol": "Scoliosis / Postural Control Rehabilitation",
+      "indicationsKeywords": [
+        "activation & core control"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Strengthen lateral stabilizers on convex side.",
+      "defaultSets": "2",
+      "defaultReps": "",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "10–20 sec",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 2,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Subacute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "949600e4-0803-42b9-9265-5e9675dda1c1",
+      "name": "Wall Angels",
+      "category": "Functional",
+      "purpose": "Reinforce thoracic extension and scapular alignment.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Reinforce thoracic extension and scapular alignment."
+        },
+        {
+          "step": 2,
+          "instruction": "2 x 10 slow reps."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref27_Rehab_Scoliosis_PosturalControl.txt",
+      "sourceProtocol": "Scoliosis / Postural Control Rehabilitation",
+      "indicationsKeywords": [
+        "activation & core control"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Reinforce thoracic extension and scapular alignment.",
+      "defaultSets": "",
+      "defaultReps": "",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [],
+      "equipmentNeeded": [
+        "Wall"
+      ],
+      "movementPlanes": [],
+      "difficulty": 2,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Subacute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "0a5791ab-646d-4aea-8e8f-00b73f14812c",
+      "name": "Quadruped Lateral Shifts",
+      "category": "Functional",
+      "purpose": "Promote controlled spinal side-bending and balance.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Promote controlled spinal side-bending and balance."
+        },
+        {
+          "step": 2,
+          "instruction": "Shift torso side to side; 10 slow reps."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref27_Rehab_Scoliosis_PosturalControl.txt",
+      "sourceProtocol": "Scoliosis / Postural Control Rehabilitation",
+      "indicationsKeywords": [
+        "activation & core control"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Promote controlled spinal side-bending and balance.",
+      "defaultSets": "",
+      "defaultReps": "",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 2,
+      "loadLevel": "Full Weight Bearing",
+      "conditionClassifications": [
+        "Subacute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "5575058e-c123-4806-a0f1-4256c5699b4d",
+      "name": "Side Plank with Top Arm Reach",
+      "category": "Functional",
+      "purpose": "Strengthen convex side stabilizers and improve elongation.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Strengthen convex side stabilizers and improve elongation."
+        },
+        {
+          "step": 2,
+          "instruction": "Hold 10–15 sec; 2 reps each side."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref27_Rehab_Scoliosis_PosturalControl.txt",
+      "sourceProtocol": "Scoliosis / Postural Control Rehabilitation",
+      "indicationsKeywords": [
+        "asymmetrical strength & breathing integration"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Strengthen convex side stabilizers and improve elongation.",
+      "defaultSets": "2",
+      "defaultReps": "2",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "10–15 sec",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 2,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Subacute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "a08cd24d-c65b-4951-bb6d-60cc96aaac4c",
+      "name": "Standing Wall Reach (Concave Side Stretch)",
+      "category": "ROM",
+      "purpose": "Improve lateral rib expansion.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Improve lateral rib expansion."
+        },
+        {
+          "step": 2,
+          "instruction": "Stand with concave side toward wall, reach overhead; hold 20 sec."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref27_Rehab_Scoliosis_PosturalControl.txt",
+      "sourceProtocol": "Scoliosis / Postural Control Rehabilitation",
+      "indicationsKeywords": [
+        "asymmetrical strength & breathing integration"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Improve lateral rib expansion.",
+      "defaultSets": "",
+      "defaultReps": "",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "20 sec",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [
+        "Standing"
+      ],
+      "equipmentNeeded": [
+        "Wall"
+      ],
+      "movementPlanes": [],
+      "difficulty": 2,
+      "loadLevel": "Full Weight Bearing",
+      "conditionClassifications": [
+        "Subacute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "f05be4e8-adac-4e33-96e4-888d8653fd0c",
+      "name": "Theraband Rows with Chin Tuck",
+      "category": "Strengthening",
+      "purpose": "Support postural correction through scapular retraction.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Support postural correction through scapular retraction."
+        },
+        {
+          "step": 2,
+          "instruction": "2 x 12 reps."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref27_Rehab_Scoliosis_PosturalControl.txt",
+      "sourceProtocol": "Scoliosis / Postural Control Rehabilitation",
+      "indicationsKeywords": [
+        "asymmetrical strength & breathing integration"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Support postural correction through scapular retraction.",
+      "defaultSets": "12",
+      "defaultReps": "12",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [],
+      "equipmentNeeded": [
+        "Resistance band"
+      ],
+      "movementPlanes": [],
+      "difficulty": 2,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Subacute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "818acbbf-ca4d-4f1d-b4c1-f91e87aa9a4a",
+      "name": "Diagonal Arm Lift (D2 Pattern)",
+      "category": "Functional",
+      "purpose": "Restore symmetrical shoulder–spine coordination.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Restore symmetrical shoulder–spine coordination."
+        },
+        {
+          "step": 2,
+          "instruction": "2 x 10 reps each arm."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref27_Rehab_Scoliosis_PosturalControl.txt",
+      "sourceProtocol": "Scoliosis / Postural Control Rehabilitation",
+      "indicationsKeywords": [
+        "asymmetrical strength & breathing integration"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Restore symmetrical shoulder–spine coordination.",
+      "defaultSets": "10",
+      "defaultReps": "10",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 2,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Subacute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "ce73bc60-d867-4d41-ac6c-a003886a34ed",
+      "name": "Bridge with Band Abduction",
+      "category": "Functional",
+      "purpose": "Engage glutes to stabilize pelvis under asymmetrical load.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Engage glutes to stabilize pelvis under asymmetrical load."
+        },
+        {
+          "step": 2,
+          "instruction": "2 x 10 reps."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref27_Rehab_Scoliosis_PosturalControl.txt",
+      "sourceProtocol": "Scoliosis / Postural Control Rehabilitation",
+      "indicationsKeywords": [
+        "asymmetrical strength & breathing integration"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Engage glutes to stabilize pelvis under asymmetrical load.",
+      "defaultSets": "10",
+      "defaultReps": "10",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 2,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Subacute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "a0469049-2db0-46ef-a5fb-4a399f220b4e",
+      "name": "Breathing into Concave Side (Side-Lying)",
+      "category": "Functional",
+      "purpose": "Improve rib expansion and diaphragmatic symmetry.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Improve rib expansion and diaphragmatic symmetry."
+        },
+        {
+          "step": 2,
+          "instruction": "Lie on convex side; inhale deeply into top ribcage; 5 breaths, 2–3 sets."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref27_Rehab_Scoliosis_PosturalControl.txt",
+      "sourceProtocol": "Scoliosis / Postural Control Rehabilitation",
+      "indicationsKeywords": [
+        "asymmetrical strength & breathing integration"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Improve rib expansion and diaphragmatic symmetry.",
+      "defaultSets": "2–3",
+      "defaultReps": "",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [
+        "Supine",
+        "Side-lying"
+      ],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 2,
+      "loadLevel": "Non-Weight Bearing",
+      "conditionClassifications": [
+        "Subacute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "5299d2b1-17f4-49b1-b90e-9541d8904745",
+      "name": "Standing Thoracic Rotation with Band",
+      "category": "Functional",
+      "purpose": "Control rotational asymmetry.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Control rotational asymmetry."
+        },
+        {
+          "step": 2,
+          "instruction": "2 x 10 reps each direction."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref27_Rehab_Scoliosis_PosturalControl.txt",
+      "sourceProtocol": "Scoliosis / Postural Control Rehabilitation",
+      "indicationsKeywords": [
+        "asymmetrical strength & breathing integration"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Control rotational asymmetry.",
+      "defaultSets": "10",
+      "defaultReps": "10",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [
+        "Standing"
+      ],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 2,
+      "loadLevel": "Full Weight Bearing",
+      "conditionClassifications": [
+        "Subacute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "e1d80f5b-0b1d-4b6f-b337-dbe98886bfcb",
+      "name": "Wall Posture Drill",
+      "category": "Functional",
+      "purpose": "Reinforce neutral spine and balanced shoulder position.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Reinforce neutral spine and balanced shoulder position."
+        },
+        {
+          "step": 2,
+          "instruction": "Hold 20 seconds, 3–4x/day."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref27_Rehab_Scoliosis_PosturalControl.txt",
+      "sourceProtocol": "Scoliosis / Postural Control Rehabilitation",
+      "indicationsKeywords": [
+        "postural endurance & functional maintenance"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Reinforce neutral spine and balanced shoulder position.",
+      "defaultSets": "",
+      "defaultReps": "",
+      "defaultHold": "",
+      "defaultFrequency": "3–4x/day",
+      "defaultDuration": "20 sec",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [
+        "Seated"
+      ],
+      "equipmentNeeded": [
+        "Wall"
+      ],
+      "movementPlanes": [],
+      "difficulty": 3,
+      "loadLevel": "Non-Weight Bearing",
+      "conditionClassifications": [
+        "Chronic"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "5ac23332-7a5b-4d65-914e-a55418b917db",
+      "name": "Walking Posture Practice",
+      "category": "Functional",
+      "purpose": "Integrate upright alignment during gait.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Integrate upright alignment during gait."
+        },
+        {
+          "step": 2,
+          "instruction": "Walk tall, deep breaths; 5–10 min daily."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref27_Rehab_Scoliosis_PosturalControl.txt",
+      "sourceProtocol": "Scoliosis / Postural Control Rehabilitation",
+      "indicationsKeywords": [
+        "postural endurance & functional maintenance"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Integrate upright alignment during gait.",
+      "defaultSets": "",
+      "defaultReps": "",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "5–10 min",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 3,
+      "loadLevel": "Full Weight Bearing",
+      "conditionClassifications": [
+        "Chronic"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "8721bfb9-4399-493a-b379-116595b228f0",
+      "name": "Standing Hip Hinge with Pole",
+      "category": "Functional",
+      "purpose": "Maintain lumbar alignment control.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Maintain lumbar alignment control."
+        },
+        {
+          "step": 2,
+          "instruction": "2 x 10 reps."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref27_Rehab_Scoliosis_PosturalControl.txt",
+      "sourceProtocol": "Scoliosis / Postural Control Rehabilitation",
+      "indicationsKeywords": [
+        "postural endurance & functional maintenance"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Maintain lumbar alignment control.",
+      "defaultSets": "10",
+      "defaultReps": "10",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [
+        "Standing"
+      ],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 3,
+      "loadLevel": "Full Weight Bearing",
+      "conditionClassifications": [
+        "Chronic"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "103c255d-5661-4928-bbf3-556252edda23",
+      "name": "Foam Roller Thoracic Mobilization",
+      "category": "Functional",
+      "purpose": "Prevent stiffness in convex curve.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Prevent stiffness in convex curve."
+        },
+        {
+          "step": 2,
+          "instruction": "30–60 seconds."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref27_Rehab_Scoliosis_PosturalControl.txt",
+      "sourceProtocol": "Scoliosis / Postural Control Rehabilitation",
+      "indicationsKeywords": [
+        "postural endurance & functional maintenance"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Prevent stiffness in convex curve.",
+      "defaultSets": "",
+      "defaultReps": "",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "30–60 sec",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [],
+      "equipmentNeeded": [
+        "Foam pad"
+      ],
+      "movementPlanes": [],
+      "difficulty": 4,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Chronic"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "8fa8e2a3-d068-4a7d-8c43-9825e7d6d178",
+      "name": "Side Stretch + Deep Breath Routine",
+      "category": "ROM",
+      "purpose": "Combine flexibility and respiratory expansion.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Combine flexibility and respiratory expansion."
+        },
+        {
+          "step": 2,
+          "instruction": "3 cycles each side."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref27_Rehab_Scoliosis_PosturalControl.txt",
+      "sourceProtocol": "Scoliosis / Postural Control Rehabilitation",
+      "indicationsKeywords": [
+        "postural endurance & functional maintenance"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Combine flexibility and respiratory expansion.",
+      "defaultSets": "",
+      "defaultReps": "",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 3,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Chronic"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "2ceb836a-c6c2-4c22-99f1-82ce05923a3d",
+      "name": "Postural Reset Sequence",
+      "category": "Functional",
+      "purpose": "",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Chin tuck → scapular set → abdominal brace → glute activation → deep breath."
+        },
+        {
+          "step": 2,
+          "instruction": "Repeat 3–5x/day."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref27_Rehab_Scoliosis_PosturalControl.txt",
+      "sourceProtocol": "Scoliosis / Postural Control Rehabilitation",
+      "indicationsKeywords": [
+        "postural endurance & functional maintenance"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "",
+      "defaultSets": "",
+      "defaultReps": "",
+      "defaultHold": "",
+      "defaultFrequency": "3–5x/day",
+      "defaultDuration": "",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 3,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Chronic"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+[project]
+name = "johndocs"
+version = "0.1.0"
+description = "Clinical protocol processing tools for PAB exercise library"
+requires-python = ">=3.11"
+dependencies = [
+    "click>=8.1.0",
+    "google-auth-oauthlib>=1.0.0",
+    "google-auth-httplib2>=0.2.0",
+    "google-api-python-client>=2.100.0",
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["scripts"]
+
+[tool.uv]
+dev-dependencies = []

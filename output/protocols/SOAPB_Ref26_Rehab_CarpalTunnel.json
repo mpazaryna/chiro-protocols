@@ -1,0 +1,1318 @@
+{
+  "protocol_ref": "refunknown",
+  "protocol_name": "Carpal Tunnel Syndrome (CTS) / Median Nerve Entrapment Rehabilitation",
+  "source_file": "SOAPB_Ref26_Rehab_CarpalTunnel.txt",
+  "version": "1.0.0",
+  "last_updated": "2025-10-21T16:08:07.576301",
+  "schema_version": "1.0",
+  "phases": 4,
+  "total_exercises": 27,
+  "exercises": [
+    {
+      "exerciseID": "b8d4089c-c717-46a0-ae75-25ae15d52739",
+      "name": "Wrist Position Awareness",
+      "category": "Functional",
+      "purpose": "Avoid prolonged wrist flexion/extension that compresses median nerve.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Avoid prolonged wrist flexion/extension that compresses median nerve."
+        },
+        {
+          "step": 2,
+          "instruction": "Keep wrist in neutral position, especially during sleep or typing."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref26_Rehab_CarpalTunnel.txt",
+      "sourceProtocol": "Carpal Tunnel Syndrome (CTS) / Median Nerve Entrapment Rehabilitation",
+      "indicationsKeywords": [
+        "acute"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Avoid prolonged wrist flexion/extension that compresses median nerve.",
+      "defaultSets": "",
+      "defaultReps": "",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [
+        "Seated"
+      ],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 1,
+      "loadLevel": "Non-Weight Bearing",
+      "conditionClassifications": [
+        "Acute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "d6efd038-a2a9-443c-8979-2f616eb20839",
+      "name": "Median Nerve Glide (Wrist & Fingers)",
+      "category": "Functional",
+      "purpose": "Mobilize the median nerve gently through tunnel.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Mobilize the median nerve gently through tunnel."
+        },
+        {
+          "step": 2,
+          "instruction": "Start with wrist neutral, extend fingers and wrist slowly, then relax."
+        },
+        {
+          "step": 3,
+          "instruction": "10 slow reps, 2–3x/day."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref26_Rehab_CarpalTunnel.txt",
+      "sourceProtocol": "Carpal Tunnel Syndrome (CTS) / Median Nerve Entrapment Rehabilitation",
+      "indicationsKeywords": [
+        "acute"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Mobilize the median nerve gently through tunnel.",
+      "defaultSets": "",
+      "defaultReps": "",
+      "defaultHold": "",
+      "defaultFrequency": "2–3x/day",
+      "defaultDuration": "",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 1,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Acute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "d6479b95-3914-4d7a-a49f-af189fa080ad",
+      "name": "Tendon Gliding Series",
+      "category": "Functional",
+      "purpose": "Maintain mobility of flexor tendons to reduce adhesions.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Maintain mobility of flexor tendons to reduce adhesions."
+        },
+        {
+          "step": 2,
+          "instruction": "Positions: Straight → hook fist → full fist → flat fist → straight."
+        },
+        {
+          "step": 3,
+          "instruction": "10 reps, 2–3x/day."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref26_Rehab_CarpalTunnel.txt",
+      "sourceProtocol": "Carpal Tunnel Syndrome (CTS) / Median Nerve Entrapment Rehabilitation",
+      "indicationsKeywords": [
+        "acute"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Maintain mobility of flexor tendons to reduce adhesions.",
+      "defaultSets": "10",
+      "defaultReps": "10",
+      "defaultHold": "",
+      "defaultFrequency": "2–3x/day",
+      "defaultDuration": "",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [
+        "Seated"
+      ],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 1,
+      "loadLevel": "Non-Weight Bearing",
+      "conditionClassifications": [
+        "Acute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "10a002a5-156a-4e1b-958c-687ba173aaab",
+      "name": "Finger Extension Stretch",
+      "category": "ROM",
+      "purpose": "Counteract flexor tightness.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Counteract flexor tightness."
+        },
+        {
+          "step": 2,
+          "instruction": "Extend fingers back gently with opposite hand; hold 10 sec, 2–3 reps."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref26_Rehab_CarpalTunnel.txt",
+      "sourceProtocol": "Carpal Tunnel Syndrome (CTS) / Median Nerve Entrapment Rehabilitation",
+      "indicationsKeywords": [
+        "acute"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Counteract flexor tightness.",
+      "defaultSets": "2–3",
+      "defaultReps": "2–3",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "10 sec",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [
+        "Seated"
+      ],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 1,
+      "loadLevel": "Non-Weight Bearing",
+      "conditionClassifications": [
+        "Acute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "15f9899d-7ed3-4544-bc86-612c9d6f2f69",
+      "name": "Wrist Flexor Stretch (Palm Up)",
+      "category": "ROM",
+      "purpose": "Lengthen forearm flexors.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Lengthen forearm flexors."
+        },
+        {
+          "step": 2,
+          "instruction": "Elbow straight, pull fingers back gently; hold 20 sec, 2 reps."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref26_Rehab_CarpalTunnel.txt",
+      "sourceProtocol": "Carpal Tunnel Syndrome (CTS) / Median Nerve Entrapment Rehabilitation",
+      "indicationsKeywords": [
+        "acute"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Lengthen forearm flexors.",
+      "defaultSets": "2",
+      "defaultReps": "2",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "20 sec",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 1,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Acute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "0afb6885-86b0-4f93-83e6-6ab80bd844c5",
+      "name": "Wrist Extensor Stretch (Palm Down)",
+      "category": "ROM",
+      "purpose": "Maintain balance between flexors/extensors.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Maintain balance between flexors/extensors."
+        },
+        {
+          "step": 2,
+          "instruction": "Elbow straight, gently flex wrist; hold 20 sec, 2 reps."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref26_Rehab_CarpalTunnel.txt",
+      "sourceProtocol": "Carpal Tunnel Syndrome (CTS) / Median Nerve Entrapment Rehabilitation",
+      "indicationsKeywords": [
+        "acute"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Maintain balance between flexors/extensors.",
+      "defaultSets": "2",
+      "defaultReps": "2",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "20 sec",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 1,
+      "loadLevel": "Full Weight Bearing",
+      "conditionClassifications": [
+        "Acute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "7d45c191-7541-49ee-8fa0-2aa750d88e62",
+      "name": "Cold Application (10–15 min)",
+      "category": "Functional",
+      "purpose": "Reduce swelling after repetitive activity.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Reduce swelling after repetitive activity."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref26_Rehab_CarpalTunnel.txt",
+      "sourceProtocol": "Carpal Tunnel Syndrome (CTS) / Median Nerve Entrapment Rehabilitation",
+      "indicationsKeywords": [
+        "acute"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Reduce swelling after repetitive activity.",
+      "defaultSets": "",
+      "defaultReps": "",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 1,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Acute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "ec83267a-71af-4d20-905c-aceda74b9317",
+      "name": "Median Nerve Glide (Full Sequence)",
+      "category": "Functional",
+      "purpose": "",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Start: Shoulder neutral, elbow bent, wrist neutral."
+        },
+        {
+          "step": 2,
+          "instruction": "End: Extend wrist/fingers, straighten elbow, gently tilt head away."
+        },
+        {
+          "step": 3,
+          "instruction": "10 reps, slow and controlled; no tingling or pain."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref26_Rehab_CarpalTunnel.txt",
+      "sourceProtocol": "Carpal Tunnel Syndrome (CTS) / Median Nerve Entrapment Rehabilitation",
+      "indicationsKeywords": [
+        "subacute"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "",
+      "defaultSets": "10",
+      "defaultReps": "10",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 1,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Acute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "85626cdb-aec1-4db4-9ba3-a7b8a25ccd1d",
+      "name": "Scapular Retraction / Postural Correction",
+      "category": "Functional",
+      "purpose": "Reduce forward shoulder and pectoral tightness contributing to tunnel tension.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Reduce forward shoulder and pectoral tightness contributing to tunnel tension."
+        },
+        {
+          "step": 2,
+          "instruction": "Hold 5 sec, 2 x 10 reps."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref26_Rehab_CarpalTunnel.txt",
+      "sourceProtocol": "Carpal Tunnel Syndrome (CTS) / Median Nerve Entrapment Rehabilitation",
+      "indicationsKeywords": [
+        "subacute"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Reduce forward shoulder and pectoral tightness contributing to tunnel tension.",
+      "defaultSets": "10",
+      "defaultReps": "10",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "5 sec",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 1,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Acute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "ab0fbccb-5058-4dbb-8d53-287cac9ec8e8",
+      "name": "Doorway Pec Stretch",
+      "category": "ROM",
+      "purpose": "Open chest and reduce anterior shoulder tightness.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Open chest and reduce anterior shoulder tightness."
+        },
+        {
+          "step": 2,
+          "instruction": "Hold 20 sec, 2 reps."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref26_Rehab_CarpalTunnel.txt",
+      "sourceProtocol": "Carpal Tunnel Syndrome (CTS) / Median Nerve Entrapment Rehabilitation",
+      "indicationsKeywords": [
+        "subacute"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Open chest and reduce anterior shoulder tightness.",
+      "defaultSets": "2",
+      "defaultReps": "2",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "20 sec",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 1,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Acute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "f6e077dd-4f5f-4b2e-9a5c-d2937e1523da",
+      "name": "Thoracic Extension over Chair",
+      "category": "Functional",
+      "purpose": "Improve posture and spinal alignment to reduce upper extremity load.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Improve posture and spinal alignment to reduce upper extremity load."
+        },
+        {
+          "step": 2,
+          "instruction": "10 slow reps."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref26_Rehab_CarpalTunnel.txt",
+      "sourceProtocol": "Carpal Tunnel Syndrome (CTS) / Median Nerve Entrapment Rehabilitation",
+      "indicationsKeywords": [
+        "subacute"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Improve posture and spinal alignment to reduce upper extremity load.",
+      "defaultSets": "",
+      "defaultReps": "",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 1,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Acute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "ef1c2ca2-8247-48a9-bef1-f7dcc976438a",
+      "name": "Prayer Stretch",
+      "category": "ROM",
+      "purpose": "Stretch forearm flexors and relieve tunnel compression.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Stretch forearm flexors and relieve tunnel compression."
+        },
+        {
+          "step": 2,
+          "instruction": "Palms together at chest, lower hands until stretch felt; hold 15 sec, 2 reps."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref26_Rehab_CarpalTunnel.txt",
+      "sourceProtocol": "Carpal Tunnel Syndrome (CTS) / Median Nerve Entrapment Rehabilitation",
+      "indicationsKeywords": [
+        "subacute"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Stretch forearm flexors and relieve tunnel compression.",
+      "defaultSets": "2",
+      "defaultReps": "2",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "15 sec",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [
+        "Supine"
+      ],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 1,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Acute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "ae719823-53e8-4d33-9d6a-3acd23a5e278",
+      "name": "Reverse Prayer Stretch",
+      "category": "ROM",
+      "purpose": "Stretch extensors and posterior forearm.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Stretch extensors and posterior forearm."
+        },
+        {
+          "step": 2,
+          "instruction": "Back of hands together at waist height, hold 15 sec."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref26_Rehab_CarpalTunnel.txt",
+      "sourceProtocol": "Carpal Tunnel Syndrome (CTS) / Median Nerve Entrapment Rehabilitation",
+      "indicationsKeywords": [
+        "subacute"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Stretch extensors and posterior forearm.",
+      "defaultSets": "",
+      "defaultReps": "",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "15 sec",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 1,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Acute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "72eb7ec5-f4ec-4a2f-8a97-fe37b825291b",
+      "name": "Cervical Chin Tuck",
+      "category": "Functional",
+      "purpose": "Maintain proper nerve pathway tension control.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Maintain proper nerve pathway tension control."
+        },
+        {
+          "step": 2,
+          "instruction": "Hold 5 sec, 2 x 10 reps."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref26_Rehab_CarpalTunnel.txt",
+      "sourceProtocol": "Carpal Tunnel Syndrome (CTS) / Median Nerve Entrapment Rehabilitation",
+      "indicationsKeywords": [
+        "subacute"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Maintain proper nerve pathway tension control.",
+      "defaultSets": "10",
+      "defaultReps": "10",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "5 sec",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 1,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Acute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "0916ea65-edfa-4bb9-aa3d-c63d1996cd01",
+      "name": "Grip Strength (Soft Ball or Putty)",
+      "category": "Functional",
+      "purpose": "Strengthen intrinsic and extrinsic hand muscles.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Strengthen intrinsic and extrinsic hand muscles."
+        },
+        {
+          "step": 2,
+          "instruction": "Squeeze gently, hold 3 sec, 2 x 10 reps."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref26_Rehab_CarpalTunnel.txt",
+      "sourceProtocol": "Carpal Tunnel Syndrome (CTS) / Median Nerve Entrapment Rehabilitation",
+      "indicationsKeywords": [
+        "strengthening & endurance"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Strengthen intrinsic and extrinsic hand muscles.",
+      "defaultSets": "10",
+      "defaultReps": "10",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "3 sec",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 2,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Subacute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "2e148d16-722e-44a2-b275-3652bf3f5ab3",
+      "name": "Finger Spreading (Rubber Band)",
+      "category": "Functional",
+      "purpose": "Strengthen finger extensors to balance grip muscles.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Strengthen finger extensors to balance grip muscles."
+        },
+        {
+          "step": 2,
+          "instruction": "2 x 15 reps."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref26_Rehab_CarpalTunnel.txt",
+      "sourceProtocol": "Carpal Tunnel Syndrome (CTS) / Median Nerve Entrapment Rehabilitation",
+      "indicationsKeywords": [
+        "strengthening & endurance"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Strengthen finger extensors to balance grip muscles.",
+      "defaultSets": "15",
+      "defaultReps": "15",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 2,
+      "loadLevel": "Full Weight Bearing",
+      "conditionClassifications": [
+        "Subacute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "6d8f8535-4c59-4d6d-9bdd-aa6247982722",
+      "name": "Wrist Flexion / Extension (Light Dumbbell or Band)",
+      "category": "ROM",
+      "purpose": "Build endurance in wrist stabilizers.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Build endurance in wrist stabilizers."
+        },
+        {
+          "step": 2,
+          "instruction": "2 x 10–15 reps each direction."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref26_Rehab_CarpalTunnel.txt",
+      "sourceProtocol": "Carpal Tunnel Syndrome (CTS) / Median Nerve Entrapment Rehabilitation",
+      "indicationsKeywords": [
+        "strengthening & endurance"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Build endurance in wrist stabilizers.",
+      "defaultSets": "10–15",
+      "defaultReps": "10–15",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 2,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Subacute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "9ccdfdb9-eeb3-41bb-b9c7-1aacbf9b5d3a",
+      "name": "Radial / Ulnar Deviation (Light Resistance)",
+      "category": "Balance",
+      "purpose": "Strengthen forearm stabilizers.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Strengthen forearm stabilizers."
+        },
+        {
+          "step": 2,
+          "instruction": "2 x 10 reps each way."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref26_Rehab_CarpalTunnel.txt",
+      "sourceProtocol": "Carpal Tunnel Syndrome (CTS) / Median Nerve Entrapment Rehabilitation",
+      "indicationsKeywords": [
+        "balance training",
+        "strengthening & endurance",
+        "fall prevention"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Strengthen forearm stabilizers.",
+      "defaultSets": "10",
+      "defaultReps": "10",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 2,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Subacute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "4cef5fb3-9f29-415b-8b90-e01795d35c77",
+      "name": "Supination / Pronation with Hammer Handle",
+      "category": "Functional",
+      "purpose": "Train forearm rotation control.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Train forearm rotation control."
+        },
+        {
+          "step": 2,
+          "instruction": "2 x 10 reps each direction."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref26_Rehab_CarpalTunnel.txt",
+      "sourceProtocol": "Carpal Tunnel Syndrome (CTS) / Median Nerve Entrapment Rehabilitation",
+      "indicationsKeywords": [
+        "strengthening & endurance"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Train forearm rotation control.",
+      "defaultSets": "10",
+      "defaultReps": "10",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 2,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Subacute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "ca706710-64a4-4cf7-b60e-c8ce38e75a49",
+      "name": "Theraband Row with Chin Tuck",
+      "category": "Strengthening",
+      "purpose": "Postural integration for upper limb decompression.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Postural integration for upper limb decompression."
+        },
+        {
+          "step": 2,
+          "instruction": "2 x 10 reps."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref26_Rehab_CarpalTunnel.txt",
+      "sourceProtocol": "Carpal Tunnel Syndrome (CTS) / Median Nerve Entrapment Rehabilitation",
+      "indicationsKeywords": [
+        "strengthening & endurance"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Postural integration for upper limb decompression.",
+      "defaultSets": "10",
+      "defaultReps": "10",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [],
+      "equipmentNeeded": [
+        "Resistance band"
+      ],
+      "movementPlanes": [],
+      "difficulty": 2,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Subacute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "d620ca85-10a1-4dac-8470-0be85b2024c7",
+      "name": "Median Nerve Glide Maintenance",
+      "category": "Functional",
+      "purpose": "",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "10 reps daily to maintain mobility."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref26_Rehab_CarpalTunnel.txt",
+      "sourceProtocol": "Carpal Tunnel Syndrome (CTS) / Median Nerve Entrapment Rehabilitation",
+      "indicationsKeywords": [
+        "functional & ergonomic integration"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "",
+      "defaultSets": "10",
+      "defaultReps": "10",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 2,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Subacute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "1e41e1ea-e148-48af-ae0d-d66319524fb8",
+      "name": "Wrist Circles (Neutral Grip)",
+      "category": "ROM",
+      "purpose": "Maintain mobility and coordination.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Maintain mobility and coordination."
+        },
+        {
+          "step": 2,
+          "instruction": "10 circles each direction."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref26_Rehab_CarpalTunnel.txt",
+      "sourceProtocol": "Carpal Tunnel Syndrome (CTS) / Median Nerve Entrapment Rehabilitation",
+      "indicationsKeywords": [
+        "functional & ergonomic integration"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Maintain mobility and coordination.",
+      "defaultSets": "",
+      "defaultReps": "",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 2,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Subacute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "1715e6c7-5d81-468b-b40d-af59377ca934",
+      "name": "Keyboard / Mouse Ergonomic Setup",
+      "category": "Functional",
+      "purpose": "",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Wrists neutral, elbows at 90°, shoulders relaxed, forearms supported."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref26_Rehab_CarpalTunnel.txt",
+      "sourceProtocol": "Carpal Tunnel Syndrome (CTS) / Median Nerve Entrapment Rehabilitation",
+      "indicationsKeywords": [
+        "functional & ergonomic integration"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "",
+      "defaultSets": "",
+      "defaultReps": "",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 2,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Subacute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "b8b067b5-de28-422f-9e53-913c5d63a39d",
+      "name": "Break Routine (Every 30–45 Minutes)",
+      "category": "Functional",
+      "purpose": "",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "5 wrist rolls + 5 scapular retractions + 5 deep breaths."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref26_Rehab_CarpalTunnel.txt",
+      "sourceProtocol": "Carpal Tunnel Syndrome (CTS) / Median Nerve Entrapment Rehabilitation",
+      "indicationsKeywords": [
+        "functional & ergonomic integration"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "",
+      "defaultSets": "",
+      "defaultReps": "",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 2,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Subacute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "783b024d-56a0-4191-8d95-f4c405522b1a",
+      "name": "Standing Band Pull-Aparts",
+      "category": "Functional",
+      "purpose": "Strengthen postural support chain.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Strengthen postural support chain."
+        },
+        {
+          "step": 2,
+          "instruction": "2 x 15 reps."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref26_Rehab_CarpalTunnel.txt",
+      "sourceProtocol": "Carpal Tunnel Syndrome (CTS) / Median Nerve Entrapment Rehabilitation",
+      "indicationsKeywords": [
+        "functional & ergonomic integration"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Strengthen postural support chain.",
+      "defaultSets": "15",
+      "defaultReps": "15",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [
+        "Standing"
+      ],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 2,
+      "loadLevel": "Full Weight Bearing",
+      "conditionClassifications": [
+        "Subacute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "b0aba575-85a2-45bc-b050-14c3042cd510",
+      "name": "Forearm Foam Rolling",
+      "category": "Functional",
+      "purpose": "Maintain soft-tissue mobility of flexor/extensor compartments.",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Purpose: Maintain soft-tissue mobility of flexor/extensor compartments."
+        },
+        {
+          "step": 2,
+          "instruction": "30–45 seconds each side."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref26_Rehab_CarpalTunnel.txt",
+      "sourceProtocol": "Carpal Tunnel Syndrome (CTS) / Median Nerve Entrapment Rehabilitation",
+      "indicationsKeywords": [
+        "functional & ergonomic integration"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "Maintain soft-tissue mobility of flexor/extensor compartments.",
+      "defaultSets": "",
+      "defaultReps": "",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "30–45 sec",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [],
+      "equipmentNeeded": [
+        "Foam pad"
+      ],
+      "movementPlanes": [],
+      "difficulty": 3,
+      "loadLevel": "Partial Weight Bearing",
+      "conditionClassifications": [
+        "Subacute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    },
+    {
+      "exerciseID": "c23d6837-96d0-4031-b15d-f6e8345daee9",
+      "name": "Night Splint (Neutral Wrist Position)",
+      "category": "Functional",
+      "purpose": "",
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Recommended for persistent nocturnal paresthesia."
+        }
+      ],
+      "cuesToAvoid": [],
+      "sourceFile": "SOAPB_Ref26_Rehab_CarpalTunnel.txt",
+      "sourceProtocol": "Carpal Tunnel Syndrome (CTS) / Median Nerve Entrapment Rehabilitation",
+      "indicationsKeywords": [
+        "functional & ergonomic integration"
+      ],
+      "contraindicationsKeywords": [],
+      "clinicalReasoningNotes": "",
+      "defaultSets": "",
+      "defaultReps": "",
+      "defaultHold": "",
+      "defaultFrequency": "",
+      "defaultDuration": "",
+      "bodyRegions": [
+        "General"
+      ],
+      "positions": [
+        "Seated"
+      ],
+      "equipmentNeeded": [],
+      "movementPlanes": [],
+      "difficulty": 2,
+      "loadLevel": "Non-Weight Bearing",
+      "conditionClassifications": [
+        "Subacute"
+      ],
+      "progressionIDs": [],
+      "regressionIDs": [],
+      "synergisticExerciseIDs": [],
+      "outcomeMetrics": [
+        "Functional improvement"
+      ],
+      "imageURLs": [],
+      "videoURL": null
+    }
+  ]
+}
